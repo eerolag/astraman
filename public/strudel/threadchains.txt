@@ -1,0 +1,107 @@
+// @title THREADCHAINS OF THE AWE-SPACE
+// @by John Oestmann
+// @license CC0 / Public Domain
+
+setcpm(155/4)
+
+$HATS: note("<28>")
+.s("bossdr110_hh")
+.beat("2,4,6,8,10,12,14,16", 16)
+  .gain("<[1.0 0.8 0.8 0.6 1.0 0.6 0.8 0.6]>")
+  //.pan("<0.51 0.49>".fast(4))
+  .delay("0.2")
+  .room("0.5")
+.postgain("0.35")
+.orbit("1")
+
+$KNOCK1: note("<36>")
+.s("bossdr220_perc")
+.beat("2,<3 ~>,8,<9 ~>,12,<~!3 13>,<~!3 14>, <~ 15 ~!2>", 16)
+  .pan("<0.6 0.5 0.4>".fast(4))
+  .delay("0.2")
+  .room("0.5")
+.postgain("0.35")
+.orbit("2")
+
+$RIDE1: note("<28>")
+.s("9000_rd")
+.beat("0", 16)
+  .gain(arrange([1,"1"],
+               [7,"0"])
+       )
+  .pan("<0.55 0.45>")
+  .delay("0.8")
+  .delayfeedback("0.925")
+  .room("0.5")
+.postgain("0.18")
+.orbit("3")
+
+$RIDE2: note("<29>")
+.s("9000_rd")
+.beat("1", 32)
+  .gain(arrange([1,"1"],
+               [7,"0"])
+       )
+  .pan("<0.45 0.55>")
+  .delay("0.8")
+  .delayfeedback("0.925")
+  .room("0.5")
+.postgain("0.18")
+.orbit("4")
+
+$CLAP1: note("<28>")
+.s("alesishr16_cp")
+.beat("2,3,4,5,6,7,8,9", 16)
+  .gain(arrange([1,"1"],
+               [15,"0"])
+       )
+  .pan("<0.2 0.35 0.5 0.65 0.8>".fast(8))
+  .delay("0.2")
+  .delayfeedback("0.87")
+  .room("0.5")
+.postgain("0.4")
+.orbit("5")
+
+$SNARE1: note("<22>")
+.s("microrhythmer12_sd")
+.beat("6,12,14,15", 16)
+  .gain(arrange([1,"0"],
+               [1,"1"],
+               [2,"0"])
+       )
+  .delay("0.4")
+  .pan("<0.2 0.8>".fast(6))
+  .delayfeedback("0.75")
+  .room("0.5")
+.postgain("0.2")
+.orbit("6")
+
+
+$OH1: note("<18>")
+.s("rolandcompurhythm8000_oh")
+.beat("10", 16)
+  .gain(arrange([3,"0"],
+               [1,"1"],
+               [12,"0"],
+               [7,"0"])
+       )
+  .pan("<0.6 0.4>".fast(4))
+  .delay("0.6").delayfeedback("0.85")
+  .room("0.5")
+.postgain("0.1")
+.orbit("7")
+
+$OH2: note("<28>")
+.s("univoxmicrorhythmer12_sd")
+.beat("6,7,8,9,10,11", 16)
+  .gain(arrange([12,"0"],
+               [1,"<1 0.5 0.7 0.5 0.8 0.5 0.7 0.4>".fast(8)],
+               [3,"0"],
+               [7,"0"])
+       )
+  .pan("<0.55 0.3>".fast(2))
+  .hpf("500")
+  .delay("0.6").delayfeedback("0.8")
+  .room("0.5")
+.postgain("0.15")
+.orbit("8")

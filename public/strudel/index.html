@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Strudel · Astraman</title>
+  <style>
+    :root{font:16px/1.6 system-ui,sans-serif;background:#111116;color:#f5f3f9;color-scheme:dark}
+    body{margin:0 auto;max-width:65rem;padding:3rem 5vw 6rem}
+    a{color:#d8baff;text-underline-offset:.2em}
+    a:hover{color:#ffb284}
+    nav,header,footer,.bars{display:flex;align-items:center;gap:1.15rem;flex-wrap:wrap}
+    nav{margin:1.45rem 0 2.4rem}
+    nav a,footer a{font-size:.875rem}
+    h1,h2,h3{letter-spacing:-.03em;line-height:1.13}
+    h1{font-size:clamp(2rem,6.1vw,4.2rem);margin:.35em 0}
+    h2{margin:2.5rem 0 1.2rem;font-size:1.65rem}
+    h3{margin:0 0 .4rem;font-size:1.24rem}
+    h3 a{color:inherit;text-decoration:none}
+    strong,.mode{color:#ffac7c}
+    p{margin:.5rem 0;max-width:49rem;color:#c9c8d1}
+    section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,25rem),1fr));gap:1rem}
+    article{display:flex;flex-direction:column;background:#1b1b23;border:1px solid #353441;border-radius:.9rem;min-width:0;padding:1.3rem}
+    header{justify-content:space-between;align-items:flex-start;gap:.45rem}
+    .save{background:#332943;border-radius:.45rem;padding:.27rem .66rem;text-decoration:none}
+    .credit,.mode,.save{font-size:.85rem}
+    .credit{margin:0}
+    .mode{margin:.7rem 0}
+    dl{font-size:.855rem;color:#c8c6d3;margin:.35rem 0 1.35rem}
+    dt{color:#f3f2f7;font-weight:650}
+    dd{margin:0;overflow-wrap:anywhere}
+    dt+dd+dt{margin-top:.6rem}
+    footer{margin-top:auto;border-top:1px solid #363640;padding-top:.7rem}
+    .bars{gap:3px;flex-wrap:nowrap;overflow-x:auto;margin-bottom:.6rem}
+    b{min-width:1.17rem;text-align:center;padding:3px 0;color:#181720;background:#b49cd7;border-radius:.24rem;font:600 .72rem/1.5 monospace}
+    b:nth-child(3n){background:#f9a570}
+    b:nth-child(3n+1){background:#90c7bb}
+  </style>
+</head>
+<body>
+<strong>Astraman &nbsp; / &nbsp; CC0</strong>
+<h1>Strudel-koodikirjasto</h1>
+<p>Valitse kappaleen nimi nähdäksesi alkuperäisen koodin tekstitiedostona. Avaa Astramanissa <em>Kirjasto → Biisit → Strudel</em>, jos haluat tutkia raitoja, vaihtaa soundeja tai kokeilla rakennetta omassa jamissasi.</p>
+
+<nav><a href="#form">Rakenteet · 13</a><a href="#loops">Kuviot · 15</a>
+<a href="index.csv">Taulukko</a><a href="manifest.json">Lähdetiedot</a><a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></nav>
+<p>Soundit ja tekniikat on tunnistettu koodista. Tyylit ja raitojen roolit ovat arvioita. Palkit näyttävät Astramanin sovitusosien pituudet kokonaisina tahteina. Rinnakkain toistuvissa kuvioissa tarkastelu päättyy pisimmän tunnistetun jakson loppuun.</p>
+<p>Alkuperäisten teosten tekijät ja käyttöehdot löytyvät kunkin lähteen kohdalta. Kokoelma sisältää lähdetekstit. Koodin mahdollisesti kutsumilla sampleilla, ohjelmistoilla ja äänitteillä on omat käyttöehtonsa.</p>
+<h2 id="form">Rakenteet</h2>
+<section>
+    <article>
+      <header><div><h3><a href="nitricity.txt">Nitricity</a></h3>
+      <p class="credit">anultravioletaurora · Trance · 120 BPM</p></div>
+      <a class="save" download href="nitricity.txt">.txt ↓</a></header>
+      <p class="mode">Osien järjestys · 44 sykliä</p>
+      <div class="bars" aria-label="Osien kestot tahteina"><b style="flex:4">4</b><b style="flex:4">4</b><b style="flex:4">4</b><b style="flex:4">4</b><b style="flex:4">4</b><b style="flex:8">8</b><b style="flex:8">8</b><b style="flex:4">4</b><b style="flex:2">2</b><b style="flex:2">2</b></div>
+      <dl><dt>Soundit</dt><dd>piano, supersaw, white, RolandTR909, cr, bd, sawtooth, sine, hh, cp, oh</dd>
+      <dt>Tekniikat</dt><dd>lpf, hpf, room, delay, voicing, mask, gain</dd></dl>
+      <footer><a href="https://github.com/anultravioletaurora/Music/blob/54541941136abd1d97e8350de7b95437b338c188/Jellify%202.0%20Trailer/Nitricity.js" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://github.com/anultravioletaurora/Music/blob/54541941136abd1d97e8350de7b95437b338c188/LICENSE" rel="noreferrer">CC0 ↗</a></footer>
+    </article>
+    <article>
+      <header><div><h3><a href="sunbeams.txt">Sunbeams of Concrete Canopy</a></h3>
+      <p class="credit">John Oestmann · Ambient · 105 BPM</p></div>
+      <a class="save" download href="sunbeams.txt">.txt ↓</a></header>
+      <p class="mode">Eripituiset syklit · 40 sykliä</p>
+      <div class="bars" aria-label="Osien kestot tahteina"><b style="flex:4">4</b><b style="flex:2">2</b><b style="flex:4">4</b><b style="flex:2">2</b><b style="flex:12">12</b><b style="flex:2">2</b><b style="flex:2">2</b><b style="flex:2">2</b><b style="flex:2">2</b><b style="flex:4">4</b><b style="flex:2">2</b><b style="flex:2">2</b></div>
+      <dl><dt>Soundit</dt><dd>gm_kalimba, gm_lead_3_calliope, gm_choir_aahs, gm_guitar_fret_noise, pink, gm_guitar_harmonics, gm_fx_soundtrack, gm_reed_organ</dd>
+      <dt>Tekniikat</dt><dd>lpf, room, delay, pan, gain</dd></dl>
+      <footer><a href="https://johnoestmannmusic.com/wp-content/uploads/2026/05/SUNBEAMS_OF_CONCRETE_CANOPY-SOURCE.txt" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://johnoestmannmusic.com/sunbeams-of-concrete-canopy/" rel="noreferrer">CC0 ↗</a></footer>
+    </article>
+    <article>
+      <header><div><h3><a href="nitrofonk.txt">Nitrofonk</a></h3>
+      <p class="credit">anultravioletaurora · Synth funk · 120 BPM</p></div>
+      <a class="save" download href="nitrofonk.txt">.txt ↓</a></header>
+      <p class="mode">Osien järjestys · 44 sykliä</p>
+      <div class="bars" aria-label="Osien kestot tahteina"><b style="flex:4">4</b><b style="flex:4">4</b><b style="flex:4">4</b><b style="flex:4">4</b><b style="flex:4">4</b><b style="flex:8">8</b><b style="flex:8">8</b><b style="flex:4">4</b><b style="flex:2">2</b><b style="flex:2">2</b></div>
+      <dl><dt>Soundit</dt><dd>sawtooth, sine, RolandTR909, cr, bd, supersaw, LinnDrum, gm_epiano1, hh, cp, sd, oh, square, RolandTR808, gm_tenor_sax, white, gm_alto_sax, gm_baritone_sax</dd>
+      <dt>Tekniikat</dt><dd>lpf, room, drive, voicing, swing, vibrato, mask, gain, pitch</dd></dl>
+      <footer><a href="https://github.com/anultravioletaurora/Music/blob/54541941136abd1d97e8350de7b95437b338c188/Jellify%202.0%20Trailer/Nitrofonk.js" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://github.com/anultravioletaurora/Music/blob/54541941136abd1d97e8350de7b95437b338c188/LICENSE" rel="noreferrer">CC0 ↗</a></footer>
+    </article>
+    <article>
+      <header><div><h3><a href="echoes.txt">Echoes of the Architect</a></h3>
+      <p class="credit">John Oestmann · Electronic · 165 BPM</p></div>
+      <a class="save" download href="echoes.txt">.txt ↓</a></header>
+      <p class="mode">Eripituiset syklit · 40 sykliä</p>
+      <div class="bars" aria-label="Osien kestot tahteina"><b style="flex:1">1</b><b style="flex:7">7</b><b style="flex:2">2</b><b style="flex:2">2</b><b style="flex:4">4</b><b style="flex:1">1</b><b style="flex:7">7</b><b style="flex:1">1</b><b style="flex:3">3</b><b style="flex:4">4</b><b style="flex:1">1</b><b style="flex:7">7</b></div>
+      <dl><dt>Soundit</dt><dd>gm_fx_echoes, circuitsdrumtracks_bd, circuitsdrumtracks_rim, circuitsdrumtracks_hh, gm_electric_guitar_clean, gm_pad_warm, gm_epiano1, gm_baritone_sax, circuitsdrumtracks_sh, circuitsdrumtracks_rd, sds5_mt, gm_cello, gm_choir_aahs, gm_dulcimer</dd>
+      <dt>Tekniikat</dt><dd>lpf, room, delay, pan, gain, pianoroll</dd></dl>
+      <footer><a href="https://johnoestmannmusic.com/wp-content/uploads/2026/05/ECHOES_OF_THE_ARCHITECT-SOURCE.txt" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://johnoestmannmusic.com/echoes-of-the-architect/" rel="noreferrer">CC0 ↗</a></footer>
+    </article>
+    <article>
+      <header><div><h3><a href="exploration.txt">Exploration</a></h3>
+      <p class="credit">atraeus7 · Game music · 125 BPM</p></div>
+      <a class="save" download href="exploration.txt">.txt ↓</a></header>
+      <p class="mode">Osien järjestys · 56 sykliä</p>
+      <div class="bars" aria-label="Osien kestot tahteina"><b style="flex:8">8</b><b style="flex:8">8</b><b style="flex:8">8</b><b style="flex:8">8</b><b style="flex:8">8</b><b style="flex:16">16</b></div>
+      <dl><dt>Soundit</dt><dd>triangle, pink, white, wt_digital, pulse, square, saw</dd>
+      <dt>Tekniikat</dt><dd>lpf, bpf, delay, pan, phaser, drive, arp, width, mask, gain, pitch</dd></dl>
+      <footer><a href="https://github.com/atraeus7/strudel_loops/blob/9467c2961c06f7d0437eca7ce2e321a9f4d8bf5e/video_game/exploration.js" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://github.com/atraeus7/strudel_loops/blob/9467c2961c06f7d0437eca7ce2e321a9f4d8bf5e/LICENSE" rel="noreferrer">CC0 ↗</a></footer>
+    </article>
+    <article>
+      <header><div><h3><a href="example-track.txt">Example Track</a></h3>
+      <p class="credit">RainerGewalt · Track Forge · Electronic · 100 BPM</p></div>
+      <a class="save" download href="example-track.txt">.txt ↓</a></header>
+      <p class="mode">Osien järjestys · 50 sykliä</p>
+      <div class="bars" aria-label="Osien kestot tahteina"><b style="flex:10">10</b><b style="flex:10">10</b><b style="flex:15">15</b><b style="flex:15">15</b></div>
+      <dl><dt>Soundit</dt><dd>sine, triangle, white, sawtooth, brown</dd>
+      <dt>Tekniikat</dt><dd>lpf, hpf, room, drive, variation, swing, width, mask, pitch</dd></dl>
+      <footer><a href="https://github.com/RainerGewalt/track-forge/blob/439372260a149426ef631a40e5d1d3dc8e97de94/src/pieces/example-track/main.strudel" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://github.com/RainerGewalt/track-forge/blob/439372260a149426ef631a40e5d1d3dc8e97de94/src/pieces/example-track/LICENSE.md" rel="noreferrer">CC0 ↗</a></footer>
+    </article>
+    <article>
+      <header><div><h3><a href="workshop.txt">Inspiritus Workshop Nights</a></h3>
+      <p class="credit">John Oestmann · Electronic · 120 BPM</p></div>
+      <a class="save" download href="workshop.txt">.txt ↓</a></header>
+      <p class="mode">Eripituiset syklit · 38 sykliä</p>
+      <div class="bars" aria-label="Osien kestot tahteina"><b style="flex:4">4</b><b style="flex:4">4</b><b style="flex:4">4</b><b style="flex:4">4</b><b style="flex:4">4</b><b style="flex:4">4</b><b style="flex:4">4</b><b style="flex:4">4</b><b style="flex:4">4</b><b style="flex:2">2</b></div>
+      <dl><dt>Soundit</dt><dd>linnlm2_bd, dr550_bd, akaimpc60_rim, ace_perc, akaixr10_tb, gm_pad_halo, gm_lead_5_charang, ajkpercusyn_sd, compurhythm1000_sd, korgkpr77_sd</dd>
+      <dt>Tekniikat</dt><dd>lpf, hpf, room, delay, pan, euclid, swing, mask, gain, pianoroll</dd></dl>
+      <footer><a href="https://johnoestmannmusic.com/wp-content/uploads/2026/05/INSPIRITUS_WORKSHOP_NIGHTS-SOURCE.txt" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://johnoestmannmusic.com/inspiritus-workshop-nights/" rel="noreferrer">CC0 ↗</a></footer>
+    </article>
+    <article>
+      <header><div><h3><a href="totaled-blues.txt">Totaled Blues</a></h3>
+      <p class="credit">anultravioletaurora · Blues · 120 BPM</p></div>
+      <a class="save" download href="totaled-blues.txt">.txt ↓</a></header>
+      <p class="mode">Aikamaskit · 44 sykliä</p>
+      <div class="bars" aria-label="Osien kestot tahteina"><b style="flex:4">4</b><b style="flex:4">4</b><b style="flex:4">4</b><b style="flex:4">4</b><b style="flex:4">4</b><b style="flex:7">7</b><b style="flex:1">1</b><b style="flex:8">8</b><b style="flex:4">4</b><b style="flex:2">2</b><b style="flex:1">1</b><b style="flex:1">1</b></div>
+      <dl><dt>Soundit</dt><dd>gm_acoustic_bass, gretsch, piano, gm_drawbar_organ, gm_electric_guitar_jazz, gm_tenor_sax, gm_trumpet, gm_electric_guitar_clean</dd>
+      <dt>Tekniikat</dt><dd>room, drive, voicing, swing, mask, gain</dd></dl>
+      <footer><a href="https://github.com/anultravioletaurora/Music/blob/54541941136abd1d97e8350de7b95437b338c188/Jellify%202.0%20Trailer/Totaled%20Blues.js" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://github.com/anultravioletaurora/Music/blob/54541941136abd1d97e8350de7b95437b338c188/LICENSE" rel="noreferrer">CC0 ↗</a></footer>
+    </article>
+    <article>
+      <header><div><h3><a href="waves.txt">Waves</a></h3>
+      <p class="credit">atraeus7 · Ambient · 85 BPM</p></div>
+      <a class="save" download href="waves.txt">.txt ↓</a></header>
+      <p class="mode">Osien järjestys · 40 sykliä</p>
+      <div class="bars" aria-label="Osien kestot tahteina"><b style="flex:16">16</b><b style="flex:8">8</b><b style="flex:8">8</b><b style="flex:8">8</b></div>
+      <dl><dt>Soundit</dt><dd>wt_digital, brown, white, gm_choir_aahs, sine</dd>
+      <dt>Tekniikat</dt><dd>lpf, hpf, room, delay, phaser, envelope, variation, tremolo, slice</dd></dl>
+      <footer><a href="https://github.com/atraeus7/strudel_loops/blob/9467c2961c06f7d0437eca7ce2e321a9f4d8bf5e/ambient/waves.js" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://github.com/atraeus7/strudel_loops/blob/9467c2961c06f7d0437eca7ce2e321a9f4d8bf5e/LICENSE" rel="noreferrer">CC0 ↗</a></footer>
+    </article>
+    <article>
+      <header><div><h3><a href="nitrous.txt">Nitrous</a></h3>
+      <p class="credit">anultravioletaurora · Psychedelic rock · 90 BPM</p></div>
+      <a class="save" download href="nitrous.txt">.txt ↓</a></header>
+      <p class="mode">Osien järjestys · 33 sykliä</p>
+      <div class="bars" aria-label="Osien kestot tahteina"><b style="flex:3">3</b><b style="flex:3">3</b><b style="flex:3">3</b><b style="flex:3">3</b><b style="flex:3">3</b><b style="flex:6">6</b><b style="flex:6">6</b><b style="flex:3">3</b><b style="flex:2">2</b><b style="flex:1">1</b></div>
+      <dl><dt>Soundit</dt><dd>gm_electric_bass_finger, RolandR8, sh, gretsch, tabla, gm_electric_guitar_clean, tb, gm_drawbar_organ</dd>
+      <dt>Tekniikat</dt><dd>room, delay, phaser, drive, voicing, mask</dd></dl>
+      <footer><a href="https://github.com/anultravioletaurora/Music/blob/54541941136abd1d97e8350de7b95437b338c188/Jellify%202.0%20Trailer/Nitrous.js" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://github.com/anultravioletaurora/Music/blob/54541941136abd1d97e8350de7b95437b338c188/LICENSE" rel="noreferrer">CC0 ↗</a></footer>
+    </article>
+    <article>
+      <header><div><h3><a href="threadchains.txt">Threadchains of the Awe-Space</a></h3>
+      <p class="credit">John Oestmann · Percussion · 155 BPM</p></div>
+      <a class="save" download href="threadchains.txt">.txt ↓</a></header>
+      <p class="mode">Eripituiset syklit · 23 sykliä</p>
+      <div class="bars" aria-label="Osien kestot tahteina"><b style="flex:1">1</b><b style="flex:2">2</b><b style="flex:2">2</b><b style="flex:3">3</b><b style="flex:1">1</b><b style="flex:3">3</b><b style="flex:1">1</b><b style="flex:1">1</b><b style="flex:2">2</b><b style="flex:1">1</b><b style="flex:1">1</b><b style="flex:5">5</b></div>
+      <dl><dt>Soundit</dt><dd>bossdr110_hh, bossdr220_perc, 9000_rd, alesishr16_cp, microrhythmer12_sd, rolandcompurhythm8000_oh, univoxmicrorhythmer12_sd</dd>
+      <dt>Tekniikat</dt><dd>hpf, room, delay, pan, gain</dd></dl>
+      <footer><a href="https://johnoestmannmusic.com/wp-content/uploads/2026/05/THREADCHAINS_OF_THE_AWE-SPACE-SOURCE.txt" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://johnoestmannmusic.com/threadchains-of-the-awe-space/" rel="noreferrer">CC0 ↗</a></footer>
+    </article>
+    <article>
+      <header><div><h3><a href="nitrograss.txt">Nitrograss</a></h3>
+      <p class="credit">anultravioletaurora · Bluegrass · 150 BPM</p></div>
+      <a class="save" download href="nitrograss.txt">.txt ↓</a></header>
+      <p class="mode">Osien järjestys · 55 sykliä</p>
+      <div class="bars" aria-label="Osien kestot tahteina"><b style="flex:5">5</b><b style="flex:5">5</b><b style="flex:5">5</b><b style="flex:5">5</b><b style="flex:5">5</b><b style="flex:10">10</b><b style="flex:10">10</b><b style="flex:5">5</b><b style="flex:3">3</b><b style="flex:2">2</b></div>
+      <dl><dt>Soundit</dt><dd>gm_banjo, gretsch, gm_acoustic_bass, gm_acoustic_guitar_steel, gm_fiddle</dd>
+      <dt>Tekniikat</dt><dd>hpf, room, voicing, mask</dd></dl>
+      <footer><a href="https://github.com/anultravioletaurora/Music/blob/54541941136abd1d97e8350de7b95437b338c188/Jellify%202.0%20Trailer/Nitrograss.js" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://github.com/anultravioletaurora/Music/blob/54541941136abd1d97e8350de7b95437b338c188/LICENSE" rel="noreferrer">CC0 ↗</a></footer>
+    </article>
+    <article>
+      <header><div><h3><a href="discovery-squad.txt">Discovery Squad</a></h3>
+      <p class="credit">John Oestmann · Electronic · 140 BPM</p></div>
+      <a class="save" download href="discovery-squad.txt">.txt ↓</a></header>
+      <p class="mode">Eripituiset syklit · 40 sykliä</p>
+      <div class="bars" aria-label="Osien kestot tahteina"><b style="flex:1">1</b><b style="flex:3">3</b><b style="flex:4">4</b><b style="flex:12">12</b><b style="flex:4">4</b><b style="flex:12">12</b><b style="flex:4">4</b></div>
+      <dl><dt>Soundit</dt><dd>tri, gm_fx_echoes, gm_fx_crystal, gm_epiano1, gm_acoustic_bass, bd, bossdr110, sd, hh, gm_fx_brightness, gm_electric_guitar_jazz</dd>
+      <dt>Tekniikat</dt><dd>lpf, room, delay, pan, envelope, tremolo, gain, pianoroll</dd></dl>
+      <footer><a href="https://johnoestmannmusic.com/wp-content/uploads/2026/04/DISCOVERYSQUAD-SOURCE.txt" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://johnoestmannmusic.com/discovery-squad/" rel="noreferrer">CC0 ↗</a></footer>
+    </article></section>
+<h2 id="loops">Kuviot</h2>
+<section>
+    <article>
+      <header><div><h3><a href="disc-ii.txt">Disc II</a></h3>
+      <p class="credit">John Oestmann · Ambient · 100 BPM</p></div>
+      <a class="save" download href="disc-ii.txt">.txt ↓</a></header>
+      <p class="mode">Kuvio</p>
+      
+      <dl><dt>Soundit</dt><dd>gm_fx_echoes, gm_electric_guitar_muted, compurhythm1000, bd, cp, hh, oh, white</dd>
+      <dt>Tekniikat</dt><dd>lpf, hpf, room, delay, pan, vibrato, gain, pianoroll</dd></dl>
+      <footer><a href="https://johnoestmannmusic.com/wp-content/uploads/2026/03/Disc_II-SOURCE.txt" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://johnoestmannmusic.com/disc-ii/" rel="noreferrer">CC0 ↗</a></footer>
+    </article>
+    <article>
+      <header><div><h3><a href="melanko.txt">Melanko</a></h3>
+      <p class="credit">BasClason · Trance · 142 BPM</p></div>
+      <a class="save" download href="melanko.txt">.txt ↓</a></header>
+      <p class="mode">Kuvio</p>
+      
+      <dl><dt>Soundit</dt><dd>bd, hh, sh, oh, sd, supersaw, sine, saw</dd>
+      <dt>Tekniikat</dt><dd>lpf, hpf, room, delay, pan, drive, duck, width, compressor, slider, gain</dd></dl>
+      <footer><a href="https://github.com/BasClason/StrudelScripts/blob/dea1969eba69e7f1df985750c0ff9f903d0158a5/Melanko" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://github.com/BasClason/StrudelScripts/blob/dea1969eba69e7f1df985750c0ff9f903d0158a5/LICENSE" rel="noreferrer">CC0 ↗</a></footer>
+    </article>
+    <article>
+      <header><div><h3><a href="pannekoek.txt">Pannekoek</a></h3>
+      <p class="credit">BasClason · Trance · 140 BPM</p></div>
+      <a class="save" download href="pannekoek.txt">.txt ↓</a></header>
+      <p class="mode">Kuvio</p>
+      
+      <dl><dt>Soundit</dt><dd>supersaw, saw, sine, bd, hihat, clap</dd>
+      <dt>Tekniikat</dt><dd>lpf, hpf, room, delay, drive, width, compressor, slider, gain</dd></dl>
+      <footer><a href="https://github.com/BasClason/StrudelScripts/blob/dea1969eba69e7f1df985750c0ff9f903d0158a5/Pannekoek" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://github.com/BasClason/StrudelScripts/blob/dea1969eba69e7f1df985750c0ff9f903d0158a5/LICENSE" rel="noreferrer">CC0 ↗</a></footer>
+    </article>
+    <article>
+      <header><div><h3><a href="wb26-01.txt">wb26-01</a></h3>
+      <p class="credit">BasClason · Techno · 140 BPM</p></div>
+      <a class="save" download href="wb26-01.txt">.txt ↓</a></header>
+      <p class="mode">Kuvio</p>
+      
+      <dl><dt>Soundit</dt><dd>supersaw, sawtooth, sine, bd, hihat, clap</dd>
+      <dt>Tekniikat</dt><dd>lpf, room, delay, pan, drive, duck, width, compressor, slider, gain</dd></dl>
+      <footer><a href="https://github.com/BasClason/StrudelScripts/blob/dea1969eba69e7f1df985750c0ff9f903d0158a5/wb26-01" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://github.com/BasClason/StrudelScripts/blob/dea1969eba69e7f1df985750c0ff9f903d0158a5/LICENSE" rel="noreferrer">CC0 ↗</a></footer>
+    </article>
+    <article>
+      <header><div><h3><a href="wb26-02.txt">wb26-02</a></h3>
+      <p class="credit">BasClason · Techno · 142 BPM</p></div>
+      <a class="save" download href="wb26-02.txt">.txt ↓</a></header>
+      <p class="mode">Kuvio</p>
+      
+      <dl><dt>Soundit</dt><dd>rolandtr909, BD, hh, oh, sawtooth, supersaw, sine, saw</dd>
+      <dt>Tekniikat</dt><dd>lpf, room, delay, drive, duck, width, compressor, slider, mask, gain</dd></dl>
+      <footer><a href="https://github.com/BasClason/StrudelScripts/blob/dea1969eba69e7f1df985750c0ff9f903d0158a5/wb26-02" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://github.com/BasClason/StrudelScripts/blob/dea1969eba69e7f1df985750c0ff9f903d0158a5/LICENSE" rel="noreferrer">CC0 ↗</a></footer>
+    </article>
+    <article>
+      <header><div><h3><a href="dance-loop.txt">Dance Loop</a></h3>
+      <p class="credit">atraeus7 · Dance · 140 BPM</p></div>
+      <a class="save" download href="dance-loop.txt">.txt ↓</a></header>
+      <p class="mode">Kuvio</p>
+      
+      <dl><dt>Soundit</dt><dd>tr909, bd, sd, supersaw, white, gm_shanai, gm_electric_guitar_muted</dd>
+      <dt>Tekniikat</dt><dd>lpf, hpf, bpf, room, delay, pan, phaser, drive, duck, width, compressor, scope</dd></dl>
+      <footer><a href="https://github.com/atraeus7/strudel_loops/blob/9467c2961c06f7d0437eca7ce2e321a9f4d8bf5e/dance/dance_loop.js" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://github.com/atraeus7/strudel_loops/blob/9467c2961c06f7d0437eca7ce2e321a9f4d8bf5e/LICENSE" rel="noreferrer">CC0 ↗</a></footer>
+    </article>
+    <article>
+      <header><div><h3><a href="solnedgangen.txt">Solnedgangen</a></h3>
+      <p class="credit">atraeus7 · Hip hop</p></div>
+      <a class="save" download href="solnedgangen.txt">.txt ↓</a></header>
+      <p class="mode">Kuvio</p>
+      
+      <dl><dt>Soundit</dt><dd>gm_acoustic_guitar_nylon, brk, gm_violin, gm_pad_sweep, saw, gm_trumpet</dd>
+      <dt>Tekniikat</dt><dd>lpf, hpf, room, delay, envelope, voicing, arp, compressor, slice, mask, gain</dd></dl>
+      <footer><a href="https://github.com/atraeus7/strudel_loops/blob/9467c2961c06f7d0437eca7ce2e321a9f4d8bf5e/hiphop/solnedgangen.js" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://github.com/atraeus7/strudel_loops/blob/9467c2961c06f7d0437eca7ce2e321a9f4d8bf5e/LICENSE" rel="noreferrer">CC0 ↗</a></footer>
+    </article>
+    <article>
+      <header><div><h3><a href="trihop.txt">Trihop</a></h3>
+      <p class="credit">atraeus7 · Hip hop · 90 BPM</p></div>
+      <a class="save" download href="trihop.txt">.txt ↓</a></header>
+      <p class="mode">Kuvio</p>
+      
+      <dl><dt>Soundit</dt><dd>bd, rim, hh, gm_epiano1, gm_fretless_bass</dd>
+      <dt>Tekniikat</dt><dd>lpf, room, delay, voicing</dd></dl>
+      <footer><a href="https://github.com/atraeus7/strudel_loops/blob/9467c2961c06f7d0437eca7ce2e321a9f4d8bf5e/hiphop/trihop.js" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://github.com/atraeus7/strudel_loops/blob/9467c2961c06f7d0437eca7ce2e321a9f4d8bf5e/LICENSE" rel="noreferrer">CC0 ↗</a></footer>
+    </article>
+    <article>
+      <header><div><h3><a href="vamp.txt">Vamp</a></h3>
+      <p class="credit">atraeus7 · Techno · 140 BPM</p></div>
+      <a class="save" download href="vamp.txt">.txt ↓</a></header>
+      <p class="mode">Kuvio</p>
+      
+      <dl><dt>Soundit</dt><dd>ry30_bd, wt_01, wt_02, wt_03</dd>
+      <dt>Tekniikat</dt><dd>lpf, bpf, delay, pan, fm, drive, duck, width, compressor</dd></dl>
+      <footer><a href="https://github.com/atraeus7/strudel_loops/blob/9467c2961c06f7d0437eca7ce2e321a9f4d8bf5e/techno/vamp.js" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://github.com/atraeus7/strudel_loops/blob/9467c2961c06f7d0437eca7ce2e321a9f4d8bf5e/LICENSE" rel="noreferrer">CC0 ↗</a></footer>
+    </article>
+    <article>
+      <header><div><h3><a href="woodchips.txt">Woodchips</a></h3>
+      <p class="credit">atraeus7 · Game music · 155 BPM</p></div>
+      <a class="save" download href="woodchips.txt">.txt ↓</a></header>
+      <p class="mode">Kuvio</p>
+      
+      <dl><dt>Soundit</dt><dd>pulse, white, pink</dd>
+      <dt>Tekniikat</dt><dd>lpf, hpf, drive, compressor, mask, pitch</dd></dl>
+      <footer><a href="https://github.com/atraeus7/strudel_loops/blob/9467c2961c06f7d0437eca7ce2e321a9f4d8bf5e/video_game/woodchips.js" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://github.com/atraeus7/strudel_loops/blob/9467c2961c06f7d0437eca7ce2e321a9f4d8bf5e/LICENSE" rel="noreferrer">CC0 ↗</a></footer>
+    </article>
+    <article>
+      <header><div><h3><a href="daily-2026-01-02.txt">2026-01-02</a></h3>
+      <p class="credit">創好リナ · neverclear86 · Electronic · 130 BPM</p></div>
+      <a class="save" download href="daily-2026-01-02.txt">.txt ↓</a></header>
+      <p class="mode">Kuvio</p>
+      
+      <dl><dt>Soundit</dt><dd>sawtooth, tr909, bd, sd, hh, square</dd>
+      <dt>Tekniikat</dt><dd>room, voicing, variation, scope, pianoroll</dd></dl>
+      <footer><a href="https://github.com/neverclear86/strudel-records/blob/980005dbcf34c089102aa28495f74a48fe5b0dd0/daily/2026-01-02.js" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://github.com/neverclear86/strudel-records/blob/980005dbcf34c089102aa28495f74a48fe5b0dd0/LICENSE" rel="noreferrer">CC0 ↗</a></footer>
+    </article>
+    <article>
+      <header><div><h3><a href="daily-2026-01-03.txt">2026-01-03</a></h3>
+      <p class="credit">創好リナ · neverclear86 · Electronic · 150 BPM</p></div>
+      <a class="save" download href="daily-2026-01-03.txt">.txt ↓</a></header>
+      <p class="mode">Kuvio</p>
+      
+      <dl><dt>Soundit</dt><dd>tr909, bd, clap, hh, oh, sine, sawtooth, supersaw</dd>
+      <dt>Tekniikat</dt><dd>lpf, room, voicing, variation, mask, pianoroll</dd></dl>
+      <footer><a href="https://github.com/neverclear86/strudel-records/blob/980005dbcf34c089102aa28495f74a48fe5b0dd0/daily/2026-01-03.js" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://github.com/neverclear86/strudel-records/blob/980005dbcf34c089102aa28495f74a48fe5b0dd0/LICENSE" rel="noreferrer">CC0 ↗</a></footer>
+    </article>
+    <article>
+      <header><div><h3><a href="daily-2026-01-05.txt">2026-01-05</a></h3>
+      <p class="credit">創好リナ · neverclear86 · Electronic · 160 BPM</p></div>
+      <a class="save" download href="daily-2026-01-05.txt">.txt ↓</a></header>
+      <p class="mode">Kuvio</p>
+      
+      <dl><dt>Soundit</dt><dd>bd, xr10, sd, hh, supersaw, sawtooth, sine</dd>
+      <dt>Tekniikat</dt><dd>lpf, room, envelope, voicing, variation, mask, scope, pianoroll</dd></dl>
+      <footer><a href="https://github.com/neverclear86/strudel-records/blob/980005dbcf34c089102aa28495f74a48fe5b0dd0/daily/2026-01-05.js" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://github.com/neverclear86/strudel-records/blob/980005dbcf34c089102aa28495f74a48fe5b0dd0/LICENSE" rel="noreferrer">CC0 ↗</a></footer>
+    </article>
+    <article>
+      <header><div><h3><a href="a-structure-in-sound.txt">A Structure in Sound</a></h3>
+      <p class="credit">DJ Terefang · Electronic · 80 BPM</p></div>
+      <a class="save" download href="a-structure-in-sound.txt">.txt ↓</a></header>
+      <p class="mode">Kuvio</p>
+      
+      <dl><dt>Soundit</dt><dd>bytebeat, bd, kawai</dd>
+      <dt>Tekniikat</dt><dd>room, delay, envelope, slider, mask, gain, scope</dd></dl>
+      <footer><a href="https://github.com/terefang/strudel-tunes/blob/303c3178d0f8351ddc9539c4c11b5b6a59c06e5b/tune_a_structure_in_sound.md" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://github.com/terefang/strudel-tunes/blob/303c3178d0f8351ddc9539c4c11b5b6a59c06e5b/LICENSE" rel="noreferrer">CC0 ↗</a></footer>
+    </article>
+    <article>
+      <header><div><h3><a href="breaks-junking.txt">Break Junking</a></h3>
+      <p class="credit">DJ Terefang · Breakbeat</p></div>
+      <a class="save" download href="breaks-junking.txt">.txt ↓</a></header>
+      <p class="mode">Kuvio</p>
+      
+      <dl><dt>Soundit</dt><dd>breaks, sine, supersaw</dd>
+      <dt>Tekniikat</dt><dd>room, delay, fm, envelope, slider, gain, scope</dd></dl>
+      <footer><a href="https://github.com/terefang/strudel-tunes/blob/303c3178d0f8351ddc9539c4c11b5b6a59c06e5b/tune_breaks_junking.md" rel="noreferrer">Alkuperäinen koodi ↗</a>
+      <a href="https://github.com/terefang/strudel-tunes/blob/303c3178d0f8351ddc9539c4c11b5b6a59c06e5b/LICENSE" rel="noreferrer">CC0 ↗</a></footer>
+    </article></section>
+</body></html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Astraman · Sources &amp; credits</title>
+  <style>
+    :root {color-scheme: dark; font: 16px/1.6 system-ui, sans-serif; background: #101015; color: #e9e9ee}
+    body {max-width: 46rem; margin: auto; padding: 3rem 6vw 5rem}
+    a {color: #c9b8ff; text-underline-offset: .22em; overflow-wrap: anywhere}
+    p {color: #c4c4cf}
+    h1 {font-size: clamp(2rem, 5vw, 3rem); margin: .25em 0; line-height: 1.15; letter-spacing: -.03em}
+    h2 {margin-top: 2rem; font-size: 1.32rem}
+    li {margin-bottom: .65rem}
+    ul {padding-inline-start: 1.3rem}
+    strong, li::marker {color: #ffae83}
+    section {border-top: 1px solid #393944; margin-top: 2rem}
+  </style>
+</head>
+<body>
+  <main>
+    <strong>Astraman</strong>
+    <h1>Sources and credits</h1>
+    <p><a href="https://github.com/eerolag/astraman">Astraman source code</a> · <a href="../Strudel-AGPL.txt">AGPL-3.0+</a> · <a href="../licenses/THIRD-PARTY.txt">Software and font licenses</a></p>
+    <p lang="fi">Autovalinta käyttää valmiista kirjastoista vain CC0-ääniä. Salamander Grand ja Mridangam valitaan käsin. Löydät alta niiden tekijät ja käyttöehdot sekä biisiesikuvien lähteet. Omien tuontiesi ehdot määräytyvät niiden lähteen mukaan.</p>
+    <p>The automatic picker uses only CC0 recordings from these packs. Select the credited piano or mridangam by hand and review the linked terms before sharing. Your own imports have their own terms.</p>
+    <section>
+      <h2>28 Strudel sources · CC0 1.0</h2>
+      <p lang="fi">Avaa <a href="../strudel/index.html">Strudel-hakemisto</a> tai lataa <a href="../strudel/Strudel-CC0.zip" download>koodipaketti</a>. Jokaisella lähteellä on tekijä- ja lisenssilinkit. Mukana on vain koodi, joten mahdollisten ulkoisten samplejen käyttöehdot tulee tarkistaa erikseen.</p>
+      <p><a href="../strudel/index.csv">Track index</a> · <a href="../strudel/manifest.json">Source links and SHA-256 digests</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Only the source texts are included. Referenced recordings and samples have their own terms.</p>
+      <p>Source analysis uses <a href="../Acorn-MIT.txt">Acorn · MIT</a>.</p>
+    </section>
+    <section>
+      <h2>393 playable samples</h2>
+      <p>These are selections from <a href="https://github.com/felixroos/dough-samples/tree/9eacfc86ec4393e68a463ff52b01c19cfaa77f38">Strudel’s sample maps</a> and the <a href="https://github.com/tidalcycles/Clean-Samples">TidalCycles sample collection</a>. Astraman trimmed and faded individual recordings, adjusted peaks, resampled them to 48 kHz and encoded them as 16-bit FLAC. Some tails were shortened. Each file retains the terms listed below.</p>
+      <h3>326 sounds · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></h3>
+      <ul>
+        <li><a href="https://github.com/sgossner/VCSL">VCSL</a> · 167 selections from the Versilian Community Sample Library, Sam Gossner and contributors.</li>
+        <li><a href="https://github.com/tidalcycles/sounds-tr808-fischer">TR-808 Rhythm Composer</a> · 116 drum hits recorded by Michael Fischer of Technopolis.</li>
+        <li><a href="https://github.com/cleary/samples-flbass">Fretless bass</a> · 14 articulations and registers from cleary.</li>
+        <li><a href="https://github.com/cleary/samples-cello-bowed">Bowed cello</a> and <a href="https://github.com/cleary/samples-cello-plucked">plucked cello</a> · 11 bowed and 9 plucked notes by Trevor Exter and cleary.</li>
+        <li><a href="https://github.com/thgrund/samples-ukulele">Ukulele</a> · 9 notes from thgrund.</li>
+      </ul>
+      <h3>28 piano notes · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></h3>
+      <p><a href="https://archive.org/details/SalamanderGrandPianoV3">Salamander Grand Piano V3</a> by Alexander Holm. Trimmed, faded, level adjusted and re-encoded for Astraman.</p>
+      <h3>39 drum hits · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></h3>
+      <p><a href="https://github.com/yaxu/mrid">Mridangam</a> © 2022 Arthur Carabott. Performed by Harishankar V Menon. Trimmed, faded, level adjusted and re-encoded for Astraman. These adapted samples are distributed under the same CC BY-SA 4.0 license.</p>
+      <p><a href="./manifest.json">File manifest</a> · Match the sample identifier in your score to its name, source revision, original URL and original SHA-256 digest.</p>
+    </section>
+    <section>
+      <h2>223 musical references</h2>
+      <p lang="fi">Biisien esikuvista säilytetään mittaustulokset. Astraman soveltaa niitä oman kappaleesi säveliin, rytmiin ja sointiväriin. Kirjastossa on lisäksi 12 Astramanille sävellettyä, soitettavaa Strudel-sovitusta.</p>
+      <h3>70 sound profiles · Free Music Archive</h3>
+      <p>Derived from the published metadata and features of <a href="https://github.com/mdeff/fma">FMA: A Dataset for Music Analysis</a> by Michaël Defferrard, Kirell Benzi, Pierre Vandergheynst and Xavier Bresson (2017), licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+      <p>Astraman selected tracks marked CC0 in that dataset. The reference entries list the artists, titles, genres and source links. We rounded the spectral centroid, its standard deviation and spectral roll-off, and converted the variation in RMS energy to a percentage of its mean. A tempo is shown only when provided in the title. No track audio is bundled. Source links reflect the archived metadata and may change.</p>
+      <h3>153 rhythm profiles · John Walsh</h3>
+      <p>Derived from public-domain printed music in <a href="https://trillian.mit.edu/~jc/music/book/JohnWalsh/">John Chambers’ collection of Walsh transcriptions</a>. We studied 55 tunes in <cite>The Dancing-Master</cite>, printed by W. Pearson for John Walsh in London around 1709, and 98 in <cite>The Compleat Country Dancing-Master</cite>, printed by John Walsh in London around 1740.</p>
+      <p>We counted attacks, offbeat entries, short notes, repeated and rising notes, estimated phrase length, and measured variation in density. Only aggregate values, meter and source details are included. New parts follow the notes and tempo of the current session.</p>
+    </section>
+    <section>
+      <h2>Live code</h2>
+      <p><a href="https://strudel.cc/">Strudel</a> supplies pattern timing, Mini notation and piano roll drawing. The app adds a restricted editor, Web Audio instruments, spectrum and oscilloscope views. <a href="/Strudel-AGPL.txt">AGPL-3.0</a></p>
+    </section>
+  </main>
+</body>
+</html>

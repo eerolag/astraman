@@ -1,0 +1,314 @@
+/* The six live controls use the same automation as the audio graph. */
+.mixer .sectionHead {
+  gap: 9px;
+}
+.mixer h2 {
+  margin-right: auto;
+}
+.mixer .soundPicker {
+  margin-left: 0;
+}
+.motionSwitch {
+  color: var(--light);
+  height: 31px;
+  padding: 0 10px;
+  border-radius: 8px;
+  font-size: 0.81rem;
+  gap: 6px;
+  border: 1px solid #3c3a45;
+}
+.motionSwitch[aria-pressed='true'] {
+  color: #ceafff;
+  background: #30253e;
+  border-color: #523d68;
+}
+.motionSwitch:hover {
+  background: #382d44;
+}
+.mixer .strip .assigned {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+  color: var(--range);
+  font-size: 0.72rem;
+  text-align: left;
+  height: 19px;
+}
+.mixer .strip:not(.active) .assigned {
+  color: var(--muted);
+}
+.knobs {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: clamp(7px, 1vw, 22px);
+  margin-top: 12px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.dialCell {
+  position: relative;
+  min-width: 0;
+}
+.dial {
+  display: flex;
+  gap: clamp(4px, 0.51vw, 10px);
+  position: relative;
+  align-items: center;
+  --amount: 0;
+  --knob: #bca2fc;
+  min-width: 0;
+  user-select: none;
+  transition: color 0.15s;
+  border-radius: 6px;
+  color: #d4d2dd;
+}
+.dialCell:nth-child(2) .dial,
+.dialCell:nth-child(5) .dial {
+  --knob: #8eccf8;
+}
+.dialCell:first-child .dial,
+.dialCell:nth-child(4) .dial {
+  --knob: #c5a5fd;
+}
+.dialCell:nth-child(3) .dial,
+.dialCell:last-child .dial {
+  --knob: #ffa36f;
+}
+.dialCell.pinned .dial {
+  --knob: #ffc686;
+}
+.dial:hover,
+.dial:focus-within {
+  color: white;
+}
+.dial:has(:focus-visible) {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.dial input[type='range'] {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: ns-resize;
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+.wheel {
+  display: block;
+  position: relative;
+  width: clamp(33px, 2.9vw, 47px);
+  flex-shrink: 0;
+  aspect-ratio: 1/1;
+}
+.wheel svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.wheel path {
+  fill: none;
+  stroke-width: 2.55;
+  stroke-linecap: round;
+}
+.wheel .rim {
+  stroke: #42424d;
+}
+.wheel .arc {
+  stroke: var(--knob);
+  stroke-dasharray: var(--amount) 110;
+}
+.wheel i {
+  position: absolute;
+  inset: 17%;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #3a3944, #24242c);
+  border: 1px solid #494854;
+  box-shadow: 0 2px 3px #0005;
+}
+.wheel i:after {
+  content: '';
+  position: absolute;
+  top: 6%;
+  left: calc(50% - 1px);
+  width: 2px;
+  height: 36%;
+  background: #fbfaff;
+  border-radius: 2px;
+  transform-origin: 50% 122.222%;
+  transform: rotate(calc((var(--amount) * 2.7 - 135) * 1deg));
+}
+.dialText {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  font:
+    650 0.78rem/1.35 Manrope,
+    sans-serif;
+}
+.dial output {
+  font: 500 0.72rem/1.48 var(--mono);
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.dialCell button.release {
+  position: absolute;
+  bottom: -6px;
+  left: -3px;
+  color: #ffc180;
+  background: #302829;
+  border-radius: 7px;
+  width: 22px;
+  height: 22px;
+}
+@media (min-width: 901px) {
+  .workspace main {
+    grid-template-rows: auto minmax(155px, 1fr) auto;
+  }
+  .workspace main .art {
+    height: clamp(168px, min(22vh, 17vw), 282px);
+  }
+  .workspace main .score pre {
+    padding: 10px 0;
+  }
+  .workspace main pre.dense code {
+    line-height: 1.62;
+  }
+  .workspace main .mixer {
+    padding-bottom: 15px;
+  }
+  .workspace main .score .sectionHead {
+    min-height: 51px;
+  }
+}
+@media (min-width: 901px) and (max-height: 809px) {
+  .workspace main .art {
+    height: clamp(150px, 21.6vh, 175px);
+    padding-top: 18px;
+  }
+  .workspace main .mixer {
+    padding-bottom: 10px;
+  }
+  .workspace main .knobs {
+    padding-top: 9px;
+    margin-top: 8px;
+  }
+  .workspace main .wheel {
+    width: 36px;
+  }
+  .workspace main .transport {
+    height: 65px;
+  }
+  .workspace main .score .sectionHead {
+    min-height: 44px;
+  }
+}
+@media (min-width: 901px) and (max-width: 1032px), (min-width: 1200px) and (max-width: 1325px) {
+  .workspace main .knobs .wheel {
+    width: 30px;
+  }
+  .dialText {
+    font-size: 0.72rem;
+  }
+  .knobs {
+    gap: 4px;
+  }
+  .dial {
+    gap: 3px;
+  }
+}
+@media (max-width: 900px) {
+  .knobs {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px 10px;
+    padding-top: 19px;
+    margin-top: 19px;
+  }
+  .wheel {
+    width: 42px;
+  }
+  .dial {
+    gap: 8px;
+  }
+  .mixer .sectionHead {
+    gap: 5px;
+  }
+  .dialText {
+    font-size: 0.8rem;
+  }
+}
+@media (min-width: 901px) and (max-width: 950px) {
+  .workspace main .knobs .wheel {
+    width: 27px;
+  }
+  .dial {
+    gap: 2px;
+  }
+}
+@media (max-width: 400px) {
+  .mixer .soundPicker,
+  .motionSwitch {
+    font-size: 0.75rem;
+    gap: 3px;
+    padding: 0 7px;
+  }
+  .mixer .sectionHead h2 {
+    font-size: 0.94rem;
+    gap: 4px;
+  }
+  .mixer .sectionHead h2 svg {
+    display: none;
+  }
+  .dial {
+    gap: 5px;
+  }
+  .wheel {
+    width: 36px;
+  }
+  .dialText {
+    font-size: 0.74rem;
+  }
+  .knobs {
+    gap: 12px 6px;
+  }
+}
+@media (max-width: 350px) {
+  .mixer .soundPicker {
+    padding: 0 6px;
+  }
+  .motionSwitch svg {
+    display: none;
+  }
+  .dial {
+    gap: 3px;
+  }
+  .wheel {
+    width: 31px;
+  }
+  .dialText {
+    font-size: 0.71rem;
+  }
+}
+.importLink {
+  border-top: 1px solid #393944;
+  display: flex;
+  align-items: center;
+  color: #cbb6fe;
+  margin-top: 11px;
+  min-height: 33px;
+  padding-top: 9px;
+  font-size: 0.8rem;
+}
+@media (max-height: 700px) {
+  .quickMenu .importLink {
+    margin-top: 5px;
+    min-height: 26px;
+    padding-top: 3px;
+  }
+  .quickMenu .soundList {
+    min-height: 60px;
+  }
+}

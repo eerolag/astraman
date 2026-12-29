@@ -1,0 +1,2753 @@
+{
+ "u_74afcdc5d382dde5b7db9812": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD0000.WAV",
+  "originalSHA256": "7bdb70b44c216ffd4b4188d49a868532f462c180fab1f087b0e75b5a9f40fa07",
+  "key": "bd0000",
+  "name": "808 Kick 0000"
+ },
+ "u_d85203ff21458b579ff6abe1": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD0010.WAV",
+  "originalSHA256": "2929f825db405543f8f1e1ef09e368d83421f030e249cb6a17e5a5ff34a882d6",
+  "key": "bd0010",
+  "name": "808 Kick 0010"
+ },
+ "u_bda8863964a784e09aa1c09d": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD0025.WAV",
+  "originalSHA256": "77b2648133000406d5add8f5890051d2300c7a1b5015d9800ff954b7a77a8cea",
+  "key": "bd0025",
+  "name": "808 Kick 0025"
+ },
+ "u_d1bbd0cdfb8007826c173afd": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD0050.WAV",
+  "originalSHA256": "7f25e10c782f4a99c57ca346743a912e9104a414a3a22d06595329b3370d4362",
+  "key": "bd0050",
+  "name": "808 Kick 0050"
+ },
+ "u_1c5e1ac6ba308c65ef7e0131": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD0075.WAV",
+  "originalSHA256": "75ab3c2b179c47c718a740dbae97f792442b739ca28df9e2ab59aea6c26b0496",
+  "key": "bd0075",
+  "name": "808 Kick 0075"
+ },
+ "u_44cf2734cc5b528d7b90ef0e": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD1000.WAV",
+  "originalSHA256": "c126eacc7ceaaf29fb9e7155a53a07ce0d2014c0795bc1ddcd28ea78ca02bac9",
+  "key": "bd1000",
+  "name": "808 Kick 1000"
+ },
+ "u_b3ff15ff1c637fcc8b8678d7": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD1010.WAV",
+  "originalSHA256": "e26156c1af24c999f2b817bfacbadd78b9c639a9b8439743bbea4378c54ff8e5",
+  "key": "bd1010",
+  "name": "808 Kick 1010"
+ },
+ "u_ecd708f72ec769c3ef005809": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD1025.WAV",
+  "originalSHA256": "7d8f85101121d895b28f734ff9e7f3da70f11eff33f306dc8fba61f934f43f20",
+  "key": "bd1025",
+  "name": "808 Kick 1025"
+ },
+ "u_92bfcdf2eb7d560499f68883": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD1050.WAV",
+  "originalSHA256": "f7841c9c577cd864e70df47899cdce43d63de60c96b54ad9e06daa69c4e1f6ff",
+  "key": "bd1050",
+  "name": "808 Kick 1050"
+ },
+ "u_cfc3346878c9ec9041784be0": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD1075.WAV",
+  "originalSHA256": "5345873e3d3a1a8ba131f3404bb026d3b0d247abfb18d42aa03fde1ba3ae3960",
+  "key": "bd1075",
+  "name": "808 Kick 1075"
+ },
+ "u_c88fc7f10ef1e11d640079a9": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD2500.WAV",
+  "originalSHA256": "27ce0d3966e9d50f684c6ec20f6e2edfc93dd47166a1f35574ff16607ca93c75",
+  "key": "bd2500",
+  "name": "808 Kick 2500"
+ },
+ "u_f91d3c9ee43526e34101c385": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD2510.WAV",
+  "originalSHA256": "7ef0803c4dc34bef9740be40bc42d7a0bb98a6951be9c3e97e4d1b184eed3e78",
+  "key": "bd2510",
+  "name": "808 Kick 2510"
+ },
+ "u_d5f284fafbcd4bab5e218856": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD2525.WAV",
+  "originalSHA256": "9a6500e746256c6a7dcbc70f65cde17a6d3713cfc879619e93079e540f06c741",
+  "key": "bd2525",
+  "name": "808 Kick 2525"
+ },
+ "u_8373a600e3ecf835cc75cc5e": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD2550.WAV",
+  "originalSHA256": "7cbfb54d75ced8060a28e5989e03cbc79d60d350d161da2228d4d53872f7d562",
+  "key": "bd2550",
+  "name": "808 Kick 2550"
+ },
+ "u_dff9fabcc95db0d101442ba3": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD2575.WAV",
+  "originalSHA256": "023f572ab99c32a2574d9dcbc2a73e398c95ac690ff87f8cd421684e22f8118a",
+  "key": "bd2575",
+  "name": "808 Kick 2575"
+ },
+ "u_57f6d11f7cc9c67ab6d93d5e": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD5000.WAV",
+  "originalSHA256": "1797f9240b5eb02b0c5e97e65ea22c85545cd99903e2789f0f860ee7da369085",
+  "key": "bd5000",
+  "name": "808 Kick 5000"
+ },
+ "u_b4a237abbc61be381c34ab2f": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD5010.WAV",
+  "originalSHA256": "42c7c5eebf440437479c9b351b9749b8cbcd08f3fb43b338c61cd28437b43a8d",
+  "key": "bd5010",
+  "name": "808 Kick 5010"
+ },
+ "u_20bece642effb0a2f0c913a9": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD5025.WAV",
+  "originalSHA256": "e03a495e6c436554bffbffea88f21232a425b32a958b7cb6b24d65a0cb396593",
+  "key": "bd5025",
+  "name": "808 Kick 5025"
+ },
+ "u_d1f0b04b2bb168d5a4b1a030": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD5050.WAV",
+  "originalSHA256": "2ca93cd7a3b19f6ec7fe26fefe51b89de69b7be7a87047ffc8ecd396064a8504",
+  "key": "bd5050",
+  "name": "808 Kick 5050"
+ },
+ "u_4eb94d945acec6bce6d524a4": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD5075.WAV",
+  "originalSHA256": "9ed0c14f09d091b78aa962bb0184813c02e6657857c86ff33c14b2f9daab6558",
+  "key": "bd5075",
+  "name": "808 Kick 5075"
+ },
+ "u_10edc7c8e089054643e47713": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD7500.WAV",
+  "originalSHA256": "d91601a7dee7a81a55a191024e0f6f756e69c4e09e33e820018a620ef27dfd2d",
+  "key": "bd7500",
+  "name": "808 Kick 7500"
+ },
+ "u_4b6804ba956e5d99f81378ce": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD7510.WAV",
+  "originalSHA256": "2ed856c1e4c7fcb9727fe436cadc5c52258eca4735013dd42813b28107e5cf48",
+  "key": "bd7510",
+  "name": "808 Kick 7510"
+ },
+ "u_f757d6570c5f607e94fd6a04": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD7525.WAV",
+  "originalSHA256": "6140eb4cf04236349524ab7911d81d0e2199843a1c2b3fb6eab2e63706b24605",
+  "key": "bd7525",
+  "name": "808 Kick 7525"
+ },
+ "u_9c5dd999e6ed81483ac2f7d0": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD7550.WAV",
+  "originalSHA256": "44dc338b85c2605c6b75465d1d208f4cf58e440a25118fcac64033590a59ca0a",
+  "key": "bd7550",
+  "name": "808 Kick 7550"
+ },
+ "u_b5fccb4dcff5ba2d4d8f923e": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD7575.WAV",
+  "originalSHA256": "f682067cb3e717374d27e2c8cdabaa3ea16eb8afe36776f163b46ebed64de5c9",
+  "key": "bd7575",
+  "name": "808 Kick 7575"
+ },
+ "u_b789dbcc2524777f1e10a9fd": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cb8/CB.WAV",
+  "originalSHA256": "1468cbd6c75a1f23b50a15968796c256c74893a35aa3824c6663db82c271f28d",
+  "key": "cb",
+  "name": "808 Cowbell "
+ },
+ "u_5b41506955d92e48cd6bbdc2": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/ch8/CH.WAV",
+  "originalSHA256": "c9f30ff2b4d73b03f41960e504e03c54e9a59697af666fe4d155bab9cd1ccae6",
+  "key": "ch",
+  "name": "808 Closed hat "
+ },
+ "u_dc7436b8d35f8d1bbc3095d8": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cl8/CL.WAV",
+  "originalSHA256": "4f5b72674791ce133a2ad3bd40c9a0e628bad9062eb8f04de27f59dcc8ce5d46",
+  "key": "cl",
+  "name": "808 Clave "
+ },
+ "u_f08b8c31c9eee9a5c462f561": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cp8/CP.WAV",
+  "originalSHA256": "376429bb81cb48d1f392a11cd066c32ffb7883d445b2488704ea52e46bb08286",
+  "key": "cp",
+  "name": "808 Clap "
+ },
+ "u_2c4fdee4fa9d31720872d43e": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cy8/CY0000.WAV",
+  "originalSHA256": "02f21af068c08f2024fe279fa935329801dee05954c11f07ece1a83bb9c32d6b",
+  "key": "cy0000",
+  "name": "808 Crash 0000"
+ },
+ "u_51662d947ce1ada4285e5c28": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cy8/CY0010.WAV",
+  "originalSHA256": "5e90c2d127809e66a9d6ccbb41629df877ff7feb105e3f7d6356cc4a83e9a882",
+  "key": "cy0010",
+  "name": "808 Crash 0010"
+ },
+ "u_179a11833d2abedd3492f0d3": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cy8/CY0025.WAV",
+  "originalSHA256": "bdb65b35461ef62f229c1461539c548470a3faf65bd592e5c2a5050c27d4b399",
+  "key": "cy0025",
+  "name": "808 Crash 0025"
+ },
+ "u_1b5785a86d73e06325eb561b": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cy8/CY0050.WAV",
+  "originalSHA256": "f356c7741b0c8afa158d94d2492473a45d05597e11629fe8e5d463ec2df30fdb",
+  "key": "cy0050",
+  "name": "808 Crash 0050"
+ },
+ "u_8a306f016956a8589c8fca1d": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cy8/CY0075.WAV",
+  "originalSHA256": "e8ea77861310eeed2d4619467506d4ef949b98f26790ae76a1aba17a1537b211",
+  "key": "cy0075",
+  "name": "808 Crash 0075"
+ },
+ "u_37cfb32b16661eeb5a774d49": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cy8/CY1000.WAV",
+  "originalSHA256": "3f8a1f546869d6a3cefca44c9296c0971163e54e80380fa39501fc44f1079ed7",
+  "key": "cy1000",
+  "name": "808 Crash 1000"
+ },
+ "u_7c634bab7b129d625fd15be9": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cy8/CY1010.WAV",
+  "originalSHA256": "0d49c0a19edda77869d0ad1b3a4a6c583bf37e1260ca2974f5b6ec06029ae7aa",
+  "key": "cy1010",
+  "name": "808 Crash 1010"
+ },
+ "u_d9969605b3b85cd0f1cf6bd4": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cy8/CY1025.WAV",
+  "originalSHA256": "f774fde1ff134add25ba429cbd33b7b9e235b089ff00d2846fc5871d954988d5",
+  "key": "cy1025",
+  "name": "808 Crash 1025"
+ },
+ "u_a67699d5f26f49c992786efc": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cy8/CY1050.WAV",
+  "originalSHA256": "60f377d4f8d3ce61c3e8edb6ac5bc8a060073002dc3585009c955118a9d041fb",
+  "key": "cy1050",
+  "name": "808 Crash 1050"
+ },
+ "u_538e448080a014347277ac2b": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cy8/CY1075.WAV",
+  "originalSHA256": "704cdfc63dbbfc43884ac47b2361b79aea183af872f90d3498eb22646c8d097b",
+  "key": "cy1075",
+  "name": "808 Crash 1075"
+ },
+ "u_e6ac5d6ef8c9564e2e4ad956": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cy8/CY2500.WAV",
+  "originalSHA256": "479adfc574c065d6c3f6a38e48047ff4885331e782b1bde894bcfc6327b8129b",
+  "key": "cy2500",
+  "name": "808 Crash 2500"
+ },
+ "u_4616d95a059bdb597cdbbec5": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cy8/CY2510.WAV",
+  "originalSHA256": "4c314dac351797b5b13a2224b42133d10e477dac55bdbb6ffa2097d2b01eb5e1",
+  "key": "cy2510",
+  "name": "808 Crash 2510"
+ },
+ "u_aad3eecbb77226e2d964d96c": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cy8/CY2525.WAV",
+  "originalSHA256": "85079d61861dc1e5bc1ee8dd30cbd1656b776da2670dcfd8028ae9b5408fffd1",
+  "key": "cy2525",
+  "name": "808 Crash 2525"
+ },
+ "u_98e9a04bdb3d70ef473db994": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cy8/CY2550.WAV",
+  "originalSHA256": "8006625720c2ec1246bd25c345e2e43f9be59396b07af909f6729e971133b941",
+  "key": "cy2550",
+  "name": "808 Crash 2550"
+ },
+ "u_bfe766f7453aa55d6b19424e": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cy8/CY2575.WAV",
+  "originalSHA256": "dddc33ee7a8d030a123cbcdb4b67f57a11b936ee5f5512ab1ecb2a83b3e4e6f9",
+  "key": "cy2575",
+  "name": "808 Crash 2575"
+ },
+ "u_acffb1c205058edb513fba1c": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cy8/CY5000.WAV",
+  "originalSHA256": "c9c98fb276990086f76d029ad9aebeb1b6911fd11855b04bef9dc35dbd612ea1",
+  "key": "cy5000",
+  "name": "808 Crash 5000"
+ },
+ "u_1bc9c4b884868a0f1fed26bc": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cy8/CY5010.WAV",
+  "originalSHA256": "18d5302e8545e9f7208f4181eb35fc77e37496a3ee85f02e5dd6dc7a5e07b1b7",
+  "key": "cy5010",
+  "name": "808 Crash 5010"
+ },
+ "u_6654ba2283bea374a6b19871": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cy8/CY5025.WAV",
+  "originalSHA256": "6bec4a9d12d10c93a568bfc9167610f5ffb28aded87413c9c41649ed4af17a1f",
+  "key": "cy5025",
+  "name": "808 Crash 5025"
+ },
+ "u_95ed3a980b2e79048c9a1f95": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cy8/CY5050.WAV",
+  "originalSHA256": "3aad28641774c1e7a5502f40ec76d1b219192631547e308ce74c6d4a1c5e70a0",
+  "key": "cy5050",
+  "name": "808 Crash 5050"
+ },
+ "u_051d186dd6393def556e44e5": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cy8/CY5075.WAV",
+  "originalSHA256": "d1806c3878815fcc3816dcef4ab870c67eb67bf27f2dd140f5c25178749525be",
+  "key": "cy5075",
+  "name": "808 Crash 5075"
+ },
+ "u_05e3321129c8efdad7f5f9d2": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cy8/CY7500.WAV",
+  "originalSHA256": "98f66cdd15e5118d58046882767a901fede01e1ba8923a55f434e965af7979a5",
+  "key": "cy7500",
+  "name": "808 Crash 7500"
+ },
+ "u_b4f632fce6c381cfbc46edf5": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cy8/CY7510.WAV",
+  "originalSHA256": "45f735f28f884fdcc3a0479fb58cc618c377295efe48117907811342f9be2424",
+  "key": "cy7510",
+  "name": "808 Crash 7510"
+ },
+ "u_e686a0d59e9c65047968fc2a": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cy8/CY7525.WAV",
+  "originalSHA256": "e5a77668f46b1a7c160445f432bb568dc39f98d4c2c1b2f2ace10063e8c6f102",
+  "key": "cy7525",
+  "name": "808 Crash 7525"
+ },
+ "u_c9a0f6a8a1d68b54d7b2573b": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cy8/CY7550.WAV",
+  "originalSHA256": "ce99385f835cf38f1be8c73e71c9ee57d2451e3901e0ffffaa0a48b5cb23d33c",
+  "key": "cy7550",
+  "name": "808 Crash 7550"
+ },
+ "u_2f2e7854b4c6388bc77ba4de": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cy8/CY7575.WAV",
+  "originalSHA256": "bf173c5c43968f29441a5a16c75dd448cd9420326c05e1c736e2d744f110e8d9",
+  "key": "cy7575",
+  "name": "808 Crash 7575"
+ },
+ "u_93d111423915a180912de838": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/hc8/HC00.WAV",
+  "originalSHA256": "e1c3328d5943e08bbb1204283966e49764329809c5f93e759140db9cade12547",
+  "key": "hc00",
+  "name": "808 High conga 00"
+ },
+ "u_176a4e1eb2b70e07a2b43694": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/hc8/HC10.WAV",
+  "originalSHA256": "21a3b7dfb1d87e8a5f83c645b85adf7e6aca53654b08f460f226c2cff0ce3b67",
+  "key": "hc10",
+  "name": "808 High conga 10"
+ },
+ "u_b57e5add0db1ae68878d2da3": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/hc8/HC25.WAV",
+  "originalSHA256": "3476e81b5a43031d7dccdf3d15706c0ca4cb0acfc384b8686791f55c253fe6e1",
+  "key": "hc25",
+  "name": "808 High conga 25"
+ },
+ "u_bd534ec619bc629c2dd5a3f9": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/hc8/HC50.WAV",
+  "originalSHA256": "ee4354b1fb79126e455a5343161f5c1e78165874df8a74dece78cbb5b6964af9",
+  "key": "hc50",
+  "name": "808 High conga 50"
+ },
+ "u_05dc4e4ff8b1cacd6da49df9": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/hc8/HC75.WAV",
+  "originalSHA256": "660f956127198dc5db1673d029de39615d7b4028f40a729f46dd95245d8cf46d",
+  "key": "hc75",
+  "name": "808 High conga 75"
+ },
+ "u_983fe162b5192536be2311b7": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/ht8/HT00.WAV",
+  "originalSHA256": "96d0de026d7421e05d35b07905ff85072985db1d6fc1eea286c00aaa1836ff97",
+  "key": "ht00",
+  "name": "808 High tom 00"
+ },
+ "u_d50bb440043e9cb295416c02": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/ht8/HT10.WAV",
+  "originalSHA256": "aef7d50fc43965c35ef2fde924b19f3fa4be08a9132d0095514d0fae4b5c9202",
+  "key": "ht10",
+  "name": "808 High tom 10"
+ },
+ "u_f991d40c286bc9489a1d3047": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/ht8/HT25.WAV",
+  "originalSHA256": "5ed0365551d140dacd1a2b3c9959657f176a4c221d897700ec42de625c86cc1e",
+  "key": "ht25",
+  "name": "808 High tom 25"
+ },
+ "u_013311eca19faae83c084177": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/ht8/HT50.WAV",
+  "originalSHA256": "7e0b9eddd95379298aacbf1520929f586191788d9e0841ad752d84bdde910d88",
+  "key": "ht50",
+  "name": "808 High tom 50"
+ },
+ "u_92386d46238337357f250f8e": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/ht8/HT75.WAV",
+  "originalSHA256": "c312ac79a02ced1283fea01504ee2d5b57c2439935d33a2ae6ddfdcb2715fd62",
+  "key": "ht75",
+  "name": "808 High tom 75"
+ },
+ "u_e9335fd60157dbe9ead9a9fd": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/lc8/LC00.WAV",
+  "originalSHA256": "a00777a5d2831b16bed9698e697d786f38855ecdb2288c5cc80b682b03d8137d",
+  "key": "lc00",
+  "name": "808 Low conga 00"
+ },
+ "u_4a5a76a1dbcd6b7edb2d4ff7": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/lc8/LC10.WAV",
+  "originalSHA256": "8c8e0224afb3f2fd2a8f2e144994a4c07b6556a7c7b457d23df2e33645e8ae4f",
+  "key": "lc10",
+  "name": "808 Low conga 10"
+ },
+ "u_a1d2c831e0edf8af272e1e1f": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/lc8/LC25.WAV",
+  "originalSHA256": "fd6593c88a75de8aee97b547f2c4af1d5e048fa8024de0a2e2c1fe89b4963b09",
+  "key": "lc25",
+  "name": "808 Low conga 25"
+ },
+ "u_35925b95133c6dfef913bf76": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/lc8/LC50.WAV",
+  "originalSHA256": "6591f57bbbdb891819a0ce6ce5b3bfd12d24da9f7f413243ef37b2593d1a7393",
+  "key": "lc50",
+  "name": "808 Low conga 50"
+ },
+ "u_a883dcedc881649aedb5033e": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/lc8/LC75.WAV",
+  "originalSHA256": "442942b82e73a71976471b2f7de2654c6001662c6f272340e05048992f3229f4",
+  "key": "lc75",
+  "name": "808 Low conga 75"
+ },
+ "u_557cc0e975fb6abb21c65563": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/lt8/LT00.WAV",
+  "originalSHA256": "a324073813003398a3ed92c3e569ac80f6ff50d82253f95b2b87a3f268f6951b",
+  "key": "lt00",
+  "name": "808 Low tom 00"
+ },
+ "u_c08ba05d05c08484a5c5a70b": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/lt8/LT10.WAV",
+  "originalSHA256": "b5f6c19876ce23539cd9b943f5d96c9284b0f95d6317e15e3f12b59f97f048df",
+  "key": "lt10",
+  "name": "808 Low tom 10"
+ },
+ "u_ee729df911f96cc57a9f22b7": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/lt8/LT25.WAV",
+  "originalSHA256": "fdd8fbb073407dce560847b2407f16f307463ddc423f0000ee098d75647eee60",
+  "key": "lt25",
+  "name": "808 Low tom 25"
+ },
+ "u_0124664581648558a206cb74": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/lt8/LT50.WAV",
+  "originalSHA256": "d3720682985a9621c4a67749dfd5336fa4f25564ef7ea2e633ac8ff5fdd64eda",
+  "key": "lt50",
+  "name": "808 Low tom 50"
+ },
+ "u_d3102e2c285730fad0b748ec": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/lt8/LT75.WAV",
+  "originalSHA256": "17386b1ed8d6eb2820fa217bfd86109c0d5178eda256557bcc0e849a903476b9",
+  "key": "lt75",
+  "name": "808 Low tom 75"
+ },
+ "u_73b467b104e34922b75cd8a8": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/ma8/MA.WAV",
+  "originalSHA256": "7b17cc2973fe55233c6ece7b341adb4d04a44b12527582102591c8981a586451",
+  "key": "ma",
+  "name": "808 Maraca "
+ },
+ "u_a34ae854ce7e016d7e68cddf": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/mc8/MC00.WAV",
+  "originalSHA256": "3c4857ddc26e4d5de508bf19070398d05efcf64ea01d562c9022f91868d4af19",
+  "key": "mc00",
+  "name": "808 Mid conga 00"
+ },
+ "u_1f2528169ee49eb12ed11994": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/mc8/MC10.WAV",
+  "originalSHA256": "e0b10cfaac26f35753000b81251663655328adad680be13676c6425840ae2334",
+  "key": "mc10",
+  "name": "808 Mid conga 10"
+ },
+ "u_deb513b431a62c154c0634e2": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/mc8/MC25.WAV",
+  "originalSHA256": "a3ca42608916815e1d995901b20471b0d025b4f6350e479c28eefcc895a1d992",
+  "key": "mc25",
+  "name": "808 Mid conga 25"
+ },
+ "u_65288f8b04ef63fb46fd9eb3": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/mc8/MC50.WAV",
+  "originalSHA256": "8175efe26c67f5af926bdf376b1bde75f495451140a2ebc132e74644b31cae1b",
+  "key": "mc50",
+  "name": "808 Mid conga 50"
+ },
+ "u_aac463e81aa9f5a7640bca98": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/mc8/MC75.WAV",
+  "originalSHA256": "347afdc65ba866949b2b01fc228bd2d05768cb364a535050b25ab7ed60c39866",
+  "key": "mc75",
+  "name": "808 Mid conga 75"
+ },
+ "u_294efd2fc1050ebaa33358c9": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/mt8/MT00.WAV",
+  "originalSHA256": "b649329207aec14fb7880d88a824526fc706ad1e8293b2fd9de5115be01530c0",
+  "key": "mt00",
+  "name": "808 Mid tom 00"
+ },
+ "u_7fb216a25246832a8cbd5afd": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/mt8/MT10.WAV",
+  "originalSHA256": "50b81a0a9ab88871fd1a4eb98e642b9df12deae7beb826938c86c6b847636646",
+  "key": "mt10",
+  "name": "808 Mid tom 10"
+ },
+ "u_62c10a6dc31e34519c4b0427": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/mt8/MT25.WAV",
+  "originalSHA256": "9a0a847a29f4b0d4a7cf731385c98600b1620abe9bb6faef73163e513d2fbcf8",
+  "key": "mt25",
+  "name": "808 Mid tom 25"
+ },
+ "u_c0c1988cecb42e07261a1c6f": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/mt8/MT50.WAV",
+  "originalSHA256": "81bbc63110a21c5d1ff28572734f2969f96db9a2ca7e304e52b4f808de905927",
+  "key": "mt50",
+  "name": "808 Mid tom 50"
+ },
+ "u_781b4fbfdf5a7711bcd1c9d1": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/mt8/MT75.WAV",
+  "originalSHA256": "7c070b28f1cd916a896420a8a8374c805b0b8a1ff5ca480f1556a1d7bc2387d8",
+  "key": "mt75",
+  "name": "808 Mid tom 75"
+ },
+ "u_c3132646872f06b05b005a76": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/oh8/OH00.WAV",
+  "originalSHA256": "d8ca0f2176aae52143c9f239237a680aab997e566196466a3db64199c8fbe9c2",
+  "key": "oh00",
+  "name": "808 Open hat 00"
+ },
+ "u_c440957e072438342866c918": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/oh8/OH10.WAV",
+  "originalSHA256": "1cfdc86ad44525bbef78b2db0bf860dc5abc8fe53636af7920267410666ff782",
+  "key": "oh10",
+  "name": "808 Open hat 10"
+ },
+ "u_648229f55e2ac9b8ff7a22ee": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/oh8/OH25.WAV",
+  "originalSHA256": "2674962ca376c0d08ce802423eb696be86b516450fe23707ac69f3878b35f12b",
+  "key": "oh25",
+  "name": "808 Open hat 25"
+ },
+ "u_12bdcce0b2cd697c18e56100": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/oh8/OH50.WAV",
+  "originalSHA256": "84ae3220fab2396380fb6ba6032bcec7c55a6d3f621d30a13c11fdeaa099aff7",
+  "key": "oh50",
+  "name": "808 Open hat 50"
+ },
+ "u_c69a584a3be455564c28ffce": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/oh8/OH75.WAV",
+  "originalSHA256": "cde0aec2ca84358067859f52bac7d55b875f30d2baea700923e25e21307803e9",
+  "key": "oh75",
+  "name": "808 Open hat 75"
+ },
+ "u_4cabe14adb837cd114356e41": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/rs8/RS.WAV",
+  "originalSHA256": "20d5cd385c0f8c3a24bbfe78c2e2747776841ede6185bc0fe93f97f0b455b89c",
+  "key": "rs",
+  "name": "808 Rim "
+ },
+ "u_455f8320092741f4da67c74e": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD0000.WAV",
+  "originalSHA256": "06a671f38ccfa6825fb80597e3423c96d873ec8ee8dc96232f8f53d83fd4650f",
+  "key": "sd0000",
+  "name": "808 Snare 0000"
+ },
+ "u_3b59fb586bee15178f50fd42": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD0010.WAV",
+  "originalSHA256": "117e5a78df3ffa0735f18b5889793f95080dfeffe574b742607a02de6183d497",
+  "key": "sd0010",
+  "name": "808 Snare 0010"
+ },
+ "u_c61248b5a2908da4605a7649": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD0025.WAV",
+  "originalSHA256": "321007ec8ff915bad2a01ab69a095e1366a13f703f37a7d87c45ee15184d44f6",
+  "key": "sd0025",
+  "name": "808 Snare 0025"
+ },
+ "u_931af678efbe4dc2df65956d": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD0050.WAV",
+  "originalSHA256": "667eca1430ac5f692544613ad72bfc82e9f4ba3be461d96c16cc437156d0943e",
+  "key": "sd0050",
+  "name": "808 Snare 0050"
+ },
+ "u_9b2ac9ced174867079a685de": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD0075.WAV",
+  "originalSHA256": "56f7629948822e8988310d64f9a8c9e4935f7a4064e5ed243598048e504493a0",
+  "key": "sd0075",
+  "name": "808 Snare 0075"
+ },
+ "u_d36230fe2f296df1e5315558": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD1000.WAV",
+  "originalSHA256": "526e490de4b496334f281f7031d2d755ec60764fe3050f49f9579ffa3517f60c",
+  "key": "sd1000",
+  "name": "808 Snare 1000"
+ },
+ "u_9f18de93ab72c11179f8bdaf": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD1010.WAV",
+  "originalSHA256": "8ffd64829a047bc0e45dbf5ce0250adae38cefd9c9e6a577a5bd28090e5f4dc9",
+  "key": "sd1010",
+  "name": "808 Snare 1010"
+ },
+ "u_98f5c1b4708a6b631f7469fa": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD1025.WAV",
+  "originalSHA256": "4cc35c4667a5cf64dad7b6f09dd32fb723366fecb1b4fc8940746a64727dccae",
+  "key": "sd1025",
+  "name": "808 Snare 1025"
+ },
+ "u_5647e7b5c1e28e945df4201b": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD1050.WAV",
+  "originalSHA256": "47695becc3ae0125ddecabdbf709ab6e998f02c12d96c15404229d3b29e12be5",
+  "key": "sd1050",
+  "name": "808 Snare 1050"
+ },
+ "u_82ecc8043304971fa4221dbc": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD1075.WAV",
+  "originalSHA256": "5b77f05ff487299ba9693f88e073975a7f33691221bd0978afe318032cb4b6ff",
+  "key": "sd1075",
+  "name": "808 Snare 1075"
+ },
+ "u_ba530cbb594240488541e664": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD2500.WAV",
+  "originalSHA256": "2802b1c31504c4aaf590775799850ea3efcee9051f791acf4dc058b04aee9068",
+  "key": "sd2500",
+  "name": "808 Snare 2500"
+ },
+ "u_3900501cd2790216cdb37b17": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD2510.WAV",
+  "originalSHA256": "ac7999a8abeafc18927d3174a489e4b6c71de8e913ddf54a28c77d38f0a258d1",
+  "key": "sd2510",
+  "name": "808 Snare 2510"
+ },
+ "u_d35940b3dd534b2ce4fecd81": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD2525.WAV",
+  "originalSHA256": "a843fbb74d9cc90399a518c5ecbff0b515c3a8267c49b539d940ce669d827303",
+  "key": "sd2525",
+  "name": "808 Snare 2525"
+ },
+ "u_35f1de7bc31fa269f23cb229": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD2550.WAV",
+  "originalSHA256": "31692bc1795641de8410fd5aee0eb98c7876100631be4f351a3b87e700acad60",
+  "key": "sd2550",
+  "name": "808 Snare 2550"
+ },
+ "u_b09bdbf3091fc958812fc273": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD2575.WAV",
+  "originalSHA256": "7f591eaeffa2e65e01b5e22240323e8cfcce3bce3c82ac83d0b655c4b6dbe976",
+  "key": "sd2575",
+  "name": "808 Snare 2575"
+ },
+ "u_8de67f8d6774d7fb5950d465": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD5000.WAV",
+  "originalSHA256": "8a6c2425b6d65f4a0790d46a356b9b291e92b84ff810853fda549c1cbbb0d375",
+  "key": "sd5000",
+  "name": "808 Snare 5000"
+ },
+ "u_2a967321cd869f5cc56fef89": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD5010.WAV",
+  "originalSHA256": "6832682eeb286223b76bf7ce4daa2c1a2df9e13b722f11c81c44c3a30c607ffc",
+  "key": "sd5010",
+  "name": "808 Snare 5010"
+ },
+ "u_3ab7ced1be60a0e3e4f147f0": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD5025.WAV",
+  "originalSHA256": "89333ed5ee2df7719fe2d3c16f94aeea28228ed9a998431af537a928a564157b",
+  "key": "sd5025",
+  "name": "808 Snare 5025"
+ },
+ "u_785077c57b3dfb68849e912a": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD5050.WAV",
+  "originalSHA256": "6dcbf8acd5cee6d6b7955d26c6b57d8ca413f1ae1c7caafaaec780d83f08d712",
+  "key": "sd5050",
+  "name": "808 Snare 5050"
+ },
+ "u_c4e9c3ec524833cb683f8a41": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD5075.WAV",
+  "originalSHA256": "90573488de690a12adecf18c9967950c4bb0da11aa9b14becffeeea723dab251",
+  "key": "sd5075",
+  "name": "808 Snare 5075"
+ },
+ "u_5d462f6f436ae2e2c4afae28": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD7500.WAV",
+  "originalSHA256": "d84f53193b298ca4af50fa54add07001ac49542e4ba49c9cf9c0285b980b664b",
+  "key": "sd7500",
+  "name": "808 Snare 7500"
+ },
+ "u_d21a864f0a5fb9793fd08357": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD7510.WAV",
+  "originalSHA256": "121f77d52f389ae9b0b72d73a2c74e375f3a709461785b6b0eda2d2d6f8f0fee",
+  "key": "sd7510",
+  "name": "808 Snare 7510"
+ },
+ "u_226beec1d74ab9c42a0d741f": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD7525.WAV",
+  "originalSHA256": "dc5c0d5c84cd5e09890c19f8263d2ec3729e59abc27d1def574ef41928de935b",
+  "key": "sd7525",
+  "name": "808 Snare 7525"
+ },
+ "u_10fcf5b65e8f4af94942dcef": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD7550.WAV",
+  "originalSHA256": "df1bbf736f5c0099d0f6d78305a5930353ff5e77a012fedafb7da6c99e68168f",
+  "key": "sd7550",
+  "name": "808 Snare 7550"
+ },
+ "u_cfbcc5eb3c5007e89e519ed5": {
+  "bank": "tr808",
+  "source": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD7575.WAV",
+  "originalSHA256": "d7fa75dff476baaef99de0b251d86c39aa0e0f36a06043db9a97417350fe4439",
+  "key": "sd7575",
+  "name": "808 Snare 7575"
+ },
+ "u_6a56d1923ad0436ae66b356e": {
+  "bank": "fretless",
+  "source": "https://raw.githubusercontent.com/cleary/samples-flbass/f0c5f4ee19c2825060a5d5bfda9508f601e81b20/00_c2_finger_long_neck.wav",
+  "originalSHA256": "00d49921d69ab1d22502fb0ad58c060f2c2f2d5cfabe8b7e2ca22a9d05fe7ab4",
+  "key": "00",
+  "name": "Fretless finger long neck C2"
+ },
+ "u_44abc11631f85658173a0d2d": {
+  "bank": "fretless",
+  "source": "https://raw.githubusercontent.com/cleary/samples-flbass/f0c5f4ee19c2825060a5d5bfda9508f601e81b20/01_c2_finger_short_neck.wav",
+  "originalSHA256": "f6b0541a72e441b7a96bbf1ce54457aae905270fecfeb5cdd64cad1787c37289",
+  "key": "01",
+  "name": "Fretless finger short neck C2"
+ },
+ "u_63862ab98dc6be82c4197146": {
+  "bank": "fretless",
+  "source": "https://raw.githubusercontent.com/cleary/samples-flbass/f0c5f4ee19c2825060a5d5bfda9508f601e81b20/02_c2_finger_long_bridge.wav",
+  "originalSHA256": "4fdd76773d304eade3a74c2d484efcc69d3244ab8b2ce7134db13e8e4ea090a3",
+  "key": "02",
+  "name": "Fretless finger long bridge C2"
+ },
+ "u_6d64e44099f648a40544f787": {
+  "bank": "fretless",
+  "source": "https://raw.githubusercontent.com/cleary/samples-flbass/f0c5f4ee19c2825060a5d5bfda9508f601e81b20/03_c2_finger_short_bridge.wav",
+  "originalSHA256": "e2e6cbf9945181c197178a12099e3dce0ba59ecb9321e7a717809c2f2de87280",
+  "key": "03",
+  "name": "Fretless finger short bridge C2"
+ },
+ "u_31305d5fae48ed880169c9de": {
+  "bank": "fretless",
+  "source": "https://raw.githubusercontent.com/cleary/samples-flbass/f0c5f4ee19c2825060a5d5bfda9508f601e81b20/04_c2_pick_long.wav",
+  "originalSHA256": "fea4addeca50ecf380cae206d80fcefca45f0a5b980212713fa25f81443ea6b6",
+  "key": "04",
+  "name": "Fretless pick long C2"
+ },
+ "u_bf9af4b3dec898ef3cc040be": {
+  "bank": "fretless",
+  "source": "https://raw.githubusercontent.com/cleary/samples-flbass/f0c5f4ee19c2825060a5d5bfda9508f601e81b20/05_c2_pick_short.wav",
+  "originalSHA256": "a306a1c6fe3064493a323f3011c8e710e305108bf479527a013a45f93d486e7c",
+  "key": "05",
+  "name": "Fretless pick short C2"
+ },
+ "u_384ae1c940b05aa2d71becb4": {
+  "bank": "fretless",
+  "source": "https://raw.githubusercontent.com/cleary/samples-flbass/f0c5f4ee19c2825060a5d5bfda9508f601e81b20/06_c2_palm_mute.wav",
+  "originalSHA256": "cc082512ac67d0693e0b5df4af3eb0eca233ea3d32403270b98d608adb318b73",
+  "key": "06",
+  "name": "Fretless palm mute C2"
+ },
+ "u_50eaceab4641c970cca9a20b": {
+  "bank": "fretless",
+  "source": "https://raw.githubusercontent.com/cleary/samples-flbass/f0c5f4ee19c2825060a5d5bfda9508f601e81b20/07_c3_finger_long_neck.wav",
+  "originalSHA256": "785a5c6198b2e73b361f1e5a4aa3c7e95c82d5bf1a05da4df3a0ca913ced1fdd",
+  "key": "07",
+  "name": "Fretless finger long neck C4"
+ },
+ "u_5562590c09958473a9f94c74": {
+  "bank": "fretless",
+  "source": "https://raw.githubusercontent.com/cleary/samples-flbass/f0c5f4ee19c2825060a5d5bfda9508f601e81b20/08_c3_finger_short_neck.wav",
+  "originalSHA256": "579896539564b96317c4512edd6dbd1fbce09d309176f51bc7cb559ed11172c3",
+  "key": "08",
+  "name": "Fretless finger short neck C3"
+ },
+ "u_95e5c176956ae1a1cbf36970": {
+  "bank": "fretless",
+  "source": "https://raw.githubusercontent.com/cleary/samples-flbass/f0c5f4ee19c2825060a5d5bfda9508f601e81b20/09_c3_finger_long_bridge.wav",
+  "originalSHA256": "f6efd9517d32848dc30a04b54cf9facef3f16418341dd4e9334b9887a73b1018",
+  "key": "09",
+  "name": "Fretless finger long bridge C4"
+ },
+ "u_fb7b6ec930a0d21c87ef2033": {
+  "bank": "fretless",
+  "source": "https://raw.githubusercontent.com/cleary/samples-flbass/f0c5f4ee19c2825060a5d5bfda9508f601e81b20/10_c3_finger_short_bridge.wav",
+  "originalSHA256": "40e480af4ea4ae378f53ab202547c36472164f0e8422c4a94754202b8151cbea",
+  "key": "10",
+  "name": "Fretless finger short bridge C3"
+ },
+ "u_da25761b124d4b132206ba4a": {
+  "bank": "fretless",
+  "source": "https://raw.githubusercontent.com/cleary/samples-flbass/f0c5f4ee19c2825060a5d5bfda9508f601e81b20/11_c3_pick_long.wav",
+  "originalSHA256": "6347ae4a7804501daa2664076852324ad46823fb8a5383b08177658cd0948027",
+  "key": "11",
+  "name": "Fretless pick long C4"
+ },
+ "u_b57fcb04841bbe26d18c585d": {
+  "bank": "fretless",
+  "source": "https://raw.githubusercontent.com/cleary/samples-flbass/f0c5f4ee19c2825060a5d5bfda9508f601e81b20/12_c3_pick_short.wav",
+  "originalSHA256": "2ee46133e23b5cb188acb5327654c0cd34c53203052335f67cd6c0a182db6645",
+  "key": "12",
+  "name": "Fretless pick short C3"
+ },
+ "u_82b98d36a1a213fb84eae2bd": {
+  "bank": "fretless",
+  "source": "https://raw.githubusercontent.com/cleary/samples-flbass/f0c5f4ee19c2825060a5d5bfda9508f601e81b20/13_c3_palm_mute.wav",
+  "originalSHA256": "c3584d655ac4ee5961f700a2d22d4a539366a27109727b6ec91a47457aa84e61",
+  "key": "13",
+  "name": "Fretless palm mute C3"
+ },
+ "u_120eafeca12c89af8c312e6b": {
+  "bank": "ukulele",
+  "source": "https://raw.githubusercontent.com/thgrund/samples-ukulele/8987dad3e2c1ecafd299debfc6c4fc2b61407fdb/00_c3_long_soft.wav",
+  "originalSHA256": "a4eddcd9f5e300303f73b9a9f130c0dc2e36754177d4d0aec04e797d31037628",
+  "key": "00",
+  "name": "Ukulele long soft C4"
+ },
+ "u_e720c59967ad28a46ba8c55c": {
+  "bank": "ukulele",
+  "source": "https://raw.githubusercontent.com/thgrund/samples-ukulele/8987dad3e2c1ecafd299debfc6c4fc2b61407fdb/01_c3_short_soft.wav",
+  "originalSHA256": "075433ae93dd69d03173937dbe36637253a5057b5e60ecdfd155dc186edda2f0",
+  "key": "01",
+  "name": "Ukulele short soft C4"
+ },
+ "u_7288637a34e40ed91813535b": {
+  "bank": "ukulele",
+  "source": "https://raw.githubusercontent.com/thgrund/samples-ukulele/8987dad3e2c1ecafd299debfc6c4fc2b61407fdb/02_c3_long_hard.wav",
+  "originalSHA256": "2633e877373cadccf25bc9ab3cb0d5f2954c284a953e41c357c01daa78c1fd72",
+  "key": "02",
+  "name": "Ukulele long hard C4"
+ },
+ "u_5cc4cdba1a84fcfe97c87212": {
+  "bank": "ukulele",
+  "source": "https://raw.githubusercontent.com/thgrund/samples-ukulele/8987dad3e2c1ecafd299debfc6c4fc2b61407fdb/03_c3_short_hard.wav",
+  "originalSHA256": "ab17a01b182ea1bd5c7260ee95b70cf386d1a60932fd424afa332b355574cdb3",
+  "key": "03",
+  "name": "Ukulele short hard C4"
+ },
+ "u_67383e0f96552eaeb9ed3b6e": {
+  "bank": "ukulele",
+  "source": "https://raw.githubusercontent.com/thgrund/samples-ukulele/8987dad3e2c1ecafd299debfc6c4fc2b61407fdb/04_c3_palm_muted.wav",
+  "originalSHA256": "86349aa73bdd3881b6e60d89cd3f7192b8aefdd740d2082e5afed1e5c81e82f2",
+  "key": "04",
+  "name": "Ukulele palm muted C#4"
+ },
+ "u_9a98cd58be0fb831214b3fbb": {
+  "bank": "ukulele",
+  "source": "https://raw.githubusercontent.com/thgrund/samples-ukulele/8987dad3e2c1ecafd299debfc6c4fc2b61407fdb/05_c4_soft.wav",
+  "originalSHA256": "1800b4f939609499ed6ff17603c773dd2c73e0aff7e3a694967a2430ef8e2e9a",
+  "key": "05",
+  "name": "Ukulele soft C5"
+ },
+ "u_048ac03ad74eef9265a8b24f": {
+  "bank": "ukulele",
+  "source": "https://raw.githubusercontent.com/thgrund/samples-ukulele/8987dad3e2c1ecafd299debfc6c4fc2b61407fdb/06_c4_hard.wav",
+  "originalSHA256": "049e4b78c8943a34a61bec3d336d21d83799879d30bd8e4800d926fa59c3772a",
+  "key": "06",
+  "name": "Ukulele hard C5"
+ },
+ "u_b74edfaf10211492a4f0256f": {
+  "bank": "ukulele",
+  "source": "https://raw.githubusercontent.com/thgrund/samples-ukulele/8987dad3e2c1ecafd299debfc6c4fc2b61407fdb/07_c4_vibrato_1.wav",
+  "originalSHA256": "d57805336d70cf301cd6ddffc983f492f3561ec50b262f3f243cff00357eb0ad",
+  "key": "07",
+  "name": "Ukulele vibrato 1 C5"
+ },
+ "u_745ae470cc4dc3f2247acb53": {
+  "bank": "ukulele",
+  "source": "https://raw.githubusercontent.com/thgrund/samples-ukulele/8987dad3e2c1ecafd299debfc6c4fc2b61407fdb/08_c4_vibrato_2.wav",
+  "originalSHA256": "d91345a067a806e73eafebe31f45a90335911cdab2ec96c1ba766ecdb7ffb6ea",
+  "key": "08",
+  "name": "Ukulele vibrato 2 C5"
+ },
+ "u_d3e8a8095568daa2fc776f69": {
+  "bank": "bowed",
+  "source": "https://raw.githubusercontent.com/cleary/samples-cello-bowed/25e29df1e90ac2ea55fdde6a9669953b7f29d560/00_C2_bowed_long_open.wav",
+  "originalSHA256": "485cc93317f2f9d1c9b5dcc8f08d2b841c124e177fed3cfc943555c4d2e607b1",
+  "key": "00",
+  "name": "Cello bowed long open C2"
+ },
+ "u_3a01ad834619fb8508409a5e": {
+  "bank": "bowed",
+  "source": "https://raw.githubusercontent.com/cleary/samples-cello-bowed/25e29df1e90ac2ea55fdde6a9669953b7f29d560/01_C3_bowed_long_vibrato.wav",
+  "originalSHA256": "7dcef2c1e270b8b4870291ce931b82b6bb3c9a9e3d64f65acc6ba5ddd833db24",
+  "key": "01",
+  "name": "Cello bowed long vibrato C3"
+ },
+ "u_6475d3b470b012e3dfe8a5ae": {
+  "bank": "bowed",
+  "source": "https://raw.githubusercontent.com/cleary/samples-cello-bowed/25e29df1e90ac2ea55fdde6a9669953b7f29d560/02_C4_bowed_long_vibrato.wav",
+  "originalSHA256": "17aabde0143d69a9028fe3b9cc8b7e49d76d2106212544b8b34e0f9f70a252cd",
+  "key": "02",
+  "name": "Cello bowed long vibrato C4"
+ },
+ "u_670ffa79c2b154d4eaffa57b": {
+  "bank": "bowed",
+  "source": "https://raw.githubusercontent.com/cleary/samples-cello-bowed/25e29df1e90ac2ea55fdde6a9669953b7f29d560/03_C5_bowed_long_vibrato.wav",
+  "originalSHA256": "90c52f97db7dac6e76ea2bebefd8a98a87bf4bc53ce3acc65d1d80930de83399",
+  "key": "03",
+  "name": "Cello bowed long vibrato C5"
+ },
+ "u_15fe44000203fcda4ff3638c": {
+  "bank": "bowed",
+  "source": "https://raw.githubusercontent.com/cleary/samples-cello-bowed/25e29df1e90ac2ea55fdde6a9669953b7f29d560/05_C3_bowed_long.wav",
+  "originalSHA256": "5a7618525dc1e57415fc90a03c2dd45dac84d99fd97861b174d64194510b30da",
+  "key": "05",
+  "name": "Cello bowed long C3"
+ },
+ "u_6a5d01521aae2635004ecb80": {
+  "bank": "bowed",
+  "source": "https://raw.githubusercontent.com/cleary/samples-cello-bowed/25e29df1e90ac2ea55fdde6a9669953b7f29d560/06_C4_bowed_long.wav",
+  "originalSHA256": "104a59e71d116eec9f1d6c751be0df02ba9e4b804f2a10fa65b459be7e97edea",
+  "key": "06",
+  "name": "Cello bowed long C4"
+ },
+ "u_af2f7d528044b0ae0125991d": {
+  "bank": "bowed",
+  "source": "https://raw.githubusercontent.com/cleary/samples-cello-bowed/25e29df1e90ac2ea55fdde6a9669953b7f29d560/07_C5_bowed_long.wav",
+  "originalSHA256": "5d833d60c745185971ce7515d32b7e24b2efdaac9e18be0204c3f5561d7d73bb",
+  "key": "07",
+  "name": "Cello bowed long C5"
+ },
+ "u_89bd38baf12d5c1a97584cc7": {
+  "bank": "bowed",
+  "source": "https://raw.githubusercontent.com/cleary/samples-cello-bowed/25e29df1e90ac2ea55fdde6a9669953b7f29d560/08_C2_bowed_short_hammered.wav",
+  "originalSHA256": "9cd938e07b38351855c141d4eb9485923740c89563287b7bf97a3aef58da3d99",
+  "key": "08",
+  "name": "Cello bowed short hammered C2"
+ },
+ "u_c88730e0341c04a49a7ddfdb": {
+  "bank": "bowed",
+  "source": "https://raw.githubusercontent.com/cleary/samples-cello-bowed/25e29df1e90ac2ea55fdde6a9669953b7f29d560/09_C3_bowed_short_hammered.wav",
+  "originalSHA256": "34e9b3fcd8e5fa8aeef4ff84297db44b98dabe67db6453163d8c88769160bc5f",
+  "key": "09",
+  "name": "Cello bowed short hammered C3"
+ },
+ "u_d67ccfddee660c3f237da25b": {
+  "bank": "bowed",
+  "source": "https://raw.githubusercontent.com/cleary/samples-cello-bowed/25e29df1e90ac2ea55fdde6a9669953b7f29d560/10_C4_bowed_short_hammered.wav",
+  "originalSHA256": "ef543c8231772f861a7f9a6a444149ea0cfc5b7c8333ec867cd7008c21c4cebc",
+  "key": "10",
+  "name": "Cello bowed short hammered C4"
+ },
+ "u_7880d4bb1fc0904ec515c6f7": {
+  "bank": "bowed",
+  "source": "https://raw.githubusercontent.com/cleary/samples-cello-bowed/25e29df1e90ac2ea55fdde6a9669953b7f29d560/11_C5_bowed_short_hammered.wav",
+  "originalSHA256": "8c10e0c3c94a1592e135b707294e7208b97dfaac7ca6e710e7e001aa3c3ede8b",
+  "key": "11",
+  "name": "Cello bowed short hammered C5"
+ },
+ "u_74de6b5a420ec17b1acb7088": {
+  "bank": "pizzicato",
+  "source": "https://raw.githubusercontent.com/cleary/samples-cello-plucked/7c1900e3e8eecf618c64d290817e5eb4f9a123bd/00_C2_pluck_long.wav",
+  "originalSHA256": "6cbbecfec09d0bcf53956b3674346014121b1ed1e22cc6e37775ad66818f6cc9",
+  "key": "00",
+  "name": "Cello pluck long C2"
+ },
+ "u_73287d95b9931925574e5dd3": {
+  "bank": "pizzicato",
+  "source": "https://raw.githubusercontent.com/cleary/samples-cello-plucked/7c1900e3e8eecf618c64d290817e5eb4f9a123bd/01_C2_pluck_short.wav",
+  "originalSHA256": "33ee4c70284d2e16608a8ffd9fe3b749e8de2e199982c5a1d6f9bdf3dcd895bc",
+  "key": "01",
+  "name": "Cello pluck short C2"
+ },
+ "u_3179db80396ff455bcaecf06": {
+  "bank": "pizzicato",
+  "source": "https://raw.githubusercontent.com/cleary/samples-cello-plucked/7c1900e3e8eecf618c64d290817e5eb4f9a123bd/02_C2_pluck_popped.wav",
+  "originalSHA256": "d78bce49058235a48a5f6f093070ed96d65f8248688404479a0d25e8b6f389ef",
+  "key": "02",
+  "name": "Cello pluck popped C2"
+ },
+ "u_e6dee6e3a630ff99cd5971a1": {
+  "bank": "pizzicato",
+  "source": "https://raw.githubusercontent.com/cleary/samples-cello-plucked/7c1900e3e8eecf618c64d290817e5eb4f9a123bd/03_C3_pluck_long.wav",
+  "originalSHA256": "56a8401736986c04e5061ba2ef82b693a3cc466f6d18a9c328939114f0de3583",
+  "key": "03",
+  "name": "Cello pluck long C3"
+ },
+ "u_a9b95080c9f02cbd3f151f2e": {
+  "bank": "pizzicato",
+  "source": "https://raw.githubusercontent.com/cleary/samples-cello-plucked/7c1900e3e8eecf618c64d290817e5eb4f9a123bd/04_C3_pluck_short.wav",
+  "originalSHA256": "9ca6f4b6db9430bcce8027dd5d6a1694ffbc2f6545d4740e067b4dcc4989a3fd",
+  "key": "04",
+  "name": "Cello pluck short C3"
+ },
+ "u_86adc3d8c1550481c2542227": {
+  "bank": "pizzicato",
+  "source": "https://raw.githubusercontent.com/cleary/samples-cello-plucked/7c1900e3e8eecf618c64d290817e5eb4f9a123bd/05_C3_plucked_popped.wav",
+  "originalSHA256": "16c1940620e2797fde2975493e928f5016984c0c997f9c5add10c7367759614c",
+  "key": "05",
+  "name": "Cello plucked popped C3"
+ },
+ "u_8f6141d46e12f05cb7274dfe": {
+  "bank": "pizzicato",
+  "source": "https://raw.githubusercontent.com/cleary/samples-cello-plucked/7c1900e3e8eecf618c64d290817e5eb4f9a123bd/06_C3_pluck_harmonic.wav",
+  "originalSHA256": "3266edf0d1aa39d9aba5252e698d0eb6d34c02e3004c1a3c8b08e8206e2a4dd9",
+  "key": "06",
+  "name": "Cello pluck harmonic C3"
+ },
+ "u_fc827697264706f391955772": {
+  "bank": "pizzicato",
+  "source": "https://raw.githubusercontent.com/cleary/samples-cello-plucked/7c1900e3e8eecf618c64d290817e5eb4f9a123bd/07_C4_plucked.wav",
+  "originalSHA256": "89c6c50aac032e392947ee2cb4e17deb77164aee8ed6ab7d5e73bb615d134ef8",
+  "key": "07",
+  "name": "Cello plucked C4"
+ },
+ "u_d085020dd1e6ff796acb1fda": {
+  "bank": "pizzicato",
+  "source": "https://raw.githubusercontent.com/cleary/samples-cello-plucked/7c1900e3e8eecf618c64d290817e5eb4f9a123bd/08_C5_plucked.wav",
+  "originalSHA256": "130cc9e907dd5007e5b3ea3dda055dfa4f639f9c268415802cdbdb7cabbf2115",
+  "key": "08",
+  "name": "Cello plucked C5"
+ },
+ "u_c4874d9dcac027c2e99e4cae": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/Baroque%20Alto%20Recorder/Staccato/AltRecorder_Stac_A%234_rr1_Main.wav",
+  "originalSHA256": "2cdfc1081099ed95b815318c61b15adb4788f7941b83139829127f5fffc7a005",
+  "key": "recorder_alto_stacc-70",
+  "name": "Recorder alto staccato Bb5"
+ },
+ "u_366cda41c4071499c478bf45": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/Baroque%20Alto%20Recorder/SusVib/AltRecorder_SusVib_A%234_rr1_Main.wav",
+  "originalSHA256": "a37ee7c948c591a5f1c44f23a728b2a1f1ef97633250f5a7440ace26dbfbd6b2",
+  "key": "recorder_alto_vib-70",
+  "name": "Recorder alto vibrato Bb5"
+ },
+ "u_a514548adeda4b2a3e762990": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/Baroque%20Alto%20Recorder/Sustain/AltRecorder_Sus_A%233_rr1_Main.wav",
+  "originalSHA256": "3ef10396bb7e921891ce1a3e72c33ff2115a1357aa89fd407385bd571041ebd3",
+  "key": "recorder_alto_sus-58",
+  "name": "Recorder alto sustain Bb4"
+ },
+ "u_a1ecfe7ad4a7441b5f563817": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/Baroque%20Bass%20Recorder/Staccato/BassRecorder_Stac_F2_rr1_Main.wav",
+  "originalSHA256": "d1b1f446d2481cdc906c4bc621930bc346ca08cd600ad6823291d040968b1774",
+  "key": "recorder_bass_stacc-41",
+  "name": "Recorder bass staccato F3"
+ },
+ "u_a6dbd5b7cd4ef9240024e261": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/Baroque%20Bass%20Recorder/Sustain/BassRecorder_Sus_A%233_rr1_Main.wav",
+  "originalSHA256": "5347791817026afbd2649b01e1b4f1edf0c8323dc20c708730ab34ed2b50fb69",
+  "key": "recorder_bass_sus-58",
+  "name": "Recorder bass sustain Bb4"
+ },
+ "u_0cb9a3dcb825a023cede28f9": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/Baroque%20Soprano%20Recorder/Staccato/SopRecorder_Stac_A%234_rr1_Main.wav",
+  "originalSHA256": "82dfb60dd22df20639995e6ec6cbf10b5c199f99695d6c41b31a40cb052509ab",
+  "key": "recorder_soprano_stacc-70",
+  "name": "Recorder soprano staccato Bb5"
+ },
+ "u_8336b0c84d6cb23fa3e919d7": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/Baroque%20Tenor%20Recorder/SusVib/TenRecorder_SusVib_A3_rr1_Main.wav",
+  "originalSHA256": "494438be49a3d9bd682bbc3b9ed17060e6b2f928e25c6eab06c0b0f210802b9a",
+  "key": "recorder_tenor_vib-57",
+  "name": "Recorder tenor vibrato A4"
+ },
+ "u_9a5fd3bac58ea005991093ce": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/Baroque%20Tenor%20Recorder/SusVib/TenRecorder_SusVib_A4_rr1_Main.wav",
+  "originalSHA256": "3a1b012df4fbe31835e29aa63dece29a93f91cd67fc6ce2a933f24a42f355908",
+  "key": "recorder_tenor_vib-69",
+  "name": "Recorder tenor vibrato A5"
+ },
+ "u_1b45015656c9a5304c563277": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/Ocarina%2C%20Small/Staccato/ocarina_A4_staccato0.wav",
+  "originalSHA256": "71b61fb90046eccb294c5f8f79ed726cccf089b6660053f423d75bad551f2bec",
+  "key": "ocarina_small_stacc-69",
+  "name": "Ocarina small staccato A5"
+ },
+ "u_7065443bd41d8b798de873ad": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/Ocarina%2C%20Typical/Sustains/Sus/StdOcarina_Sus_A4.wav",
+  "originalSHA256": "6954dda79103d5d901a91f18b9e7e6215c9384ef05943619500d902edd9d6cd8",
+  "key": "ocarina-69",
+  "name": "Ocarina A5"
+ },
+ "u_82052a8450fb8b3b95ad93df": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/Ocarina%2C%20Typical/Sustains/SusVib/StdOcarina_SusVib_A4.wav",
+  "originalSHA256": "1d69da3abc07de170cb3d38eb56c60881209586611c78568cbd2aafa3507abb2",
+  "key": "ocarina_vib-69",
+  "name": "Ocarina vibrato A5"
+ },
+ "u_b558863e27ab1a6c69e3b309": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/Pipe%20Organ/Loud%20Pedal/Rode_Pedal_C2.wav",
+  "originalSHA256": "073139f5763ce6fd497e88db296e130292d2299bab2e678daa1c299c4bd4fb93",
+  "key": "pipeorgan_loud_pedal-36",
+  "name": "Pipe organ loud pedal C2"
+ },
+ "u_dacc2d73cf1a5f46a35440f3": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/Pipe%20Organ/Loud/Rode_Man3Open_A3.wav",
+  "originalSHA256": "dc5ad93f22d343ea345d3964e7c7cf1d62a3229f8a2660c12a035473743470b2",
+  "key": "pipeorgan_loud-57",
+  "name": "Pipe organ loud A4"
+ },
+ "u_fd4405e833a96451a46ede23": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/Pipe%20Organ/Quiet%20Pedal/NT5_PedalQuiet_C2_rr1.wav",
+  "originalSHA256": "7451685a5038c3d326acf2b9ba0854aafec74a779d40055b24c125ee06154bdb",
+  "key": "pipeorgan_quiet_pedal-36",
+  "name": "Pipe organ quiet pedal C3"
+ },
+ "u_c27fe796f11101dcfa78469c": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/Pipe%20Organ/Quiet/NT5_Man3Quiet_C2_rr1.wav",
+  "originalSHA256": "5906348057006cfa5451a2cb3f02b8cd639d89f9ddf3cc98df3102f5c942cd5a",
+  "key": "pipeorgan_quiet-36",
+  "name": "Pipe organ quiet C3"
+ },
+ "u_3f8216ba898953826b580740": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/Pipe%20Organ/Quiet/NT5_Man3Quiet_A3_rr1.wav",
+  "originalSHA256": "97df359ea6827d9b751cf85de91fb460d8c95871cb98dff0441494bc35ca1cb1",
+  "key": "pipeorgan_quiet-57",
+  "name": "Pipe organ quiet A4"
+ },
+ "u_baeb1683a350430acb659854": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/Pipe%20Organ/Quiet/NT5_Man3Quiet_A4_rr1.wav",
+  "originalSHA256": "9b23b50db700b4b881ddac02ca8d99922d745c3cd9fcc31022b0fa48a2eec31c",
+  "key": "pipeorgan_quiet-69",
+  "name": "Pipe organ quiet A5"
+ },
+ "u_0ce7a53ac901a6bc014d1444": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/Renaissance%20Organ/4%27/RenOrgan_4foot_Room_A%233_rr1.wav",
+  "originalSHA256": "4c1e0c7f859d061711b39df12178e38d9b41de87f2e83c649b83a0d9f3b4360d",
+  "key": "organ_4inch-58",
+  "name": "Reed organ 4inch Bb5"
+ },
+ "u_75899116d6766d40eb060673": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/Renaissance%20Organ/8%27/RenOrgan_8foot_Room_A%233_rr1.wav",
+  "originalSHA256": "5f61197bd5faabc93a1bc1b980d68831e7fbf556c1383b102a19d5c4c3070ac4",
+  "key": "organ_8inch-58",
+  "name": "Reed organ 8inch Bb4"
+ },
+ "u_cebc32e8b5cd4c492b2ad90b": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/Renaissance%20Organ/Full/RenOrgan_Full_Room_C2_rr1.wav",
+  "originalSHA256": "0a5040d9f32e02668e6f0c82f9cfc476812509beb9c94f555ca0b81b75915229",
+  "key": "organ_full-36",
+  "name": "Reed organ full C3"
+ },
+ "u_15afd7d2ee1f9164e0234ed9": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/Renaissance%20Organ/Full/RenOrgan_Full_Room_A%233_rr1.wav",
+  "originalSHA256": "024bfe9a109eaebf255e46826e379eabe6ad2c3cfdbb2d906f24bb32b84debd9",
+  "key": "organ_full-58",
+  "name": "Reed organ full Bb4"
+ },
+ "u_f967720b3c4f827ab8fd0ce0": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/Renaissance%20Organ/Full/RenOrgan_Full_Room_A%234_rr1.wav",
+  "originalSHA256": "6cd0c4066e345b5d4c2e60454eada227b623c90199be4193ab9772c6aedf9a52",
+  "key": "organ_full-70",
+  "name": "Reed organ full Bb5"
+ },
+ "u_2de46557e96522ece62c242f": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Free%20Aerophones/Harmonica-Hohner-Special20-C/Sustains/Normal/Hohner-Special20_Normal_C4.wav",
+  "originalSHA256": "ffb181bf9db1e30eb1b4824a9e923c6c81bd0c411143996639fe829131a47744",
+  "key": "harmonica-60",
+  "name": "Harmonica C5"
+ },
+ "u_517b0fb0d58e4179ef2cb229": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Free%20Aerophones/Harmonica-Hohner-Special20-C/Sustains/Normal/Hohner-Special20_Normal_G4.wav",
+  "originalSHA256": "dccdd63466082c9a9ed6ec6cc6990b10cf36865a9cc59eb294edd1476fff409b",
+  "key": "harmonica-67",
+  "name": "Harmonica G5"
+ },
+ "u_27997537e5d9ade6e36f1d2a": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Free%20Aerophones/Harmonica-Hohner-Special20-C/Sustains/Soft/Hohner-Special20_Soft_G3.wav",
+  "originalSHA256": "ccdb93e6620aee149252533fc57e4438d4ed282aa6047e9a69ad5303bf9b0eac",
+  "key": "harmonica_soft-55",
+  "name": "Harmonica soft G4"
+ },
+ "u_d958297d08959f74fb4456c3": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Free%20Aerophones/Harmonica-Hohner-Special20-C/Sustains/Vib/Hohner-Special20_Vib_G4.wav",
+  "originalSHA256": "cddb79bbd4194a5dfceaf79c0317191d96ddaf47c06da0b14dd13b7bdf2e8363",
+  "key": "harmonica_vib-67",
+  "name": "Harmonica vibrato G5"
+ },
+ "u_38e19fe5c593aa7e9d096ddc": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Free%20Aerophones/Harmonica-Hohner-Super64/Sustains/Normal/Hohner-Super64_Normal%20_G3.wav",
+  "originalSHA256": "fc65ed75ac90c2e1d2040243cea1a5d764175aba28456457de226fe0d4ffeb36",
+  "key": "super64-55",
+  "name": "Super 64 G4"
+ },
+ "u_0af59377d58bbc2a02fe9012": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Free%20Aerophones/Harmonica-Hohner-Super64/Sustains/Normal/Hohner-Super64_Normal%20_G4.wav",
+  "originalSHA256": "5c3eb795eb8a08f86a8fd2f4e5ac7e1721fc85f01e4075d844cda9490427c0e4",
+  "key": "super64-67",
+  "name": "Super 64 G5"
+ },
+ "u_30641d7939f9f06e43bf6835": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Free%20Aerophones/Harmonica-Hohner-Super64/Sustains/Accented/Hohner-Super64_Accented_G4.wav",
+  "originalSHA256": "ac1ac1ea41e129bd14636c8cae452eae52bf23443052af6524cae597bfeb9fd4",
+  "key": "super64_acc-67",
+  "name": "Super 64 acc G5"
+ },
+ "u_ce91277c24952fafee374dc2": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Free%20Aerophones/Harmonica-Hohner-Super64/Sustains/Vib/Hohner-Super64_Vib_G4.wav",
+  "originalSHA256": "9b22ad147e2185a847b9b0867d98b479778720df056a2f624f0b0ea000052bea",
+  "key": "super64_vib-67",
+  "name": "Super 64 vibrato G5"
+ },
+ "u_d12d0cff34baeba72ff6fb14": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Reed%20Aerophones/Saxello/Non-Vibrato/BrettSaxello_SusNV_MainSpirit_A%233_vl3_rr1.wav",
+  "originalSHA256": "22ec8a013a746247e0c592710e1ee3dd81f66a0f0deb38e11124ba257eedd0f6",
+  "key": "saxello-58",
+  "name": "Saxello Bb4"
+ },
+ "u_4f43ce213be0f73543a74aa8": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Reed%20Aerophones/Saxello/Non-Vibrato/BrettSaxello_SusNV_MainSpirit_A%234_vl3_rr1.wav",
+  "originalSHA256": "8090693eacfd9b277cf62d9a2fa9154bc888e8a1b3a50a80471e8396d53c8c91",
+  "key": "saxello-70",
+  "name": "Saxello Bb5"
+ },
+ "u_d1170aa441f65282a57d3667": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Reed%20Aerophones/Saxello/Staccato/BrettSaxello_Stcts_MainSpirit_A%234_vl2_rr5.wav",
+  "originalSHA256": "72657137179993f1d88c5ba8fe30bcb5b86a03cb555bff8cbe7021173038f864",
+  "key": "saxello_stacc-70",
+  "name": "Saxello staccato Bb5"
+ },
+ "u_83a208f2e807b5c43d266267": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Reed%20Aerophones/Saxello/Vibrato/BrettSaxello_SusVB_MainSpirit_A%234_vl2_rr1.wav",
+  "originalSHA256": "ba2bc0ece480efb5a2432ed783745b5359a3712159bb29db04b4db70b5394e53",
+  "key": "saxello_vib-70",
+  "name": "Saxello vibrato Bb5"
+ },
+ "u_24f2b865f19f7abe8d5454f0": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Non-Vibrato/BrettTenor_NV_Main_C2_vl3_rr1.wav",
+  "originalSHA256": "e4f9a951de691c5c7c4e1c54c9f3fd44e704c14a553a510b8422e7718b1cc1ab",
+  "key": "sax-36",
+  "name": "Tenor sax C3"
+ },
+ "u_53b55b11acb9ac27c6e2f39d": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Non-Vibrato/BrettTenor_NV_Main_A%233_vl3_rr1.wav",
+  "originalSHA256": "775c669306f99d27be9920c679bad89224fafcd1f3807bd1f72fcbdc6dafec62",
+  "key": "sax-58",
+  "name": "Tenor sax Bb4"
+ },
+ "u_003758302e3d7d197bb52191": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Non-Vibrato/BrettTenor_NV_Main_A%234_vl3_rr1.wav",
+  "originalSHA256": "e9208313762ac956fe8c25fc13113766685b5e5693babce717268009aa269a12",
+  "key": "sax-70",
+  "name": "Tenor sax Bb5"
+ },
+ "u_94a7d239b6cdc90173c5e36c": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Staccato/BrettTenor_Staccato_Main_A4_vl2_rr3.wav",
+  "originalSHA256": "f3081266f2cd09af67a798e57429ff00727357c56c4eaf89e957191920591d04",
+  "key": "sax_stacc-69",
+  "name": "Tenor sax staccato A5"
+ },
+ "u_c7307b0db1b73f226c16eed7": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Vibrato/BrettTenor_Vib_Main_A%234_var2.wav",
+  "originalSHA256": "7d8103f766fcc3979e0fbb62d248e2ee2d6d7890ce3daf22518e06a11a9728a2",
+  "key": "sax_vib-70",
+  "name": "Tenor sax vibrato Bb5"
+ },
+ "u_98e1afd4b4ba7300ee49c627": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_B1_mf1.wav",
+  "originalSHA256": "284034807efbb429cb63f6fb744834b18e6281a4914e6460de0a5818b5d0d0e6",
+  "key": "harp-35",
+  "name": "Harp B1"
+ },
+ "u_4efb252315f3f40e9991e5c3": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_B3_mf1.wav",
+  "originalSHA256": "f6f71be8c640822ef48a448b245585659acdfcc7ed5774e10f37be2fc02fcab4",
+  "key": "harp-59",
+  "name": "Harp B3"
+ },
+ "u_f0a1cef32d80a19b969d3e03": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_A4_mf1.wav",
+  "originalSHA256": "3665f3975cad4a33f46784aa4f896f4b4319ba2b7831e892d975bc38c9f09f23",
+  "key": "harp-69",
+  "name": "Harp A4"
+ },
+ "u_ea6daddb6a435e829da5f7ba": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_A%233_v3_RR1.wav",
+  "originalSHA256": "8d3a89b6361bc2d21d54fad291cf1babfe1df4ff6ddf9b9233cc6b9a42e26741",
+  "key": "folkharp-58",
+  "name": "Folkharp Bb4"
+ },
+ "u_b21ad8ec1ae317bccc561ba1": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_A%234_v3_RR1.wav",
+  "originalSHA256": "7be7994c38110106950c535879ac77cfc261db92a7ae2c7a595d2bdb87589a68",
+  "key": "folkharp-70",
+  "name": "Folkharp Bb5"
+ },
+ "u_5d6f12ac996d472c594a840a": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Composite%20Chordophones/Strumstick/Finger/Strumstick_Finger_Str3_Main_A3_vl3_rr1.wav",
+  "originalSHA256": "1b80bd79ad71eb63f35ce33a1e206381c6be27a2882c4af301b6776d0d14c7ce",
+  "key": "strumstick-57",
+  "name": "Strumstick A4"
+ },
+ "u_5a122a5e3d41bf79f573c545": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Composite%20Chordophones/Strumstick/Finger/Strumstick_Finger_Str3_Main_A4_vl3_rr1.wav",
+  "originalSHA256": "14c766f56129ad80a54448c4c27b883736f30b70e8bc2fa19ad77f523aebc434",
+  "key": "strumstick-69",
+  "name": "Strumstick A5"
+ },
+ "u_67f7f7bba4cb5500f98b4771": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Dan%20Tranh/Normal/B1_mf_1.wav",
+  "originalSHA256": "2a3398f54916fbc6a618cc90ad6cbe86abb4578ad52cd524d700ed39c2aaabe5",
+  "key": "dantranh-35",
+  "name": "Đàn tranh B2"
+ },
+ "u_279fae06755e409798baac9b": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Dan%20Tranh/Normal/G%233_mf_1.wav",
+  "originalSHA256": "e5606a3d944a54e5f4f0b8e69885262d893d67658f43ac9f03b2fcaf9ff9dd6f",
+  "key": "dantranh-56",
+  "name": "Đàn tranh Ab4"
+ },
+ "u_7cf9836221b3855204513d17": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Dan%20Tranh/Normal/G%234_mf_1.wav",
+  "originalSHA256": "e45ed24defd9851a56f4752c684cb13812a77686f7b9baf5bf20f51fe106f243",
+  "key": "dantranh-68",
+  "name": "Đàn tranh Ab5"
+ },
+ "u_38979ae365884335c97e5f22": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Dan%20Tranh/Tremolo/G%234_Trem_1.wav",
+  "originalSHA256": "8f62fa7c2528faef765095ed783d6d0b82ee73a6369652164b720acf2f6bd8f9",
+  "key": "dantranh_tremolo-68",
+  "name": "Đàn tranh tremolo Ab5"
+ },
+ "u_fa8f1acc8fe24c2f722626b4": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Dan%20Tranh/Vibrato/G%233_vib_mf_1.wav",
+  "originalSHA256": "9e1a9bf86417dbd1baf927c1cbabe8db0cbda02b8b45bb35e3658292ba3b695d",
+  "key": "dantranh_vibrato-56",
+  "name": "Đàn tranh vibrato Ab4"
+ },
+ "u_022f557037bf1dd57ad33dea": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Dan%20Tranh/Vibrato/G%234_vib_mf_1.wav",
+  "originalSHA256": "d9564ca86383dfb5160fbea83a5047202b707377ea89a6ebd9446a05867da9df",
+  "key": "dantranh_vibrato-68",
+  "name": "Đàn tranh vibrato Ab5"
+ },
+ "u_a279429f9194282c6c6b20f7": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_C2_v4_rr1_Player.wav",
+  "originalSHA256": "ca51988ad4bcdbd8819e95d68fa9cc66fa273a685dbe4de9be7ba9a16effdb60",
+  "key": "kawai-36",
+  "name": "Kawai C3"
+ },
+ "u_688fb305db47cd512a7efb85": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_A%233_v4_rr1_Player.wav",
+  "originalSHA256": "a95543ac266e6e8fac4bc3dc448e884d6d9a00a8848d6f469f3bc0e24b7ccc5c",
+  "key": "kawai-58",
+  "name": "Kawai Bb4"
+ },
+ "u_423463ceb17c88cb6d30fae9": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_A%234_v3_rr1_Player.wav",
+  "originalSHA256": "67e919e7cca87fa9dcf8756b56d4c0b15f8023a9a0ceaaa640c9063016047af3",
+  "key": "kawai-70",
+  "name": "Kawai Bb5"
+ },
+ "u_3e68108c77058100c6fcf08f": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_C2_vl4_rr1.wav",
+  "originalSHA256": "891533f4ffd39f4aff2f61f50d48ef8bb639936d205c7d064f8986a9798af92c",
+  "key": "steinway-36",
+  "name": "Steinway C2"
+ },
+ "u_e5ad9714a62180f1f5a63105": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_A%233_vl4_rr1.wav",
+  "originalSHA256": "6f1ecd441d044c5fcd2b115aa3a97b443016cb09cade08701699987b9cc1c741",
+  "key": "steinway-58",
+  "name": "Steinway Bb3"
+ },
+ "u_7c5bfa5161ecca6c73fc62bd": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_A%234_vl4_rr1.wav",
+  "originalSHA256": "dea791ede308fd45da9b4d62a809e87d68de897e74d39a9ae4f9a635d58c0f34",
+  "key": "steinway-70",
+  "name": "Steinway Bb4"
+ },
+ "u_0690494f5d015d6511fdefaf": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Psaltery%2C%20Bowed%20and%20Plucked/Pluck/BowedPsaltery_A%233_Main_Pluck_rr1.wav",
+  "originalSHA256": "7787947ce936636260ad05ed55465e8299359b7f5c376769a93607d161274eb6",
+  "key": "psaltery_pluck-58",
+  "name": "Psaltery pluck Bb4"
+ },
+ "u_66377f5b02550d178ac596f4": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Psaltery%2C%20Bowed%20and%20Plucked/Pluck/BowedPsaltery_A%234_Main_Pluck_rr1.wav",
+  "originalSHA256": "196517ca0961232e8264623ee3786cfa104695f063425c034d4cca61c6dd276e",
+  "key": "psaltery_pluck-70",
+  "name": "Psaltery pluck Bb5"
+ },
+ "u_edea700fa8a5be646659cacf": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Psaltery%2C%20Bowed%20and%20Plucked/Spiccato/BowedPsaltery_A%234_Main_Spic_rr1.wav",
+  "originalSHA256": "96adf499d7fda636c63ee6a3bedf76ec05b9ae40085922500aa5ada1728e34f1",
+  "key": "psaltery_spiccato-70",
+  "name": "Psaltery spiccato Bb5"
+ },
+ "u_b63731f8aa46fb46ec0091b3": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Psaltery%2C%20Bowed%20and%20Plucked/LongBow/BowedPsaltery_A%233_Main_LongBow_rr2.wav",
+  "originalSHA256": "e3538b10f32200b70e4fdeb60eea57d395109b5a080181c2cb7cfde6c0b772bb",
+  "key": "psaltery_bow-58",
+  "name": "Psaltery bow Bb4"
+ },
+ "u_b585a4bf05035fb4ed91f32d": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Electrophones/TX81Z/Clavisynth/Clavisynth_C2_vl3.wav",
+  "originalSHA256": "4f171206fec4a1e5ba8da274886f20f268775820fe821db7fb85a94c4bc7e79c",
+  "key": "clavisynth-36",
+  "name": "Clavi synth C4"
+ },
+ "u_522b6e0cb3122c0325ab3e7d": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Electrophones/TX81Z/Clavisynth/Clavisynth_G%233_vl3.wav",
+  "originalSHA256": "9be47177cf267d000bd80e6d11515f5cc111153935ac1084de9711980bfa8c7d",
+  "key": "clavisynth-56",
+  "name": "Clavi synth Ab5"
+ },
+ "u_4154ae73f88df8f604e1d9d3": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Electrophones/TX81Z/Clavisynth/Clavisynth_G%234_vl3.wav",
+  "originalSHA256": "3eac4a0c5c39d1d41191c585846a76f46fc02839c255a6ee76388ff43fdca9d4",
+  "key": "clavisynth-68",
+  "name": "Clavi synth Ab6"
+ },
+ "u_5c5d3afec4b572bb6512c298": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Electrophones/TX81Z/FM%20Piano/FMPiano_C2_vl3.wav",
+  "originalSHA256": "e33943cf2bc1507c05fc7666aaaccc9617425b4fd94c3171b7415ddbc4eb4f03",
+  "key": "fmpiano-36",
+  "name": "FM piano C2"
+ },
+ "u_2534aabe0ce807d33c6f274c": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Electrophones/TX81Z/FM%20Piano/FMPiano_G%233_vl3.wav",
+  "originalSHA256": "200b0f603a63b251dee35cb5cf2609eba1add43c526fc2189aa207f176523c92",
+  "key": "fmpiano-56",
+  "name": "FM piano Ab3"
+ },
+ "u_dbec7c1ec394d05638be1da2": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Electrophones/TX81Z/FM%20Piano/FMPiano_G%234_vl3.wav",
+  "originalSHA256": "5c607b51af21ef1b8334dfe96c61a718d520b565b9c4f11908f22467f8c362f3",
+  "key": "fmpiano-68",
+  "name": "FM piano Ab4"
+ },
+ "u_531caa994c040e8010788565": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Electrophones/TX81Z/Piano%201/Piano%201_C2_vl3.wav",
+  "originalSHA256": "62ff23606ea98dc01fe93a953e453abb2c031ff8aec5a5808821dbac7afe80e8",
+  "key": "piano1-36",
+  "name": "Studio piano C3"
+ },
+ "u_ac09f2bd8c71ec75d794a4b6": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Electrophones/TX81Z/Piano%201/Piano%201_G%233_vl3.wav",
+  "originalSHA256": "97c13ab3de0e0b6e53655991b32ffc983997293622ac5d1dbd3e1e25bc335ea0",
+  "key": "piano1-56",
+  "name": "Studio piano Ab4"
+ },
+ "u_229e98d6f64dd6c3381f0c69": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Electrophones/TX81Z/Piano%201/Piano%201_G%234_vl3.wav",
+  "originalSHA256": "5afc1407ef560326d94d2b765c06b95cfb458de45fc9784525589eb243f8b893",
+  "key": "piano1-68",
+  "name": "Studio piano Ab5"
+ },
+ "u_950e3b775916688df4613de0": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Friction%20Idiophones/Wine%20Glasses/Sustains/Fast/glass1_D%234_Fast_1_main.wav",
+  "originalSHA256": "689b0794c3ea57825e51ddac092ccfa087814c142f88ec20764681b5997a1ba3",
+  "key": "wineglass-63",
+  "name": "Wine glass Eb5"
+ },
+ "u_14eb695beac16522602d3e97": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Friction%20Idiophones/Wine%20Glasses/Sustains/Slow/glass1_D%234_Slow_1_Main.wav",
+  "originalSHA256": "6cdc2f602fac912a768561b3831ebb9099c884cb5ea76c88befedf545bab1997",
+  "key": "wineglass_slow-63",
+  "name": "Wine glass slow Eb5"
+ },
+ "u_dca36dabe9cda88ab060c403": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Balafon/Hard%20Mallet/EthnicXylo_hardM_C5_vl3_rr1_Mid.wav",
+  "originalSHA256": "1c131ff9f0233ebe1608e7df074aecc691ec81daad7f31e1a94620d76cb01b11",
+  "key": "balafon_hard-72",
+  "name": "Balafon hard C6"
+ },
+ "u_bff75f1531639caf2c6be752": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Balafon/Soft%20Mallet/EthnicXylo_softM_C5_vl3_rr1_Mid.wav",
+  "originalSHA256": "654806a8840bbc3465614fc6c1705fee4158c5d9b4f275d5e79b366acd1731d7",
+  "key": "balafon_soft-72",
+  "name": "Balafon soft C6"
+ },
+ "u_c99fd6451587d519b2ac5439": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Balafon/Traditional%20Mallet/EthnicXylo_tradM_C4_vl3_rr1_Mid.wav",
+  "originalSHA256": "049c4e67f93353d5e38e29d4886a8f4af82cc40d84267ec9262eb569172e4bf5",
+  "key": "balafon-60",
+  "name": "Balafon C5"
+ },
+ "u_fcaebb78dddfa5e4044ee7ba": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Balafon/Traditional%20Mallet/EthnicXylo_tradM_C5_vl3_rr1_Mid.wav",
+  "originalSHA256": "af44b4e0abd8ad91b889804b8744fc71e6556f3777e3fb1f475aedab04eb1129",
+  "key": "balafon-72",
+  "name": "Balafon C6"
+ },
+ "u_76bee9ee6ef18c697ea4f107": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Bell%20Tree/Individual/BellTree_Hit_C5_rr1_Mid.wav",
+  "originalSHA256": "d5cbf5465a4734d72bcc69cabfd56753227f3b54c977a0ffb9ac6fcbacafe422",
+  "key": "belltree-72",
+  "name": "Bell tree C6"
+ },
+ "u_e35482c8ded512f2f729b391": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Glockenspiel/glock_soft_G4_01.wav",
+  "originalSHA256": "cd92f9402c28d3e951dc8d575ce61f0a550b7e316cb6427b1b455ac3aab09000",
+  "key": "glockenspiel-67",
+  "name": "Glockenspiel G5"
+ },
+ "u_38dac075b58c63369f996b5b": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_A4_r01_main.wav",
+  "originalSHA256": "43604b3b049f3d7c60c6e5c8601d7027045ded1f124debcd65c2ccef723daaa1",
+  "key": "handchimes-69",
+  "name": "Hand chimes A5"
+ },
+ "u_08648cac28db6c54e524ec3d": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Kenya/Mbira6_Normal_MainSpirit_G%233_k4_vl3_rr2.wav",
+  "originalSHA256": "6b6fd6225b6589e21e49850d51405c7881ba2e297b6e1ec448b09383e0953155",
+  "key": "kalimba-56",
+  "name": "Kalimba Ab4"
+ },
+ "u_57c92c01d732f17c78c84c84": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Kenya/Mbira6_Normal_MainSpirit_A4_k1_vl3_rr2.wav",
+  "originalSHA256": "153c55100dc25cdbec013b1153018e78fa094e5c0ee0b9f050ee57c2b198a500",
+  "key": "kalimba-69",
+  "name": "Kalimba A5"
+ },
+ "u_b93a4f12ee0534abde375092": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Tanzania/MBira3_pluck_Main_A%234_k2_50_100_rr2.wav",
+  "originalSHA256": "8b536bc1941c6a674c59cb3d6f4a3c0c1581b22df0948fa140165aaa0b8abf49",
+  "key": "kalimba2-70",
+  "name": "Kalimba II Bb5"
+ },
+ "u_2a3fffbaf0c5c79524e2e43a": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Plucked%20Idiophones/Mbira%20Mavembe%20%28Gandanga%29%2C%20Zimbabwe%2C%20Low%20G/Mbira5_Normal_MainSpirit_C2_k10_vl2_rr1.wav",
+  "originalSHA256": "af79c9e501ffc7ffec5ceee724fd6925cab040d925b0b09050765e52441b2184",
+  "key": "kalimba3-36",
+  "name": "Kalimba III C3"
+ },
+ "u_322dbca3cb96963ba1d2b4e2": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Plucked%20Idiophones/Mbira%20Mavembe%20%28Gandanga%29%2C%20Zimbabwe%2C%20Low%20G/Mbira5_Normal_MainSpirit_A%233_k18_vl2_rr1.wav",
+  "originalSHA256": "22b25c547c5ff02b376ce16c804d3d6b4a6b3929144f2f13cfcd73dc633a1ec2",
+  "key": "kalimba3-58",
+  "name": "Kalimba III Bb4"
+ },
+ "u_549d09705618ae3e837eb98a": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Plucked%20Idiophones/Mbira%20Mavembe%20%28Gandanga%29%2C%20Zimbabwe%2C%20Low%20G/Mbira5_Normal_MainSpirit_A4_k24_vl2_rr1.wav",
+  "originalSHA256": "0e682d7a7a8e2bf925f32c8d3db92fd05b24c461cf2158a66388354cc5b29b37",
+  "key": "kalimba3-69",
+  "name": "Kalimba III A5"
+ },
+ "u_d38fe651c7d3de413653f4d9": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Plucked%20Idiophones/Mbira%20dzaVadzimu%20Nyamaropa%2C%20Zimbabwe%2C%20Low%20B/MBira4_pluck_Main_A%231_14_50_100_rr1.wav",
+  "originalSHA256": "357e1b4da292fb0ac7c2bfccd3df3324c60d9ba7b71c7bbbd4ca07181be3aa64",
+  "key": "kalimba4-34",
+  "name": "Kalimba IV B2"
+ },
+ "u_b5f054696f51e398e0fc7eaa": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Plucked%20Idiophones/Mbira%20dzaVadzimu%20Nyamaropa%2C%20Zimbabwe%2C%20Low%20B/MBira4_pluck_Main_A3_5_50_100_rr1.wav",
+  "originalSHA256": "3e779d236bf00deeac878154e204a48b9a442736b9d19aae7f70a30f66d6eed0",
+  "key": "kalimba4-57",
+  "name": "Kalimba IV A4"
+ },
+ "u_78e8c0d4477fa8ea6902f260": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Plucked%20Idiophones/Mbira%20dzaVadzimu%20Nyamaropa%2C%20Zimbabwe%2C%20Low%20B/MBira4_pluck_Main_A4_22_50_100_rr3.wav",
+  "originalSHA256": "2e3ef299301b842b17cff0cf5e84cdde3c456ba583d6b95541e3d5dbbe4b3721",
+  "key": "kalimba4-69",
+  "name": "Kalimba IV A5"
+ },
+ "u_43cd69bb924ce756beb72f46": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Plucked%20Idiophones/Nyunga%20Nyunga%2C%20Mozambique%2C%20Low%20F/Mbira2_Normal_MainSpirit_F4_k10_vl3_rr2.wav",
+  "originalSHA256": "2c22ad40ffb9e1e8565c224173a699d8b4d48be845968b9755b93f41e17a21ba",
+  "key": "kalimba5-65",
+  "name": "Kalimba V F5"
+ },
+ "u_68d9cd9f8f6b2d893bdefff2": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_C2_soft_01.wav",
+  "originalSHA256": "5fd3c75ab7eafebc24a693793e2c4404922dfad37d8dd9bf80e8ca483500ed80",
+  "key": "marimba-36",
+  "name": "Marimba C3"
+ },
+ "u_f4548905dbcec9c880db33ad": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_C4_soft_01.wav",
+  "originalSHA256": "4d03d005166e8b366e6a983b7a4a89e0847e1d58a6d34dda35ddf74289cace94",
+  "key": "marimba-60",
+  "name": "Marimba C5"
+ },
+ "u_6889d8c1d33ec6fecfdbed44": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_B4_soft_01.wav",
+  "originalSHA256": "278f5123442162e7946fa68a48ed650e3838b1ddcd3e2173d3ea69f30079c534",
+  "key": "marimba-71",
+  "name": "Marimba B5"
+ },
+ "u_127755075810e2605f23a922": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Tubular%20Bells%201/chimes_E4_pp_rr3.wav",
+  "originalSHA256": "76290e1510e969588f66547aaaff57ba8e629310362f2aa1890abad9c6b39516",
+  "key": "tubularbells-64",
+  "name": "Tubular bells E5"
+ },
+ "u_9700f70e885d45d4f9681948": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Vibraphone/Hard%20Mallets/Vibes_hard_B3_v3_rr1_Main.wav",
+  "originalSHA256": "357065002fa8e4f1af51a4214ccff71e964393068f1229c7be20647d05e98dcd",
+  "key": "vibraphone-59",
+  "name": "Vibraphone B4"
+ },
+ "u_aa174dbcd1c5a427788a4d78": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Vibraphone/Hard%20Mallets/Vibes_hard_A4_v3_rr1_Main.wav",
+  "originalSHA256": "651d8210d3f83596380481c46726bbf82bd07c24c5048a815aa5db218d094ae4",
+  "key": "vibraphone-69",
+  "name": "Vibraphone A5"
+ },
+ "u_a6546bfc9d534f57eef9d5af": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_B3_v2_rr1_Main.wav",
+  "originalSHA256": "9d2466c4d3375f2eb24c57f17e15736052a5492d6c84b876c1d0a4997eea99a0",
+  "key": "vibraphone_soft-59",
+  "name": "Vibraphone soft B4"
+ },
+ "u_cfcb20107f92748280514549": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_A4_v2_rr1_Main.wav",
+  "originalSHA256": "fb507c5cb2f2023289fdf1384092f3c5e13f03a2b5b1c39f6792cc57aa77d58d",
+  "key": "vibraphone_soft-69",
+  "name": "Vibraphone soft A5"
+ },
+ "u_ad9b1a3172f32d38d9d6c5c4": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Vibraphone/Bowed/Vibes_bowed_G3_rr1_Main.wav",
+  "originalSHA256": "4b566300ee58c75de89e97278607f710ba0a807622582118d9f2e451d8bf573c",
+  "key": "vibraphone_bowed-55",
+  "name": "Vibraphone bowed G4"
+ },
+ "u_486f2d92d67f7b413492ec85": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Xylophone/Hard%20Mallets/Xylo_Hard_G4_ff_01_far.wav",
+  "originalSHA256": "6e21070e6d0948701ba6d11a0604aaea87a1ee2494544d74c8fb63cc797ec7ae",
+  "key": "xylophone_hard_ff-67",
+  "name": "Xylophone hard ff G5"
+ },
+ "u_fb8a462e65dd87aec6d2a665": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Xylophone/Medium%20Mallets/Xylo_Medium_G4_pp_01_far.wav",
+  "originalSHA256": "32157b9952f62c45db97546734e2a31069de29397702694cb1f6664b231803df",
+  "key": "xylophone_medium_pp-67",
+  "name": "Xylophone medium pp G5"
+ },
+ "u_ee646053d17529773b5614a2": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Xylophone/Soft%20Mallets/Xylo_Soft_G4_ff_01_far.wav",
+  "originalSHA256": "d58f9708aa64070843c4eaff9f843dd7a4469c58850447e7ce76c2a41fa07d46",
+  "key": "xylophone_soft_ff-67",
+  "name": "Xylophone soft ff G5"
+ },
+ "u_9e4a08d737fa962c6e0fc547": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v2_rr2_Sum.wav",
+  "originalSHA256": "f1f8979de26f8efe278fe778da7bdce2a39fbfb9f2cbf345e38ce8c66f171b59",
+  "key": "bassdrum1-1",
+  "name": "Concert kick 02"
+ },
+ "u_c6ab72210e89183ac6c9c33e": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v5_rr1_Sum.wav",
+  "originalSHA256": "642aaf3375eaff1307973f7de3ccbf74d18e71fb3cf9412e021b08fc3bf1981c",
+  "key": "bassdrum1-4",
+  "name": "Concert kick 05"
+ },
+ "u_b3ba54007cf20f89cfda49d9": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr2_Sum.wav",
+  "originalSHA256": "fa4374b9ffdc3b9a3c85331ce96c447cf13e46d956cce9cfd9ba02801f71276f",
+  "key": "bassdrum1-7",
+  "name": "Concert kick 08"
+ },
+ "u_1c2d9914c7516925ff507fc8": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bongos/BongoH_Hit1_v1_rr2_Mid.wav",
+  "originalSHA256": "4905c0cee5db34c8edfc49aa51d93f4a7d2a823190eaa12d2500515639a42cf3",
+  "key": "bongo-1",
+  "name": "Bongo 02"
+ },
+ "u_f40ca805117aced750873ed3": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bongos/BongoH_HitMuted1_v1_rr2_Mid.wav",
+  "originalSHA256": "fab8be03ed74577aafc7273641d215e0006862be20b3693d9247e6c2e677c06b",
+  "key": "bongo-7",
+  "name": "Bongo 08"
+ },
+ "u_8d974b92563bd8a6d1c305dd": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bongos/BongoL_Hit1_v2_rr2_Mid.wav",
+  "originalSHA256": "0933627d939145e57ff95e93ce3618b0c35f8de6ed6f0f4bfad42f8dd66f8fa5",
+  "key": "bongo-17",
+  "name": "Bongo 18"
+ },
+ "u_87470a5f855d8e9675d63bbf": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Conga/Conga_HitFM_v2_rr1_Sum.wav",
+  "originalSHA256": "1a24a11a7dae6fdc05405a706768a5b6d96ad534c95bee5d451aa49eedd84855",
+  "key": "conga-2",
+  "name": "Conga 03"
+ },
+ "u_920beb01a2f77034c65f7a5e": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Conga/Quinto_HitN_v1_rr1_Sum.wav",
+  "originalSHA256": "7ee442ad7d604433afebbb648e6dde63b7ca969973b2a215cfa26f104d597ed8",
+  "key": "conga-14",
+  "name": "Conga 15"
+ },
+ "u_a6d4af40aa086f917b5f1535": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Conga/Tumba_HitN_v3_rr1_Sum.wav",
+  "originalSHA256": "ac94b311b5e0f5cfbb27bda691cde3ef5bb8afb1b7c7bf5b7c736e6a1714f411",
+  "key": "conga-30",
+  "name": "Conga 31"
+ },
+ "u_326b386cee2cca88936e24bd": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Darbuka/Darbuka_1_hit_vl2_rr2.wav",
+  "originalSHA256": "1044ea2a44041d10c319c93a476232d86129b62e325ca544f93a50ebad8fd863",
+  "key": "darbuka-3",
+  "name": "Darbuka 04"
+ },
+ "u_b740cf984265a84b4a35babf": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Darbuka/Darbuka_3_hit_vl1_rr1.wav",
+  "originalSHA256": "bf17760d121507998b70b7ad49f77740ca981faf0821d7003771224690e0efcb",
+  "key": "darbuka-8",
+  "name": "Darbuka 09"
+ },
+ "u_193ef06072dba3b218e97931": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Darbuka/Darbuka_5_hit_vl1_rr1.wav",
+  "originalSHA256": "d06ff1c19c18909147d872e108dc82847f7dce3aa30db60537475d5e0b37ca88",
+  "key": "darbuka-16",
+  "name": "Darbuka 17"
+ },
+ "u_7b9632f6e519dd868d37fc27": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Frame%20Drum/HDrumL_Hand_rr1_Sum.wav",
+  "originalSHA256": "b3dc4f4b2a0051d5ede32efe973fce7bb346220b223bd8e8078d61fdae586ab9",
+  "key": "framedrum-0",
+  "name": "Frame drum 01"
+ },
+ "u_e75e8decbf3dcc32639760f1": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Frame%20Drum/HDrumL_Hit_v2_rr1_Sum.wav",
+  "originalSHA256": "ebef530c488aa67df18dc2449eaa0311fa4ebec170a1182e35737fc84a70e7b6",
+  "key": "framedrum-5",
+  "name": "Frame drum 06"
+ },
+ "u_e9c184820139a3488dd76ff7": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Frame%20Drum/HDrumS_HitMuted_v2_rr2_Sum.wav",
+  "originalSHA256": "5955c77d2f7124be528030a71437c352e551ba232c6ddde6e4e78ad48129198e",
+  "key": "framedrum-11",
+  "name": "Frame drum 12"
+ },
+ "u_c114b4d159c352b97b772174": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitNS_v4_rr2_Mid.wav",
+  "originalSHA256": "4918cea2a1d7b2bcff9d38ef76c8c76a2a993f86916da5589a5c6b6f5c9ffbe5",
+  "key": "snare_modern-3",
+  "name": "Snare modern 04"
+ },
+ "u_089f8a46263842977f5ee551": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v6_rr1_Mid.wav",
+  "originalSHA256": "ca0ee01347176a65f9d7e361203a61e736fa14acb2a743df355a4bded1ee40bd",
+  "key": "snare_modern-12",
+  "name": "Snare modern 13"
+ },
+ "u_a993e4df5d152b9f2fe93410": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_stick_v1_rr1_Mid.wav",
+  "originalSHA256": "98258bc22a11aca0a8eb1d50a2e0a82cbe6357d30e0b55116db0b188015ff648",
+  "key": "snare_modern-25",
+  "name": "Snare modern 26"
+ },
+ "u_ae63f228471a3f507c8ccf76": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_HitNS_v4_rr2_Mid.wav",
+  "originalSHA256": "6742f14694af40e5901b3a47e4fe03fa804fbb810b07944135047ccf00ccfacd",
+  "key": "snare_modern-32",
+  "name": "Snare modern 33"
+ },
+ "u_87a64a1b61ea91570e083997": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_HitSN_v3_rr1_Mid.wav",
+  "originalSHA256": "b642a1f62dff918c1df607b655e728b06f7cf7d93e9c11ad28c40953dc4e4726",
+  "key": "snare_modern-37",
+  "name": "Snare modern 38"
+ },
+ "u_c5abe7474c1d10f1573a7c16": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Rope%20Tension/Hi/RopeSnare_hi_sn_Main_vl2_rr1.wav",
+  "originalSHA256": "08c3f8ceeef6b85f0c5c719e16d4500851367afc1ddfef7479a429b10e63fe8a",
+  "key": "snare_hi-2",
+  "name": "Snare hi 03"
+ },
+ "u_c03f4fbe5f8d9c28099f8e18": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Rope%20Tension/Hi/RopeSnare_hi_sn_Main_vl3_rr1.wav",
+  "originalSHA256": "d586d6c74ae7a755a6379f9bdee22253caada99f9054aefeda0b9672e5b5e938",
+  "key": "snare_hi-4",
+  "name": "Snare hi 05"
+ },
+ "u_562f8d99f83bc311aa4a0f7d": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Rope%20Tension/Low/RopeSnare_low_ns_Main_vl1_rr3.wav",
+  "originalSHA256": "5b02ea11d26919bd76dbcf3b56c9be3226e4ad3ba7ddae1fd98acf11e227331f",
+  "key": "snare_low-1",
+  "name": "Snare low 02"
+ },
+ "u_2055817d65940fa0cfc157ff": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Rope%20Tension/Low/RopeSnare_low_sn_Main_vl1_rr2.wav",
+  "originalSHA256": "3cc74873dbb8edbfca28b815894cd263a344153746e1a892f33ccd7e6def0a73",
+  "key": "snare_low-7",
+  "name": "Snare low 08"
+ },
+ "u_2afe2c377f153ee5fdbe22bc": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Rope%20Tension/RopeSnare_sidestick_Main_vl2_rr1.wav",
+  "originalSHA256": "290a959c245f877156d753c4f403b4237d9f9e809328e4941b02a6a819773b7a",
+  "key": "snare_rim-0",
+  "name": "Snare rim 01"
+ },
+ "u_37e05fad4ebbfef429634b2b": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Rope%20Tension/RopeSnare_stick_Main_vl1_rr2.wav",
+  "originalSHA256": "0da74ab0661ae8876931241dc2b42debaef6de9a7ccfaaf0b9389e34a4f575d8",
+  "key": "snare_rim-3",
+  "name": "Snare rim 04"
+ },
+ "u_e839cb1cfbef812f1398c363": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/Stick/TomH_HitS_v3_rr1_Mid.wav",
+  "originalSHA256": "40bd5cf904ed20eb8e7bba6298e356b66cedd313b4f459c5a5884c054bf447a4",
+  "key": "tom_stick-2",
+  "name": "Tom stick 03"
+ },
+ "u_50820ab79a283390dea862fe": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/Stick/TomH_HitS_v4_rr1_Mid.wav",
+  "originalSHA256": "021ae3ad142c891d2f8422f74bbbff24d258a72edcc3d9c4ff0d8107f1686512",
+  "key": "tom_stick-4",
+  "name": "Tom stick 05"
+ },
+ "u_399ac5cf008ea7842821c4f5": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%202/Mallet/TomL_HitM_v2_rr1_Mid.wav",
+  "originalSHA256": "3da7679d836e8f019815dd3a290e3f7153cab4d0f8880dca0bc6679aa257592c",
+  "key": "tom2_mallet-0",
+  "name": "Tom2 mallet 01"
+ },
+ "u_796e990c85aaab5200f666b2": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%202/Mallet/TomL_HitM_v4_rr1_Mid.wav",
+  "originalSHA256": "8ee010beab0edb64ce7f580a433f4e4ab1d07874dcf8e74b0edad9e0fe8b4639",
+  "key": "tom2_mallet-4",
+  "name": "Tom2 mallet 05"
+ },
+ "u_b157694fbc10a17d215caab0": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/TomH_rimFLS_rr2_Mid.wav",
+  "originalSHA256": "7e9a2093145b6063e5952a3d2b9ff1e3a6d084a6af5703014fe5c5650c8ac53e",
+  "key": "tom_rim-0",
+  "name": "Tom rim 01"
+ },
+ "u_e931c4514594e103f80b7fa0": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Anvil/Anvil_Hit1_v3_rr1_Mid.wav",
+  "originalSHA256": "f832799b7cabeb06163a18ac49d373d21bc5271fc316f9f61e6d6f17ef669a18",
+  "key": "anvil-2",
+  "name": "Anvil 03"
+ },
+ "u_7c15ddb7bc3e5c8e95694f93": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Brake%20Drum/BrakeDrum1_Bowed_rr2_Mid.wav",
+  "originalSHA256": "898d3f1fa9a763af0442b088d8e0c8fcb0aaf80b7f032b6b54300d16d393581c",
+  "key": "brakedrum-0",
+  "name": "Brake drum 01"
+ },
+ "u_322a346e026ba875b06cce03": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Agogo%20Bells/Agogo_High_v3_rr1_Mid.wav",
+  "originalSHA256": "c7f0d2b70c6cee34beea62d7566227da2687ca5c87d72d1245f444fbe2c76b43",
+  "key": "agogo-2",
+  "name": "Agogo 03"
+ },
+ "u_4b46e177e716977c791e115f": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Cabasa/Cabasa1_Hit_rr1_Mid.wav",
+  "originalSHA256": "0290fec6f2e39d3757c6d69562ef50d47c4ec7da2e2947110e7738896b4f378d",
+  "key": "cabasa-0",
+  "name": "Cabasa 01"
+ },
+ "u_e7c1f8201d7449db0493bf27": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Cabasa/Cabasa1_Rub_v2_rr1_Mid.wav",
+  "originalSHA256": "f13cba113f7cc65b2f4949108b3aa3a6d4c64fa2cebb6cf83894bbd20f008f28",
+  "key": "cabasa-4",
+  "name": "Cabasa 05"
+ },
+ "u_eda0e2ae8b6f9850447106b5": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Cajon/Cajon_hit1_fff_rr1.wav",
+  "originalSHA256": "d8e232031e14e0f15ac3d1d92ca5e7c18ebe9a1120c0055a661da6d89729cc31",
+  "key": "cajon-2",
+  "name": "Cajon 03"
+ },
+ "u_bfbfa0af738b520819aa8794": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Cajon/Cajon_hit1_mp_rr2.wav",
+  "originalSHA256": "f28fcadf95557619fe9f8a1b8ad1af511fbccba67608960c7b2a78040f03f01e",
+  "key": "cajon-5",
+  "name": "Cajon 06"
+ },
+ "u_1c8d874be71a2b8ef7577526": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Cajon/Cajon_hit2_pp_rr1.wav",
+  "originalSHA256": "07d7567ca9d48b5017655fdccda35e85e833f6c70987ceb73f9ed80bd4a84d07",
+  "key": "cajon-10",
+  "name": "Cajon 11"
+ },
+ "u_9b91c72b7e78a3da411339b6": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr2.wav",
+  "originalSHA256": "5ae64e838b76d0658cc541f07c3c7dcfd4b08815a915f32843a8279bf2c33b9a",
+  "key": "clap-1",
+  "name": "Clap 02"
+ },
+ "u_d9d289ae825f9a9f9656bacf": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr5.wav",
+  "originalSHA256": "7117311949d6640fb0d016bfe780fe3351924c49f48e876433893f4287f692ba",
+  "key": "clap-4",
+  "name": "Clap 05"
+ },
+ "u_9144e7fc00eacc387ed6fcbb": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/SoloClap_vl4.wav",
+  "originalSHA256": "6611570b169578e3f6be2c253c4148420396e4f8ec1ef3fc3c2df158484ce769",
+  "key": "clap-9",
+  "name": "Clap 10"
+ },
+ "u_36423992ba7c1fe3b34c5e69": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claves/Claves1_Hit_v2_rr1_Mid.wav",
+  "originalSHA256": "bcabe27330761309eb4b4f6207e6e3b4be59815df86449ac05bfb9b81f19efc9",
+  "key": "clave-1",
+  "name": "Clave 02"
+ },
+ "u_a6314fc3b315ec1f551506e9": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Cowbells/Cowbell1_Hit_v3_rr1_Mid.wav",
+  "originalSHA256": "36e9243e18b299bde0ebbb108c65846ddb5d46b35a61655fa18a0327e3390e87",
+  "key": "cowbell-1",
+  "name": "Cowbell 02"
+ },
+ "u_8c70f743980b7ebe15d9b323": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Cowbells/Cowbell2_Double_v2_rr1_Mid.wav",
+  "originalSHA256": "436fbf85df7574e8af73cae79689eb98a7141de9f2bc842af99491845c4f6bbc",
+  "key": "cowbell-7",
+  "name": "Cowbell 08"
+ },
+ "u_6ab699f09af3acf99ecd6de9": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Finger%20Cymbals/Fing_Cymb.wav",
+  "originalSHA256": "6d39abaeff2a09fc8dcd366664ebad47f570c95b0e0440fde1bb6b7dbd33be32",
+  "key": "fingercymbal-0",
+  "name": "Finger cymbal 01"
+ },
+ "u_133f2258c96a0ee12e7d894a": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Gong%201/gong_2_f.wav",
+  "originalSHA256": "0f7538cccc7673f953fc66db0e4449d4902f2ff2ef01dc4962c748b011813942",
+  "key": "gong-0",
+  "name": "Gong 01"
+ },
+ "u_2d32d3199f281930d9860999": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Guiro/Guiro_Fast_rr1_Mid.wav",
+  "originalSHA256": "fb601ba7bf1decb62c6cbe38f4f74807e4067dcdcc967e028bd0ec75053c2c28",
+  "key": "guiro-0",
+  "name": "Guiro 01"
+ },
+ "u_c7af766be95f59978d5bcbd2": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_Close_rr1_Mid.wav",
+  "originalSHA256": "4e4dbb4ddbeea653f95c2c229685fd5966ed9492fb8489d89d19dbd864f1a6b4",
+  "key": "hihat-0",
+  "name": "Hi-hat 01"
+ },
+ "u_1ddc7674d8fe65a1253c7391": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_HitC_v2_rr1_Mid.wav",
+  "originalSHA256": "e1fb54c9a030800038abcebbed1c056fb74bdeec627315f3cd5fd893c6e6b031",
+  "key": "hihat-4",
+  "name": "Hi-hat 05"
+ },
+ "u_40fb4ca0a9ef1119dd29800e": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_HitC_v3_rr2_Mid.wav",
+  "originalSHA256": "fac6cf410239603afff803ea97aa78fc38ccae185b5f60217c3c8cd632c265bd",
+  "key": "hihat-7",
+  "name": "Hi-hat 08"
+ },
+ "u_3696e361279563464a74fd18": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_HitOC_rr5_Mid.wav",
+  "originalSHA256": "dc44df613fc279e5c5d66a81f3ed25019eed3a8513507104680032e4b4c9a242",
+  "key": "hihat-12",
+  "name": "Hi-hat 13"
+ },
+ "u_f3a29511f0348b6d4b485b04": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Large/LShaker_Hit_rr1_Mid.wav",
+  "originalSHA256": "0d3d62742a6c01ec8b8812faee945eaa2e75bfe02f83df3cc622ba7f00213ddf",
+  "key": "shaker_large-0",
+  "name": "Shaker large 01"
+ },
+ "u_900c7db19ade26ec1146e6d5": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Large/LShaker_Shake1D_rr3_Mid.wav",
+  "originalSHA256": "afd3562238b1ce31a39e07adc4eed0ca5b69e10d6275a7cb9c4be16b55d4f741",
+  "key": "shaker_large-3",
+  "name": "Shaker large 04"
+ },
+ "u_7c85afcc243a3964e4829858": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerDouble_Down_rr2.wav",
+  "originalSHA256": "1bf11b6a055ace8b6fbe2c158f7bea449c91e4d72f97b9464b4856184aaf186d",
+  "key": "shaker_small-1",
+  "name": "Shaker small 02"
+ },
+ "u_7de32b6d496739e2a983d3b0": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerHighFaster_Down_rr2.wav",
+  "originalSHA256": "fa616e9ea22817bb75dfeb6a914440ea933696d43649d6c472f417617b741bd4",
+  "key": "shaker_small-5",
+  "name": "Shaker small 06"
+ },
+ "u_66030442004ac02206fc3ea5": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Slapstick/slapstick_quiet_rr1.wav",
+  "originalSHA256": "e183168c1b9085ba2ab922e9e93eecbfc8f37a43803634827f37826cbe773325",
+  "key": "slapstick-0",
+  "name": "Slapstick 01"
+ },
+ "u_a1d64b665bebbe04be45d011": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Sleigh%20Bells/Sleighbells_Hit_rr1_Mid.wav",
+  "originalSHA256": "cc424c298ac98a783ebf37ce6f2152a19b227ff89c5c20bc2462ddc8261fefc5",
+  "key": "sleighbells-0",
+  "name": "Sleighbells 01"
+ },
+ "u_8eea92fe7331b4914e994cc7": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Slit%20Drum/LogDrumHi_MedM_v1_rr1_Sum.wav",
+  "originalSHA256": "6ca70964e7d1dd80daf6c67cff226db6e0cadbff3234944de9055c3ef1d7f4eb",
+  "key": "slitdrum-0",
+  "name": "Slitdrum 01"
+ },
+ "u_cb2f95bdb1797d3f2de21d7b": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Tambourine%201/Tamb1_Hit_v2_rr1_Mid.wav",
+  "originalSHA256": "885ebf1d70f8e888f576682e4e4112b92b69649162f392c83b3379c91a09cf41",
+  "key": "tambourine-1",
+  "name": "Tambourine 02"
+ },
+ "u_81f566dea18e61c634b9ae15": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Triangles/Triangle1_HitM_v1_rr2_Mid.wav",
+  "originalSHA256": "260790ef70630f0b05f63f845a775011b020aadb3389c5ca68c9f6cf58f69bfc",
+  "key": "triangles-2",
+  "name": "Triangles 03"
+ },
+ "u_6c57f526fa2fafd574276e9c": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Triangles/Triangle1_hitFM_v2_rr1_Mid.wav",
+  "originalSHA256": "5afe80fc2bd326951ee17ad3796c1f08bd6d26f4c675648a3bac7088c67629a6",
+  "key": "triangles-9",
+  "name": "Triangles 10"
+ },
+ "u_db01eb71c7600fb35e53729f": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Vibraslap/Legacy/vibraslap_rr1.wav",
+  "originalSHA256": "e7d6c27383fd7b4ea732f1dea53c0beef709ec26e714d838f2dd04bf2f390a67",
+  "key": "vibraslap-0",
+  "name": "Vibraslap 01"
+ },
+ "u_19a27dc570948ec5b9301a67": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click2_mp.wav",
+  "originalSHA256": "cfb04b07ceb70b6056ab1849cbbba53f658b4453982a6f44b4a05e19676361dd",
+  "key": "woodblock-0",
+  "name": "Wood block 01"
+ },
+ "u_9487885be85063822ac4ce66": {
+  "bank": "vcsl",
+  "source": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click_ff.wav",
+  "originalSHA256": "9a911c66212d50a09494821bf9af8ce6e007612e232b5905f838348cb1d63b75",
+  "key": "woodblock-5",
+  "name": "Wood block 06"
+ },
+ "u_88ab16581ad903a649a0ec95": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/A0v8.mp3",
+  "originalSHA256": "0e7869511bd3342a63fcb7df2fa1e9c4ab656d93a32d6dc472adbf98e10364d3",
+  "key": "A0",
+  "name": "Salamander Grand A0"
+ },
+ "u_66beb91fd9b25c5eb0a6f399": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/C1v8.mp3",
+  "originalSHA256": "eca440cecae64d3665235abc0001a1d2ec9e2717ef772268755115ba80acb785",
+  "key": "C1",
+  "name": "Salamander Grand C1"
+ },
+ "u_121a8b82822d552d2c3b4efc": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/Ds1v8.mp3",
+  "originalSHA256": "2675110d0f94adfafdd66a0c6d273c6897ccfc0f7419762e9c61590e01a9a690",
+  "key": "Ds1",
+  "name": "Salamander Grand Eb1"
+ },
+ "u_d584d87dd1c81296a5d7eb92": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/Fs1v8.mp3",
+  "originalSHA256": "9e908e308a21501ca3cd936d22922a83041674a1076528a137a31135d1b0d1a1",
+  "key": "Fs1",
+  "name": "Salamander Grand F#1"
+ },
+ "u_99b206ec59fed4c94e3c49d4": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/A1v8.mp3",
+  "originalSHA256": "ed415a636cd1ac0f461f55ab3997be6fa1f9877728077a91b89b1114e4339ae2",
+  "key": "A1",
+  "name": "Salamander Grand A1"
+ },
+ "u_641bda804e0b2744580d8338": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/C2v8.mp3",
+  "originalSHA256": "41664af78045c416e98c990d0bab0b6c26c61da63e2a7d62d6dd4dafc5a82167",
+  "key": "C2",
+  "name": "Salamander Grand C2"
+ },
+ "u_3e1f2716a9c5953a7629656e": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/Ds2v8.mp3",
+  "originalSHA256": "acd6c32d9a88675c1ae326f14727aae0a3667cc70f9ef7a39b6bc5c1a3a0342c",
+  "key": "Ds2",
+  "name": "Salamander Grand Eb2"
+ },
+ "u_13f58a4e4142ee78da91d93b": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/Fs2v8.mp3",
+  "originalSHA256": "710685dd1a82b0dfa849c0056b50f4e6836c818c393e582b3c07ff17ddcacd04",
+  "key": "Fs2",
+  "name": "Salamander Grand F#2"
+ },
+ "u_2989f2d278effd2a49009e8f": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/A2v8.mp3",
+  "originalSHA256": "ea3b12700be31a2d7fa1db672ced04802368f75f08162ce3afd20ee2c56b6b1e",
+  "key": "A2",
+  "name": "Salamander Grand A2"
+ },
+ "u_4d95f1d13c5a9560098a20eb": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/C3v8.mp3",
+  "originalSHA256": "790bf54430365989ae14fad704264a46bce4baedced5298d6d700a1d3c7600c6",
+  "key": "C3",
+  "name": "Salamander Grand C3"
+ },
+ "u_4bbf8fe775e4c1863e2a06ce": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/Ds3v8.mp3",
+  "originalSHA256": "dcca048dc25de903f86efddfac6b4320597deb4f300cea70f215dd1d900cdca6",
+  "key": "Ds3",
+  "name": "Salamander Grand Eb3"
+ },
+ "u_be9244a275f78bd45b4571e7": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/Fs3v8.mp3",
+  "originalSHA256": "e632f2dc532a3158693c026b93698c8ed6c6fc03c9854bb75c887542cef118da",
+  "key": "Fs3",
+  "name": "Salamander Grand F#3"
+ },
+ "u_03131d5530189e8367b7ea9a": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/A3v8.mp3",
+  "originalSHA256": "298d319fca1ca6934ea5b07d7100002f8dfdbf8cf36fa068c8df8b5a9eb49c13",
+  "key": "A3",
+  "name": "Salamander Grand A3"
+ },
+ "u_3d0e72303b5c4156151093cb": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/C4v8.mp3",
+  "originalSHA256": "497464f6d8e0455c6b72b35bf7fed1bbd14a382b90bb389c3c88ebf9ffc8a566",
+  "key": "C4",
+  "name": "Salamander Grand C4"
+ },
+ "u_3722fa1054a0a70ccdb248c8": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/Ds4v8.mp3",
+  "originalSHA256": "423aeb40f9719f32892eb313236b56e39a363e13616fccc7f721ab0427eb9150",
+  "key": "Ds4",
+  "name": "Salamander Grand Eb4"
+ },
+ "u_6e6df4f1205c7516cee1b94b": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/Fs4v8.mp3",
+  "originalSHA256": "eefc4e8bc71867c06dbb5c926bff50ccde942d19ee885e958ec110186cf631b1",
+  "key": "Fs4",
+  "name": "Salamander Grand F#4"
+ },
+ "u_c3842dafd447f93b32cabafa": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/A4v8.mp3",
+  "originalSHA256": "c5270f435ab7100e6fa4a363d985b7a41ab1c20ea0d12dd8fc1106e7e753cd7c",
+  "key": "A4",
+  "name": "Salamander Grand A4"
+ },
+ "u_653a33043dc13e976a5fc2ce": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/C5v8.mp3",
+  "originalSHA256": "9748a6d4668a571291983c3dbe3907cb3597a17f33cdb63672f25043c685b028",
+  "key": "C5",
+  "name": "Salamander Grand C5"
+ },
+ "u_8935fe5f548cfc80d5ce5814": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/Fs5v8.mp3",
+  "originalSHA256": "7a0830da67ed80a322f9bd3718ef0050c8ba8a4588f7f33599b1719ad0fbdb67",
+  "key": "Fs5",
+  "name": "Salamander Grand F#5"
+ },
+ "u_11b56dffc5d85a36c0206998": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/A5v8.mp3",
+  "originalSHA256": "4d8c5386a638ec0fd1f70081bf4b51cae2b8f6acf7ffc849052c37bb49da142c",
+  "key": "A5",
+  "name": "Salamander Grand A5"
+ },
+ "u_94969fb2b0e9569ba47035e9": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/C6v8.mp3",
+  "originalSHA256": "583f570482c22e94fe37df0e31cadb005ba9f9ce742cc465311ba06c235d994d",
+  "key": "C6",
+  "name": "Salamander Grand C6"
+ },
+ "u_8693c4d54b598e1ed46697ca": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/Ds6v8.mp3",
+  "originalSHA256": "fecea39137ab19a7a45a5fe97e9b338eddbab7bd9bb15746cf185f49ddcfa4e9",
+  "key": "Ds6",
+  "name": "Salamander Grand Eb6"
+ },
+ "u_2b63f78eabb99610f81a8baf": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/Fs6v8.mp3",
+  "originalSHA256": "f6dd2f92614e9e07f10e0928f31ec887f6f5540952a2991b478d824ad3ffb087",
+  "key": "Fs6",
+  "name": "Salamander Grand F#6"
+ },
+ "u_ef9c9bf4c64f9992ecea2bb2": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/A6v8.mp3",
+  "originalSHA256": "1b9106440f720f7120c7ef723e4b8c95bb887e4b3d3d57d6f84bf56d34ec9535",
+  "key": "A6",
+  "name": "Salamander Grand A6"
+ },
+ "u_84219a27e059c206764ca1d5": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/C7v8.mp3",
+  "originalSHA256": "86faf0061f6aa4e47c8b50a656650bc3a274dbd3281668fcdd7bdebec9eaf9ec",
+  "key": "C7",
+  "name": "Salamander Grand C7"
+ },
+ "u_ff2f6f20cf4b2c234d3a96bd": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/Ds7v8.mp3",
+  "originalSHA256": "93af8aeafe102ac69c7ccfc447589a118392b4eb37d3a03cecc222cab8842d44",
+  "key": "Ds7",
+  "name": "Salamander Grand Eb7"
+ },
+ "u_85f8312202d6b9e27fe7dbd2": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/Fs7v8.mp3",
+  "originalSHA256": "47ded87b96753c7f763b2f70ee777fd406fb369e0e29d957375a07e8c91bbcc6",
+  "key": "Fs7",
+  "name": "Salamander Grand F#7"
+ },
+ "u_e3fb5d9064a9dbc0f19e599b": {
+  "bank": "salamander",
+  "source": "https://raw.githubusercontent.com/felixroos/dough-samples/9eacfc86ec4393e68a463ff52b01c19cfaa77f38/piano/A7v8.mp3",
+  "originalSHA256": "08d8de462746153691f3ce4b3d822633713a324960f8861a172d46ffbe1bb02a",
+  "key": "A7",
+  "name": "Salamander Grand A7"
+ },
+ "u_6590d4182d1efe2d0d6bc2ec": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/gumki/gumki2-3.wav",
+  "originalSHA256": "4081adac0daae9f9c63a536286370768e1d3fc83ec7340a33397d311723b0771",
+  "key": "gumki-0",
+  "name": "Mridangam gumki 1"
+ },
+ "u_6055a362a57184a3b48ae308": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/gumki/gumki2-7.wav",
+  "originalSHA256": "24a68e4cd690f87c39ccefd804e837f7678f2aae292854c6f269acf6b0397148",
+  "key": "gumki-1",
+  "name": "Mridangam gumki 2"
+ },
+ "u_d95998106e478ec507595861": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/gumki/gumki2-6.wav",
+  "originalSHA256": "85a0bdd42f6fa88c72bb021b7a0b465845e1b61d181e50111fcadb2e94263c6a",
+  "key": "gumki-2",
+  "name": "Mridangam gumki 3"
+ },
+ "u_bab5259866cc5eac462ff4ba": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/ka/ka2-4.wav",
+  "originalSHA256": "6d60572b2727e58fa5e3f635fc1a2f6f3b661b79d7005d1c16c5ec13cc84c2eb",
+  "key": "ka-0",
+  "name": "Mridangam ka 1"
+ },
+ "u_9a208e95d837b7a66bd290ca": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/ka/ka2-2.wav",
+  "originalSHA256": "62d23e75e979e799b08a81a30efeb075c5faa4090d3b68b5e280355a3038da8e",
+  "key": "ka-1",
+  "name": "Mridangam ka 2"
+ },
+ "u_f6fccf965e1b12464ed56e7c": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/ka/ka2-1.wav",
+  "originalSHA256": "5581a1ca86447b1788ee509137586f58e96601125aa3089a1e4340ee188596f8",
+  "key": "ka-2",
+  "name": "Mridangam ka 3"
+ },
+ "u_fe57421cd16bc24bd4ee8c85": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/nam/nam2-1.wav",
+  "originalSHA256": "a48abcd6116c3e4c66e417b1dacfe3e476f7fb83b24c9beb9bc3a0251290c44b",
+  "key": "nam-0",
+  "name": "Mridangam nam 1"
+ },
+ "u_77d1401ef5b66b3cd20246e7": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/nam/nam2-3.wav",
+  "originalSHA256": "89aa15bf9e6745c90fec7e3eb468efb6c65af549ac0c47977f420f2feb60de04",
+  "key": "nam-1",
+  "name": "Mridangam nam 2"
+ },
+ "u_bb1f469ace2cf59b8bf149de": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/nam/nam-3.wav",
+  "originalSHA256": "b477f7e315fbf9bfe4fb2c70beff76ac9535f3ef976e24db34d373900a6075d4",
+  "key": "nam-2",
+  "name": "Mridangam nam 3"
+ },
+ "u_6e9cdda432e8ee288463b0bf": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/ta/ta-3.wav",
+  "originalSHA256": "1cfbdfe8703099ad4f232978d0654f27dd041c44530828b6431d96dc42074f35",
+  "key": "ta-0",
+  "name": "Mridangam ta 1"
+ },
+ "u_b3547b1e5f2ff9e0b282cc3c": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/ta/ta2-2.wav",
+  "originalSHA256": "3ab5624a6cbbe769f278a9361d0d22c3c62830ebeed55af0b60c0b93b16a5a42",
+  "key": "ta-1",
+  "name": "Mridangam ta 2"
+ },
+ "u_a252ea16fd5a358dbfdbf788": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/ta/ta-2.wav",
+  "originalSHA256": "6e64ea686b9ab3869d70b1442e1935b18a0bf71298e18c5cc84d44ecb239afdb",
+  "key": "ta-2",
+  "name": "Mridangam ta 3"
+ },
+ "u_5efd97ff3f95139d92f361d0": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/ki/ki2-3.wav",
+  "originalSHA256": "ee9ddd8803e736c482e77348de5c243c333ef078f76ff801eff417567fe987b6",
+  "key": "ki-0",
+  "name": "Mridangam ki 1"
+ },
+ "u_fdaf80c4fb4ac2140f11d23a": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/ki/ki2-1.wav",
+  "originalSHA256": "c9875f52cead3681832edf2204368346d6d2fd2f3c747eb16e18b2b758e9e34f",
+  "key": "ki-1",
+  "name": "Mridangam ki 2"
+ },
+ "u_4b8da4694417218e8e6540ab": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/ki/ki-2.wav",
+  "originalSHA256": "747ed7ec19a4e790eab4f1ee0ca293cc12a6559c05ecd89787c8f923db9bcada",
+  "key": "ki-2",
+  "name": "Mridangam ki 3"
+ },
+ "u_877720c073680e0b759b5e34": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/dhin/dhin2-3.wav",
+  "originalSHA256": "e6fcf71ebb66d1a12297f73b8f8efda9df1f19159d45a8a5852d6470b3c69c37",
+  "key": "dhin-0",
+  "name": "Mridangam dhin 1"
+ },
+ "u_0aa886702e513339eb2836fc": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/dhin/dhin-2.wav",
+  "originalSHA256": "96b43fd065fbf457386007b7ebc77e192275626ed7851160f723cfc4160931eb",
+  "key": "dhin-1",
+  "name": "Mridangam dhin 2"
+ },
+ "u_ea2e01a704bfe00f9f8880c7": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/dhin/dhin2-5.wav",
+  "originalSHA256": "f9ce8477e9fad65a38b4aa4dacea88db54bb7dc31e7c8d415652ba3e36196dab",
+  "key": "dhin-2",
+  "name": "Mridangam dhin 3"
+ },
+ "u_f8c33496045414888895899b": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/na/na-6.wav",
+  "originalSHA256": "c85b1061a00230fc492298ee74a183caaecddd7cfcc6b1ef374a7ede67056770",
+  "key": "na-0",
+  "name": "Mridangam na 1"
+ },
+ "u_674958ddcc2d5db232a45675": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/na/na2-5.wav",
+  "originalSHA256": "eb203da271e01d167e763618117f208273da7e4d141d4210cb7b26412508eca7",
+  "key": "na-1",
+  "name": "Mridangam na 2"
+ },
+ "u_6c83449a80c9ceea00ac86e5": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/na/na-3.wav",
+  "originalSHA256": "25d3714bd55308756ef6583e4a60bf85a55a5627555ff7bd7ca04560b576e335",
+  "key": "na-2",
+  "name": "Mridangam na 3"
+ },
+ "u_a17155e0705ade846b076f8d": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/c/chaapu-3.wav",
+  "originalSHA256": "c5dddf60b739517990971f939ac706cc03b9ac87acbab36e5d519a8a486a72d3",
+  "key": "chaapu-0",
+  "name": "Mridangam chaapu 1"
+ },
+ "u_27d75d6ec34b43ec91af8f15": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/c/chaapu2-9.wav",
+  "originalSHA256": "fc16c88db7805e303f7345a714b58a8f00896f8d18f3c3368e81a6e33955155d",
+  "key": "chaapu-1",
+  "name": "Mridangam chaapu 2"
+ },
+ "u_ff77166b3ab50fb527dc7578": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/c/chaapu2-4.wav",
+  "originalSHA256": "e0f5c69c66d111bc04d297cc5754f97b2e69ce3ddcf2df66d80128aebcc8cb8b",
+  "key": "chaapu-2",
+  "name": "Mridangam chaapu 3"
+ },
+ "u_c20121b679ab00850e40b707": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/dhum/dhum-1.wav",
+  "originalSHA256": "10da6505cd88ca5fb2d0a1be973b87639816011e28a53b0e75ba694e73a72a57",
+  "key": "dhum-0",
+  "name": "Mridangam dhum 1"
+ },
+ "u_5b12e66afb21694d7ea473c8": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/dhum/dhum2-3.wav",
+  "originalSHA256": "da2a8ece08744cfae5d84af6e0a00a8019a5b08a6b13cb476e671f708a92a08f",
+  "key": "dhum-1",
+  "name": "Mridangam dhum 2"
+ },
+ "u_266dbbe70c5bdd099ac086a5": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/dhum/dhum2-1.wav",
+  "originalSHA256": "39213d92da24b578add0aabd6f805cc0510ae317d050e4d178a068a0a73a82ee",
+  "key": "dhum-2",
+  "name": "Mridangam dhum 3"
+ },
+ "u_d29d9d222473c422131c06cc": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/ac/ardha-chaapu2-3.wav",
+  "originalSHA256": "0ec698e2023c240106bf3ed72bae438a9d3bb8067526cfb9fae17dbe79763194",
+  "key": "ardha-0",
+  "name": "Mridangam ardha 1"
+ },
+ "u_f03764ecb05cdb36891c4bac": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/ac/ardha-chaapu2-14.wav",
+  "originalSHA256": "224f537c9a5c52b7f79dbb5689e644fbb155bad5e99825d196a8c6604b69cc7b",
+  "key": "ardha-1",
+  "name": "Mridangam ardha 2"
+ },
+ "u_059cd16c97d9195a3f1e1971": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/ac/ardha-chaapu2-2.wav",
+  "originalSHA256": "0d0bb2c57f92ac4a442fad04abbd2899e039666c041a8ce1597ab1a31573cd20",
+  "key": "ardha-2",
+  "name": "Mridangam ardha 3"
+ },
+ "u_08243ab8ede8bd788e80ede8": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/thom/thom2-3.wav",
+  "originalSHA256": "d10145255445c15e8a9e2d0c4d11f69aa366c484c5142573febf50b300d9f434",
+  "key": "thom-0",
+  "name": "Mridangam thom 1"
+ },
+ "u_e34febbd52c48f9382e51b4c": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/thom/thom-2.wav",
+  "originalSHA256": "fb702c34d39b305471411679f32dcc6b75b5beb6f6e4ef3259d5a596ce72328c",
+  "key": "thom-1",
+  "name": "Mridangam thom 2"
+ },
+ "u_e2ac871b69e7af42726a2d0e": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/thom/thom-3.wav",
+  "originalSHA256": "c7b3a3ddbbdd833c1793ff3f48a6356352c0bfc37e49d9e2f3152a7308a327b5",
+  "key": "thom-2",
+  "name": "Mridangam thom 3"
+ },
+ "u_19df6d831bf2331e83998809": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/dhi/dhi-3.wav",
+  "originalSHA256": "d6d26789485650045da1835306d002e55e9848011e26566983d2ededc529dc36",
+  "key": "dhi-0",
+  "name": "Mridangam dhi 1"
+ },
+ "u_a271344623fd0ce7acf777d5": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/dhi/dhi2-4.wav",
+  "originalSHA256": "1bcfef61b84715c98f562916a5f4db230bc49eae355164f416b83e9508ca2167",
+  "key": "dhi-1",
+  "name": "Mridangam dhi 2"
+ },
+ "u_42a3a76445fa22472ecd2643": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/dhi/dhi2-1.wav",
+  "originalSHA256": "9f5ff92d7502fa41fb2240c15ffb9c0106c1b2a0ec74aeb4feeb8ab655b21428",
+  "key": "dhi-2",
+  "name": "Mridangam dhi 3"
+ },
+ "u_ee3469c94a439f283e55a65e": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/tha/tha2-3.wav",
+  "originalSHA256": "61ba7c4293be2057390095bda5ceee3228ec3d521c7c53ccc21c887d64c6dce9",
+  "key": "tha-0",
+  "name": "Mridangam tha 1"
+ },
+ "u_6f746493ea0ea84bd21fb9ed": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/tha/tha2-2.wav",
+  "originalSHA256": "d66542112f2ddf17883c325adffd04c7b0546efae413416e7e7b998fee20fdb8",
+  "key": "tha-1",
+  "name": "Mridangam tha 2"
+ },
+ "u_9a358c3691f37b2f6b259897": {
+  "bank": "mrid",
+  "source": "https://raw.githubusercontent.com/yaxu/mrid/5ba409cabb2893e6e8a52a15a2812c35585cdadb/norm_sounds/tha/tha2-4.wav",
+  "originalSHA256": "3a3b6168465b4b885546cb6e34c3e9241043b9a6454a770d700f7cdd3e3b6c12",
+  "key": "tha-2",
+  "name": "Mridangam tha 3"
+ }
+}

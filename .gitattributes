@@ -1,0 +1,11 @@
+* text=auto
+*.flac binary
+*.mp3 binary
+*.wav binary
+*.wasm binary
+*.webp binary
+*.png binary
+*.zip binary
+# Preserve the original digests on all platforms, including Windows checkouts.
+public/strudel/** -text
+public/licenses/** -text

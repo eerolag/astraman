@@ -1,0 +1,8 @@
+setcpm(120 / 4)
+// @mix bed=0.44 arp=0.43 filter=0.37 space=0.52 echo=0.21 drive=0.2 auto
+kick: s("bd*4").sample("u_bda8863964a784e09aa1c09d").gain(slider(0.86))._pianoroll()
+snare: s("<[~ cp ~ cp] [~ cp [~ rim] [cp ~ ~ rim]]>").sample("u_f08b8c31c9eee9a5c462f561").room(slider(0.13)).gain(0.55)._scope()
+hats: s("<[[~ hh]*4] [[~ hh] [~ hh] [~ hh] [~ oh]]>").sample("u_5b41506955d92e48cd6bbdc2").gain(slider(0.38))._spectrum()
+bass: note("~ a1 ~ a2 ~ a1 ~ e2").s("octave").sample("u_bf9af4b3dec898ef3cc040be").lpf(slider(850, 80, 18000, 1)).duck(0.28).gain(0.67)._pianoroll()
+pad: note("[~ [a3,c4,e4]] ~ [~ [f3,a3,c4]] ~").s("epiano").lpf(944).room(slider(0.46)).delay(0.12).duck(0.4).gain(0.43)._scope()
+lead: note("<[a5 ~ ~ ~ ~ e5 ~ ~ c5 a4 ~ a4] [c5 ~ ~ a4 e5 ~ ~ f5 f5 ~ ~ ~]>").s("bell").sample("u_6889d8c1d33ec6fecfdbed44").room(0.21).delay(slider(0.24)).gain(0.37)._pianoroll()

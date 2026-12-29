@@ -1,0 +1,242 @@
+.soundPicker {
+  margin-left: auto;
+  color: #d5d3df;
+  border: 1px solid #3c3a45;
+  background: #23232b;
+  padding: 0 10px;
+  min-height: 31px;
+  border-radius: 8px;
+  font-size: 0.803rem;
+  gap: 7px;
+}
+.soundPicker:hover,
+.soundPicker[aria-expanded='true'] {
+  background: #312c33;
+  border-color: #6b554d;
+  color: #ffb285;
+}
+.soundPicker[aria-expanded='true'] svg:last-child {
+  transform: rotate(180deg);
+}
+.quickMenu:has(.soundRoles) {
+  display: flex;
+  flex-direction: column;
+  width: min(392px, calc(100vw - 20px));
+}
+.switcher.soundRoles {
+  margin: 0 0 10px;
+  flex-shrink: 0;
+}
+.soundRoles button {
+  min-height: 34px;
+  font-size: 0.81rem;
+}
+.soundList {
+  max-height: 330px;
+  min-height: 80px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  margin: 0 -6px;
+  padding: 0 5px;
+}
+.soundRow {
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 0 10px;
+}
+.soundRow:hover,
+.soundRow:focus-within {
+  background: #303039;
+}
+.soundRow.chosen {
+  background: #412e24;
+}
+.soundRow .notePreview {
+  color: #e7e2f6;
+  background: #393842;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+.soundRow .notePreview:not(:disabled):hover,
+.soundRow .notePreview.sounding {
+  color: #17141c;
+  background: var(--accent);
+}
+.chooseSound {
+  flex: 1;
+  text-align: left;
+  justify-content: space-between;
+  min-height: 57px;
+  padding: 7px 0;
+  white-space: normal;
+}
+.chooseSound small {
+  display: block;
+  font-size: 0.757rem;
+  font-weight: 500;
+  color: #bbb9c6;
+  margin-top: 1px;
+}
+.chosen .chooseSound {
+  color: #ffb283;
+}
+.chosen .chooseSound small {
+  color: #f0d7c8;
+}
+@media (max-width: 380px) {
+  .quickMenu:has(.soundRoles) {
+    padding: 12px;
+  }
+  .soundRoles button {
+    font-size: 0.74rem;
+  }
+}
+.soundSearch {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 36px;
+  padding: 0 10px;
+  margin-bottom: 9px;
+  flex-shrink: 0;
+  background: #1b1b22;
+  color: #bcbac9;
+  border: 1px solid #44434d;
+  border-radius: 9px;
+}
+.soundSearch:focus-within {
+  border-color: var(--accent);
+}
+.soundSearch input {
+  flex: 1;
+  background: none;
+  min-width: 0;
+  border: none;
+  outline: none;
+  font: inherit;
+  font-size: 0.82rem;
+}
+.soundSearch input::placeholder {
+  color: #aeabbc;
+}
+.soundSearch span {
+  font-size: 0.77rem;
+  font-variant-numeric: tabular-nums;
+}
+.soundSearch .icon {
+  width: 26px;
+  height: 26px;
+}
+.soundList {
+  scrollbar-color: #55535e transparent;
+  scrollbar-width: thin;
+}
+.soundList .moreSounds {
+  width: 100%;
+  margin-top: 5px;
+  min-height: 36px;
+  color: var(--accent);
+  font-size: 0.82rem;
+}
+.soundList .moreSounds:hover {
+  text-decoration: underline;
+}
+.emptySounds {
+  font-size: 0.84rem;
+  line-height: 1.55;
+  padding: 10px 6px;
+}
+.chooseSound .soundPick {
+  color: #ffb283;
+  flex: none;
+}
+.soundRow .chooseSound > span {
+  min-width: 0;
+}
+.soundScope,
+.quickMenu .sampleDetail {
+  margin-top: 12px;
+  flex-shrink: 0;
+  min-height: 40px;
+}
+.soundScope {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.79rem;
+  line-height: 1.35;
+}
+.soundScope > div {
+  min-width: 0;
+}
+.soundScope strong,
+.soundScope code {
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.soundScope code {
+  color: #c4c0d0;
+  font-size: 0.73rem;
+  margin-top: 3px;
+}
+.spectrogram {
+  border-radius: 5px;
+  flex: none;
+  width: 97px;
+  height: 40px;
+}
+@media (max-width: 380px) {
+  .spectrogram {
+    width: 78px;
+  }
+  .soundScope {
+    gap: 9px;
+  }
+}
+@media (max-height: 660px) {
+  .quickMenu:has(.soundRoles) h3 {
+    display: none;
+  }
+  .soundRoles button {
+    min-height: 29px;
+  }
+  .soundSearch {
+    min-height: 32px;
+  }
+}
+
+@media (max-height: 700px) {
+  .quickMenu:has(.soundRoles) {
+    padding: 10px;
+  }
+  .quickMenu:has(.soundRoles) h3 {
+    display: none;
+  }
+  .quickMenu .soundRoles {
+    margin-bottom: 6px;
+    padding: 3px;
+  }
+  .quickMenu .soundRoles button {
+    min-height: 28px;
+  }
+  .quickMenu .sampleDetail {
+    font-size: 0.72rem;
+    line-height: 1.35;
+    min-height: 32px;
+  }
+  .quickMenu .soundScope,
+  .quickMenu .sampleDetail {
+    margin-top: 7px;
+  }
+  .soundList .chooseSound {
+    min-height: 51px;
+  }
+  .soundSearch {
+    margin-bottom: 6px;
+  }
+}

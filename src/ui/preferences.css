@@ -1,0 +1,444 @@
+.mode[aria-expanded='true'] {
+  color: var(--text);
+}
+.narration[aria-expanded='true'] {
+  background: #30303a;
+  color: #fff;
+}
+.chatHeader button[aria-expanded='true'] > svg:last-child {
+  transform: rotate(180deg);
+}
+.quickMenu {
+  position: fixed;
+  z-index: 12;
+  width: min(340px, calc(100vw - 20px));
+  border: 1px solid #44434d;
+  border-radius: 14px;
+  padding: 16px;
+  background: #24242c;
+  box-shadow:
+    0 12px 40px #03030773,
+    0 3px 8px #0303073d;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.quickMenu h3 {
+  font-size: 0.928rem;
+  line-height: 1.45;
+  letter-spacing: -0.02em;
+  margin: 0 0 12px 1px;
+}
+.quickMenu .option {
+  margin-top: 3px;
+  padding: 10px;
+  gap: 11px;
+  background: transparent;
+  font-size: 0.875rem;
+  min-height: 53px;
+  border-radius: 9px;
+}
+.quickMenu .option:enabled:hover {
+  background: #ffffff09;
+}
+.quickMenu .option[aria-pressed='true'] {
+  background: #3a2c28;
+  border: 1px solid #8e5e47;
+}
+.quickMenu .option > svg:first-child {
+  color: #c6c2d5;
+}
+.quickMenu .option[aria-pressed='true'] > svg:first-child {
+  color: var(--accent);
+}
+.quickMenu .option small {
+  color: #b8b7c3;
+  margin-top: 2px;
+  font-size: 0.757rem;
+}
+.quickMenu .option svg {
+  width: 19px;
+  height: 19px;
+}
+.quickMenu .option svg:last-child {
+  width: 16px;
+}
+.quickMenu .option:disabled small {
+  color: #9e9daa;
+}
+.quickMenu .detail,
+.dialogBody .detail {
+  color: #b5b4c3;
+  font-size: 0.813rem;
+  line-height: 1.53;
+  margin: 13px 0 0;
+  text-wrap: pretty;
+}
+.quickMenu .detail {
+  font-size: 0.77rem;
+}
+.quickMenu .modeOptions .detail:last-child {
+  padding-top: 11px;
+  margin-top: 7px;
+  border-top: 1px solid #3b3b44;
+}
+.addKey {
+  color: #ffb288;
+  margin: 10px 0 2px;
+  padding: 6px;
+  font-size: 0.81rem;
+  white-space: normal;
+}
+.selectBox {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.selectBox svg {
+  position: absolute;
+  right: 11px;
+  color: #ceced8;
+  pointer-events: none;
+}
+.selectBox select {
+  border-radius: 8px;
+  background: #17171d;
+  border: 1px solid #42424b;
+  padding: 7px 31px 7px 11px;
+  font-size: 0.828rem;
+  font-weight: 600;
+  appearance: none;
+  width: 100%;
+  min-height: 36px;
+  cursor: pointer;
+}
+.selectBox select:disabled {
+  opacity: 0.7;
+  cursor: default;
+}
+.voiceChooser,
+.volumeLabel,
+.voiceSlider,
+.settingsToggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: space-between;
+  font-weight: 620;
+  font-size: 0.85rem;
+}
+.voiceChooser {
+  margin: 2px 0 16px;
+}
+.effects {
+  margin: 0 0 15px;
+}
+.effects button {
+  font-size: 0.82rem;
+  min-height: 33px;
+}
+.effects button[aria-pressed='true'] {
+  background: #473027;
+  color: #ffb086;
+}
+.volumeLabel span:last-child {
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 0.792rem;
+  font-weight: 520;
+}
+.voiceSlider {
+  gap: 8px;
+  margin: 3px 3px 12px -8px;
+  --range: var(--accent);
+}
+.voiceSlider input[type='range'] {
+  padding: 0;
+  min-width: 0;
+}
+.voiceSlider .icon {
+  width: 34px;
+  height: 34px;
+}
+.voiceOptions .detail + .volumeLine {
+  margin-top: 16px;
+}
+.previewVoice {
+  border-color: #44444f;
+  background: #303039;
+  min-height: 37px;
+  font-size: 0.84rem;
+}
+.previewVoice:enabled svg {
+  color: var(--accent);
+}
+.dialogBody .detail[role='status'] {
+  color: #ffb98d;
+}
+.dialogBody:has(.settingsLayout) {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  height: min(650px, 90dvh);
+}
+dialog:has(.settingsLayout) {
+  width: min(94vw, 800px);
+  background: #1c1c23;
+}
+.dialogBody:has(.settingsLayout) > header {
+  margin: 0;
+  padding: 17px 21px 17px 26px;
+  border-bottom: 1px solid #33333b;
+  flex-shrink: 0;
+}
+.settingsLayout {
+  display: grid;
+  grid-template-columns: 235px minmax(0, 1fr);
+  flex: 1;
+  min-height: 0;
+}
+.settingsMenu {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 19px 13px;
+  background: #19191f;
+  border-right: 1px solid #33333b;
+  min-height: 0;
+  overflow: auto;
+}
+.settingsMenu button {
+  justify-content: flex-start;
+  text-align: left;
+  min-height: 43px;
+  gap: 11px;
+  padding: 10px 12px;
+  color: #c1c0cc;
+  font-size: 0.855rem;
+  border-radius: 9px;
+  white-space: normal;
+}
+.settingsMenu button:hover {
+  background: #25252e;
+}
+.settingsMenu button[aria-current='page'] {
+  color: #ffb286;
+  background: #392a24;
+}
+.settingsContent {
+  padding: 25px 31px 31px;
+  min-width: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.settingsContent p {
+  font-size: 0.875rem;
+  margin: 10px 0 17px;
+  text-wrap: pretty;
+}
+.settingsContent .settingsTitle {
+  margin: 0 0 19px;
+  font:
+    650 1.15rem/1.3 Space,
+    sans-serif;
+  letter-spacing: -0.024em;
+}
+.settingsContent .languageLine {
+  margin: 0 0 12px;
+}
+.settingsContent .switcher {
+  margin-bottom: 11px;
+}
+.settingsContent .voiceChooser {
+  margin: 18px 0 20px;
+}
+.settingsContent .volumeLabel,
+.settingsContent .voiceChooser {
+  font-size: 0.907rem;
+}
+.settingsContent .selectBox select {
+  font-size: 0.89rem;
+}
+.settingsContent .effects button {
+  min-height: 36px;
+}
+.settingsContent .modeOptions .option {
+  background: #26262e;
+}
+.settingsContent .modeOptions .option:hover {
+  background: #2c2c37;
+}
+.settingsContent .modeOptions .option[aria-pressed='true'] {
+  background: #392924;
+}
+.settingsContent .detail {
+  margin-top: 16px;
+  font-size: 0.858rem;
+}
+.settingsContent .detail + .detail {
+  border-top: 1px solid #33333d;
+  padding-top: 14px;
+}
+.settingsContent .about {
+  font-size: 0.814rem;
+  margin-top: 31px;
+  color: #a6a4b0;
+}
+.settingsToggle {
+  width: 100%;
+  justify-content: flex-start;
+  border-top: 1px solid #35353d;
+  padding-top: 20px;
+  margin-top: 20px;
+  font-size: 0.887rem;
+}
+.settingsToggle span {
+  width: 36px;
+  height: 21px;
+  background: #51515b;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  padding: 3px;
+  margin-left: auto;
+}
+.settingsToggle span:after {
+  content: '';
+  display: block;
+  border-radius: 50%;
+  width: 15px;
+  height: 15px;
+  background: white;
+}
+.settingsToggle[aria-checked='true'] span {
+  background: var(--accent);
+}
+.settingsToggle[aria-checked='true'] span:after {
+  margin-left: auto;
+  background: #301c13;
+}
+@media (max-width: 760px) {
+  .settingsLayout {
+    grid-template-columns: 195px minmax(0, 1fr);
+  }
+  .settingsMenu {
+    padding: 14px 9px;
+  }
+  .settingsMenu button {
+    font-size: 0.814rem;
+    padding: 9px;
+    gap: 8px;
+  }
+  .settingsContent {
+    padding: 20px;
+  }
+}
+
+.shortLabel {
+  display: none;
+}
+.settingsContent:focus-visible {
+  outline: 2px solid #feaf85;
+  outline-offset: -3px;
+}
+@media (max-width: 620px) {
+  .dialogBody:has(.settingsLayout) {
+    height: 90dvh;
+  }
+  .dialogBody:has(.settingsLayout) > header {
+    padding: 10px 12px 10px 17px;
+  }
+  .settingsLayout {
+    grid-template-columns: 66px minmax(0, 1fr);
+  }
+  .settingsMenu {
+    padding: 10px 5px;
+  }
+  .settingsMenu button {
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+    padding: 8px 0;
+    font-size: 0.686rem;
+  }
+  .fullLabel {
+    display: none;
+  }
+  .shortLabel {
+    display: inline;
+  }
+  .settingsContent {
+    padding: 17px;
+  }
+  .settingsContent .settingsTitle {
+    font-size: 1.07rem;
+    margin-bottom: 15px;
+  }
+  .settingsContent .voiceChooser,
+  .quickMenu .voiceChooser {
+    font-size: 0.82rem;
+  }
+  .settingsContent .effects button,
+  .quickMenu .effects button {
+    font-size: 0.773rem;
+  }
+  .settingsContent .voiceChooser {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .settingsContent .voiceChooser .selectBox {
+    flex: auto;
+  }
+  .settingsContent .buttons {
+    flex-wrap: wrap;
+  }
+  .settingsContent .buttons button {
+    white-space: normal;
+    height: auto;
+    min-height: 40px;
+  }
+  .settingsContent .option {
+    padding: 10px;
+    gap: 8px;
+  }
+  .settingsContent button.full {
+    white-space: normal;
+    min-height: 42px;
+    height: auto;
+    padding: 7px 8px;
+  }
+  .settingsContent p {
+    font-size: 0.835rem;
+  }
+}
+@media (max-width: 370px) {
+  .voiceChooser {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .voiceChooser .selectBox {
+    flex: auto;
+  }
+  .settingsLayout {
+    grid-template-columns: 58px minmax(0, 1fr);
+  }
+  .settingsContent,
+  .quickMenu {
+    padding: 12px;
+  }
+  .settingsContent .effects {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .settingsContent .option > svg:first-child {
+    display: none;
+  }
+  .settingsContent .effects button {
+    min-height: 32px;
+  }
+  .quickMenu .detail {
+    font-size: 0.745rem;
+  }
+  .quickMenu h3 {
+    margin-bottom: 7px;
+  }
+}
