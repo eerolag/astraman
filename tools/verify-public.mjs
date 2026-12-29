@@ -1,5 +1,6 @@
 // Check the exact bytes that will be deployed or committed, never the developer's dotenv.
 import assert from 'node:assert/strict'
+import { unzipSync } from 'fflate'
 import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import { readFileSync, readdirSync, lstatSync } from 'node:fs'
@@ -10,14 +11,14 @@ const credentials = [
   /\b(?:gh[pousr]_|github_pat_)[a-zA-Z0-9_]{20,}/,
   /\b(?:AKIA|ASIA)[A-Z0-9]{16}\b/,
   /-----BEGIN (?:RSA |EC |OPENSSH |ENCRYPTED )?PRIVATE KEY-----/,
-  /(?:OPENAI_API_KEY|CLOUDFLARE_API_TOKEN|GITHUB_TOKEN)\s*=\s*['"]?[A-Za-z0-9_-]{16,}/,
+  /(?:OPENAI_API_KEY|ASTRAMAN_OPENAI_KEY|ASTRAMAN_LINK_PASSWORD|CLOUDFLARE_API_TOKEN|GITHUB_TOKEN)\s*=\s*['"]?[A-Za-z0-9_-]{16,}/,
   /\b(?:https?|ssh):\/\/[^\/\s:]+:[^\/\s@]+@/,
   /\/(?:Users|home)\/[a-zA-Z0-9_.-]+\/(?:Documents|Desktop|Downloads|\.config|\.ssh|\.codex)\//,
 ]
 const privatePath =
   /(^|\/)(?:\.env[^/]*|\.dev\.vars[^/]*|\.npmrc|\.git|\.cloudflare|\.wrangler|\.DS_Store|node_modules|output|[^/]*\.(?:pem|p12|pfx|key|local|log|sqlite3?))($|\/)/i
 const serverOnly =
-  /\/api\/(?:status|chat|live|voice|key)|api\.openai\.com|OPENAI_API_KEY|RTCPeerConnection|\/@vite\/client|127\.0\.0\.1:5187/
+  /\/api\/(?:status|chat|live|voice|key)|api\.openai\.com|OPENAI_API_KEY|ASTRAMAN_OPENAI_KEY|ASTRAMAN_LINK_PASSWORD|\/@vite\/client|127\.0\.0\.1:5187/
 function inspect(name, bytes, web) {
   assert(!privatePath.test(name), 'Private path in the release')
   const contents = bytes.toString('latin1')
@@ -46,7 +47,10 @@ function inspectIndex() {
     const [info, name] = entry.split('\t')
     const [mode, id, stage] = info.split(' ')
     assert(['100644', '100755'].includes(mode) && stage === '0', 'Unexpected index entry')
-    assert(!/^(?:dist(?:-web)?|\.github\/workflows)\//.test(name), 'Unexpected build or automation')
+    assert(
+      !/^(?:dist(?:-web|-link)?|\.github\/workflows)\//.test(name),
+      'Unexpected build or automation',
+    )
     inspect(name, git('cat-file', 'blob', id), false)
   }
   console.info('Checked ' + entries.length + ' Git blobs for release')
@@ -88,6 +92,28 @@ function inspectWeb() {
     [...files].some((file) => /^assets\/robot-.*\.wasm$/.test(file)),
     'Missing browser voice',
   )
+  // Only the separate desktop download may include server-side code.
+  const link = read('astraman-link.zip')
+  const digest = createHash('sha256').update(link).digest('hex')
+  assert.equal(read('astraman-link.sha256.txt').toString(), digest + '  astraman-link.zip\n')
+  const kit = unzipSync(link)
+  assert.deepEqual(
+    Object.keys(kit).sort(),
+    [
+      'LICENSE.txt',
+      'README.txt',
+      'Start.cmd',
+      'Start.command',
+      'astraman-link.cjs',
+      'openai-LICENSE.txt',
+      'ws-LICENSE.txt',
+      'zod-LICENSE.txt',
+    ].sort(),
+  )
+  for (const [name, bytes] of Object.entries(kit)) inspect(name, Buffer.from(bytes), false)
+  const desktop = Buffer.from(kit['astraman-link.cjs']).toString('utf8')
+  assert(!desktop.includes('.env.local') && !desktop.includes('127.0.0.1:5187'))
+  assert(desktop.includes('127.0.0.1:5188') && desktop.includes('https://astraman.framian.workers.dev'))
   const samples = Object.keys(JSON.parse(read('banks/manifest.json')))
   for (const id of samples) assert(files.has('banks/' + id + '.flac'), 'Missing library sound')
   const scores = JSON.parse(read('strudel/manifest.json'))

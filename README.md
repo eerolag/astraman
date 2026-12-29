@@ -1,6 +1,6 @@
 # Astraman
 
-[Play in your browser](https://astraman.framian.workers.dev/) · [Soita suomeksi](#soita-suomeksi) · [Local setup](#local-setup) · [Source and credits](NOTICE.md)
+[Play in your browser](https://astraman.framian.workers.dev/) · [Soita suomeksi](#soita-suomeksi) · [How Local plays](#how-local-plays) · [Use your own OpenAI project](#astraman-link) · [Local setup](#local-setup) · [Source and credits](NOTICE.md)
 
 Start with one bar, ask for a bass line and build a whole arrangement. Astraman is a conversational live musician built with Strudel and Web Audio. Type a request, move the controls inside the score, or let Astraman improvise. Record the session as a stereo WAV.
 
@@ -8,7 +8,7 @@ Start with one bar, ask for a bass line and build a whole arrangement. Astraman 
 
 The **web studio** runs the built-in musician and robot voice in your browser. Try “add bass”, “32 bars of deep house” and “more texture”. No account or API key is needed. Imported audio, edits, history and recordings stay in browser storage for this site. Optional dictation may use your browser provider’s speech service. The browser requests the app and its instruments from Cloudflare.
 
-The **local app** adds optional GPT chat, voice calls and paid narration with your own OpenAI account. The name is a nod to GPT Astra. Choose Astra 6.3 or GPT-6 Luna for the music independently in [chat and calls](#choose-the-music-model).
+For optional GPT chat, voice calls and paid narration, connect [Astraman Link](#astraman-link) under **Settings → OpenAI** or install the [full local app](#local-setup). The shared website has no OpenAI key. Choose Astra 6.3 or GPT-6 Luna for the music independently in [chat and calls](#choose-the-music-model). The name Astraman is a nod to GPT Astra.
 
 ## Listen
 
@@ -38,7 +38,11 @@ Press **Play**, Space or a suggestion to unlock the browser audio. Try “more t
 
 ## Soita suomeksi
 
-[Selainversiossa](https://astraman.framian.workers.dev/) voit tehdä musiikkia, kuunnella roboselostusta ja tallentaa jamin ilman tiliä tai API-avainta. GPT-chat, GPT-Live ja OpenAI:n puheäänet ovat käytössä vain [omalla koneella ajettavassa versiossa](#local-setup) omalla avaimella. Selainversiolla ja omalla asennuksella on erilliset historiat. Lataa tärkeät tallenteet talteen ennen selaintietojen tyhjentämistä.
+[Selainversiossa](https://astraman.framian.workers.dev/) voit tehdä musiikkia, kuunnella roboselostusta ja tallentaa jamin ilman tiliä tai API-avainta. GPT-chat, GPT-Live ja OpenAI:n puheäänet ovat maksullisia lisätoimintoja.
+
+Julkisen studion **Asetukset → OpenAI → Tämä kone** tarjoaa [Astraman Linkin](https://astraman.framian.workers.dev/astraman-link.zip). Pura ZIP ja käynnistä ohjelma Node.js 24.11:llä tai uudemmalla. Avaa Macissa `Start.command`, Windowsissa `Start.cmd` tai suorita päätteessä `node astraman-link.cjs`. Syötä oma OpenAI-projektiavaimesi vain päätteen piilotettuun kyselyyn. Paina studiossa **Yhdistä OpenAI** ja kirjoita päätteen kertakoodi osoitteen `http://127.0.0.1:5188` ikkunaan. Hyväksy vain itse avaamasi yhteys. Jätä pääte ja lupaikkuna auki. Valitse **Ota GPT-chat käyttöön** tai aloita puhelu. Lupa koskee yhtä välilehteä ja kestää enintään 30 minuuttia. Lupaikkunan sulkeminen katkaisee yhteyden.
+
+Voit myös käyttää [omaa Cloudflare Workeriasi](#personal-cloudflare-worker) tai [asentaa koko studion](#local-setup). Älä syötä OpenAI-avainta julkiselle sivulle, chattiin tai lupaikkunaan. Selainversiolla ja omalla asennuksella on erilliset historiat. Lataa tärkeät tallenteet talteen ennen selaintietojen tyhjentämistä.
 
 Avaa **Settings → General → Suomi**. Kokeile ”vaihda soundeja”, ”lisää äänimattoa” ja ”128 BPM”. Lyhyt pyyntö ”tee kahden tahdin breikki” tuo kompin automaattisesti takaisin. Pitkä sovitus syntyy vaikkapa pyynnöllä ”tee kahden minuutin trancebiisi”. Osat voi nimetä itse, esimerkiksi ”4 tahdin intro, 8 tahdin nousu, 4 tahdin breikki, 12 tahdin droppi ja 4 tahdin outro”.
 
@@ -167,6 +171,41 @@ The sidebar button by the Astraman logo toggles **History**. At 1,200 pixels and
 
 **Export WAV** renders the full programmed arrangement with 1.75 s of tail or an eight-bar loop. It uses 44.1 kHz stereo. It omits narration, mic, conversation, pauses and live transport moves.
 
+## How Local plays
+
+**Local** is a music engine in the browser. You can play and edit the music without running a language model. The same studio also accepts changes from GPT when you opt in.
+
+1. [Start a jam](src/music/starters.ts) and you get a small randomized drum pattern. The [score](src/music/score.ts) keeps six parts together with the tempo, sounds, effects and controls. The mixer, code and chat all edit that same score.
+2. [English and Finnish rules](src/music/commands.ts) recognize musical requests. For example, “more ducking” sets [a deeper dip on each kick](src/music/ducking.ts) for active melodic parts. With drums alone it first suggests adding a bass, a chord or a melody. It can change one parameter without replacing your arrangement.
+3. For a longer request the [arranger](src/music/arrangement.ts) creates sections and variations. The [sound picker](src/bank/selection.ts) ranks candidates by the part, register, duration, spectral measurements and requested character. [Starred versions](src/music/examples.ts) can influence a variation. All this happens in the browser, without training new model weights.
+4. [Validation](src/music/patterns.ts) checks changes against the supported grammar. [Strudel and Web Audio](src/music/engine.ts) turn the score into timed events, synths, samples and effects. The audio keeps running locally during a chat request. The web robot reads text using [eSpeak NG](NOTICE.md).
+
+Local has a limited musical vocabulary. If it misses a nuanced request, try separate instructions like “add bass” and “more ducking”. GPT can interpret longer prose and propose score changes. Its proposals go through the same checks before you hear them.
+
+## Astraman Link
+
+**Settings → OpenAI** in the [web studio](https://astraman.framian.workers.dev/) offers two ways to connect your own [OpenAI project](https://platform.openai.com/api-keys). Choose one. Both keep your API key on a server you control. The shared site has no key input, shared billing account or OpenAI proxy. [OpenAI recommends keeping API keys out of browser code](https://help.openai.com/en/articles/5112595-best-practices-for-api-key-safety).
+
+### This computer
+
+1. Install [Node.js 24.11 or newer](https://nodejs.org/). Download [Astraman Link](https://astraman.framian.workers.dev/astraman-link.zip) and unzip it. The [SHA-256 checksum](https://astraman.framian.workers.dev/astraman-link.sha256.txt) lets you check the download. You can also review [the source](server/link-node.ts) and run `npm ci` then `npm run link` from a checkout.
+2. In the extracted folder, run `node astraman-link.cjs` in a terminal. The Mac and Windows launchers are `Start.command` and `Start.cmd`. Enter a personal project API key at the hidden terminal prompt. The helper holds the key in process memory and listens only on this computer.
+3. Choose **This computer → Connect OpenAI**. Check that the approval window is at `http://127.0.0.1:5188`. Enter the **one-time code** from the terminal within ten minutes. Keep both windows open. Allow pop-ups from the studio if the browser blocks it.
+4. Choose **Use GPT chat**, set up **GPT-Live** or pick a paid voice. To stop, use **Disconnect OpenAI** and close the helper with Ctrl+C if it is still running. Restart the helper for a new code.
+
+### Personal Cloudflare Worker
+
+1. [Create your own copy with Cloudflare](https://deploy.workers.cloudflare.com/?url=https://github.com/eerolag/astraman) using your own Cloudflare and Git accounts. Keep the Worker name `astraman-link`. Review the [configuration](cloudflare.config.ts) and [Worker code](server/link-worker.ts) before granting it secrets. Alternatively, in a clean checkout run `npm ci` and `npm run deploy:link` in your own Cloudflare account. The personal Worker serves the approval page and three music-related operations.
+2. In that Worker's settings under **Variables and Secrets**, add two **Secret** values and deploy the changes. Set `ASTRAMAN_OPENAI_KEY` to your own restricted project API key. Set `ASTRAMAN_LINK_PASSWORD` to a separate, randomly generated password from your password manager. Use 32 or more printable ASCII characters without spaces, at least ten distinct characters and at most 160 characters. Never use your API key as this password. Keep both values out of the repository, build variables, URLs and logs.
+3. In the studio select **Cloudflare**, enter only your own `https://astraman-link.YOUR-SUBDOMAIN.workers.dev` address, then choose **Connect OpenAI**. Check that the new window is on your own Worker before entering the Link password. Never use somebody else's Worker or approve a connection you did not initiate. Cloudflare usage may also incur charges.
+
+### Access, costs and privacy
+
+- Approval lets **one tab** request paid music, speech and calls for up to 30 minutes. Approve only a studio and companion you trust. Connecting alone makes no OpenAI request. Use a separate project, restrict permissions, monitor [usage](https://platform.openai.com/usage) and review [pricing](https://developers.openai.com/api/docs/pricing/). Revoke an exposed key immediately.
+- [The approval window](server/link-page.ts) holds a time-limited authorization in memory. It communicates with [the selected studio tab](src/voice/link.ts) over a browser message channel. The studio receives results and a WebRTC session answer. Neither the OpenAI key nor the authorization token goes to the shared studio. The desktop helper forgets the key on exit. A personal Worker keeps its secrets in your account until you change or delete them.
+- [GPT chat and calls](#choose-the-music-model) send musical context to OpenAI. Linked chat can include up to ten recent messages from the connection onwards. A call also sends microphone audio, and paid narration sends the text to read. Your current score can reflect edits from before connection. Review what you type, say and name. Local music and the robot voice work without Link.
+- Closing the approval window, disconnecting, or reloading the studio ends the tab's access and closes any active call. Work already sent can still be billed. Connection limits are separate from the five-minute call limit. The private Worker accepts signed grants until expiry. Rotate its Link password to invalidate outstanding grants early.
+
 ## Local setup
 
 Install Node.js 24.11 or newer and npm. Clone the repository, then start the app on loopback.
@@ -184,7 +223,7 @@ Open [127.0.0.1:5187](http://127.0.0.1:5187/). On macOS you can also open [Astra
 
 The web studio uses an on-demand [eSpeak NG build](NOTICE.md) in a browser worker. It passes speech through the same volume, effect and recording controls as the desktop version. **Dictate** is available in browsers with speech recognition.
 
-The following OpenAI options apply to the **local app**. The dropdown under Astraman’s name selects **Local** or **GPT chat**. The **Narration** dropdown controls speech, effects, preview and voice volume. The same controls are in **Settings**. Click outside a dropdown or press Escape to close it.
+The following OpenAI options apply to the **local app** and the **connected web studio**. The dropdown under Astraman’s name selects **Local** or **GPT chat**. The **Narration** dropdown controls speech, effects, preview and voice volume. The same controls are in **Settings**. Click outside a dropdown or press Escape to close it.
 
 Local mode works without an API account. On macOS the local server uses the system's English or Finnish Reed voice. If this fails, browser speech synthesis can use a network service and is outside the effects and recording bus. The vocoder shapes synth notes with the spoken syllables. **Talk → Dictate** uses the browser's speech recognition when available. It can send speech to the browser provider. Review the text before sending.
 
@@ -192,7 +231,7 @@ Local mode works without an API account. On macOS the local server uses the syst
 
 OpenAI narration is optional and billable even in Local mode. The server sends only the spoken script and speech settings to [OpenAI Realtime](https://developers.openai.com/api/docs/guides/text-to-speech/) using `gpt-realtime-2.1-mini` for each new rendering. No microphone is needed for narration. The local voice is the default and serves as fallback if OpenAI speech fails. The ten voices are Marin, Cedar, Alloy, Ash, Ballad, Coral, Echo, Sage, Shimmer and Verse.
 
-**Settings → OpenAI API key** accepts only an OpenAI key. This saves to the local server's ignored `.env.local` file with owner-only permissions. Existing keys are never sent back to the browser. Replacing a key requires an explicit checkbox and save. The settings form checks syntax. The service checks account access on use. You can also configure `OPENAI_API_KEY` in the server environment, in which case that value takes precedence and editing is disabled. The API server is designed for local personal use. Keep it bound to loopback. Never put a secret in chat, the live score or a client environment variable.
+In the **full local app only**, **Settings → OpenAI API key** accepts an OpenAI key. This saves to the local server's ignored `.env.local` file with owner-only permissions. Existing keys are never sent back to the browser. Replacing a key requires an explicit checkbox and save. The settings form checks syntax. The service checks account access on use. You can also configure `OPENAI_API_KEY` in the server environment, in which case that value takes precedence and editing is disabled. The API server is designed for local personal use. Keep it bound to loopback. Never put a secret in chat, the live score or a client environment variable.
 
 ### Choose the music model
 
@@ -204,7 +243,7 @@ OpenAI narration is optional and billable even in Local mode. The server sends o
 
 Choose [Astra 6.3](https://developers.openai.com/api/docs/models/gpt-6.3-astra) or [GPT-6 Luna](https://developers.openai.com/api/docs/models/gpt-6-luna). The browser remembers each choice separately. A fresh install uses Luna. To make Astra the initial choice for both modes on your own computer, put `ASTRAMAN_COMPOSER=astra` in the ignored file `.env.music.local` at the project root and reload. Saved dropdown choices take priority. The key stays in the separate local key file.
 
-The [local server](server/assistant.ts) accepts only the aliases `astra` and `luna` and maps them to `gpt-6.3-astra` and `gpt-6-luna`. Both use low reasoning effort and the same validated score tool. Astra has higher token costs. Check [current rates](https://developers.openai.com/api/docs/pricing/) before switching. Local shortcuts, mixer controls and transport actions keep working locally.
+The [server shared by both editions](server/assistant.ts) accepts only the aliases `astra` and `luna` and maps them to `gpt-6.3-astra` and `gpt-6-luna`. Both use low reasoning effort and the same validated score tool. Astra has higher token costs. Check [current rates](https://developers.openai.com/api/docs/pricing/) before switching. Local shortcuts, mixer controls and transport actions keep working locally.
 
 **Local → GPT chat** sends the current score, player state and up to ten recent messages to the selected model. The model can propose track, instrument, sample, effect, tempo and arrangement changes. Astraman validates them before they play. If a proposal fails, supported requests and **Surprise me** can fall back to a local edit without a second paid chat call. Ambiguous changes leave the current music intact. Use a longer request to ask for a complete arrangement.
 
@@ -259,13 +298,18 @@ Run the checks and build on your own machine. There is no GitHub Actions workflo
 ```sh
 npm ci
 npm run check
+npm run check:link
 npm run build:web
 npm run preview:web
 ```
 
+`npm run check:link` builds the private Worker in dry-run mode, verifies the secret declarations and tests chat, Live and voice against a mock OpenAI service in a local Workers runtime. It does not publish anything.
+
 The [static preview](http://127.0.0.1:5190/) uses the public security policy. The build checks the public files for local endpoints and common credential patterns, verifies the sample catalogue and hashes the CC0 sources. Run `node tools/verify-public.mjs --index` before committing to inspect staged Git blobs as well. These checks complement manual review.
 
-Only publish **dist-web/**. The public app has no API server, key form, OpenAI connection, database, or environment bindings. Use a static assets project at the origin root with [Cloudflare’s upload API](https://developers.cloudflare.com/workers/static-assets/direct-upload/) or the Cloudflare CLI. Keep the rules in [public/_headers](public/_headers) active and return 404 for unknown paths. Run `cf deploy dist-web --dry-run` to check the static artifact before publishing. Always check the chosen account and Worker name. Do not upload the repository, local build directory or .env files as the website.
+The preview can display Link settings. Approvals work only from the production studio origin in [link-protocol.ts](src/voice/link-protocol.ts). If you run a fork, review and update that origin in both builds. The desktop ZIP and checksum are generated by [build-link.mjs](tools/build-link.mjs). No private configuration is needed to build them.
+
+Publish only the **contents of dist-web/** from a clean directory as static assets at the origin root. Use [Cloudflare’s upload API](https://developers.cloudflare.com/workers/static-assets/direct-upload/), apply [the response headers](public/_headers) and return 404 for unknown paths. Check the target account and Worker name. The shared deployment needs **no server code, secrets or bindings**. The root `cloudflare.config.ts` and `npm run deploy:link` are exclusively for a personal Link Worker. Keep all dotenv files, the repository and the local studio build out of the public upload.
 
 ## License
 

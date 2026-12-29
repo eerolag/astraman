@@ -1,0 +1,36 @@
+Astraman Link · AGPL-3.0-or-later
+Source and rebuild instructions · https://github.com/eerolag/astraman#astraman-link
+
+ENGLISH
+
+1. Install Node.js 24.11 or newer from https://nodejs.org/ if needed. Extract the entire ZIP.
+2. In the extracted folder run node astraman-link.cjs in a terminal.
+   Start.command on macOS and Start.cmd on Windows are optional launchers.
+3. Enter your own restricted OpenAI project key at the hidden terminal prompt.
+   It stays in this process only. Neither the studio nor the project owner receives it.
+4. Open https://astraman.framian.workers.dev/ and choose Settings → OpenAI → This computer.
+   Connect. Enter the one-time code only in the window at http://127.0.0.1:5188.
+5. Approve only the tab you opened. Charges apply to GPT chat, OpenAI voices and GPT-Live.
+   Keep the terminal and permission window open. The grant lasts 30 minutes at most.
+   To stop, disconnect in the studio, then stop this program with Ctrl+C.
+
+Use a separate project key. Review project limits, usage and model permissions at
+https://platform.openai.com/. Revoke a suspected exposed key immediately.
+Never paste an API key in Astraman chat, the public website or the code prompt.
+
+SUOMI
+
+1. Asenna tarvittaessa Node.js 24.11 tai uudempi osoitteesta https://nodejs.org/. Pura ZIP.
+2. Avaa purettu kansio päätteessä ja suorita node astraman-link.cjs
+   Vaihtoehtoiset käynnistimet ovat Macin Start.command ja Windowsin Start.cmd.
+3. Syötä oma rajattu OpenAI-projektiavaimesi päätteen piilotettuun kyselyyn.
+   Avain säilyy vain ohjelman muistissa. Studio ja sen ylläpitäjä eivät saa avainta.
+4. Avaa https://astraman.framian.workers.dev/ ja valitse Asetukset → OpenAI → Tämä kone.
+   Yhdistä. Syötä päätteen kertakoodi vain osoitteen http://127.0.0.1:5188 ikkunaan.
+5. Hyväksy vain itse avaamasi välilehti. GPT-chat, OpenAI-puhe ja GPT-Live ovat maksullisia.
+   Jätä pääte ja lupaikkuna auki. Yhteys kestää enintään 30 minuuttia.
+   Kun lopetat, katkaise yhteys studiossa ja sulje ohjelma päätteessä painamalla Ctrl+C.
+
+Käytä erillistä projektiavainta. Tarkista käyttö, rajat ja oikeudet osoitteessa
+https://platform.openai.com/. Mitätöi vuotanut avain heti.
+Älä liitä avainta Astramanin chattiin, julkiselle sivulle tai kertakoodikenttään.

@@ -17,45 +17,63 @@ const webHeaders = Object.fromEntries(
     .slice(1)
     .map((line) => [line.slice(0, line.indexOf(':')).trim(), line.slice(line.indexOf(':') + 1).trim()]),
 )
-export default defineConfig(({ mode }) => ({
-  define: { __ASTRAMAN_WEB__: JSON.stringify(mode === 'web') },
-  appType: mode === 'web' ? 'mpa' : 'spa',
-  worker: { format: 'es' },
-  // Only the local API reads credentials. Saving a key must not restart a jam.
-  envDir: false,
-  plugins: [
-    react(),
-    mode !== 'web' && {
-      name: 'astraman-local',
-      configureServer(server) {
-        server.middlewares.use(localApi())
+// Keep the personal helper separate from both studio builds. cf invokes
+// Vite with Build Output enabled. Only that path produces a personal Worker.
+export default defineConfig(async ({ mode }) => {
+  if (mode === 'link' || process.env.CLOUDFLARE_VITE_FORCE_BUILD_OUTPUT === 'true') {
+    const { cloudflare } = await import('@cloudflare/vite-plugin')
+    return {
+      envDir: false as const,
+      publicDir: false as const,
+      plugins: [cloudflare()],
+      // A separate entry keeps the app's index.html off the private origin.
+      environments: { client: { build: { rolldownOptions: { input: 'link-help.html' } } } },
+      build: { outDir: 'dist-link' },
+    }
+  }
+  return studioConfig(mode)
+})
+
+const studioConfig = (mode: string) =>
+  defineConfig({
+    define: { __ASTRAMAN_WEB__: JSON.stringify(mode === 'web') },
+    appType: mode === 'web' ? 'mpa' : 'spa',
+    worker: { format: 'es' },
+    // Only the local API reads credentials. Saving a key must not restart a jam.
+    envDir: false,
+    plugins: [
+      react(),
+      mode !== 'web' && {
+        name: 'astraman-local',
+        configureServer(server) {
+          server.middlewares.use(localApi())
+        },
+        configurePreviewServer(server) {
+          server.middlewares.use(localApi())
+        },
       },
-      configurePreviewServer(server) {
-        server.middlewares.use(localApi())
-      },
-    },
-  ],
-  server: { headers, cors: false, watch: { ignored: ['**/output/**', '**/.env*'] } },
-  preview: { headers: mode === 'web' ? webHeaders : headers, cors: false },
-  build: {
-    outDir: mode === 'web' ? 'dist-web' : 'dist',
-    rolldownOptions: {
-      output: {
-        codeSplitting: {
-          groups: [
-            // Static measurements can stay in the browser cache across UI edits.
-            {
-              name: 'library',
-              test: /src\/(?:bank\/(?:catalogue|profiles|score-data)|music\/measurements)\.ts$/,
-            },
-            { name: 'score-reader', test: /node_modules\/acorn\// },
-            { name: 'strudel', test: /node_modules\/(?:@strudel|fraction\.js)/ },
-            { name: 'validation', test: /node_modules\/zod\// },
-            { name: 'icons', test: /node_modules\/@phosphor-icons\// },
-            { name: 'react', test: /node_modules\/(?:react|react-dom|scheduler)\// },
-          ],
+    ],
+    server: { headers, cors: false, watch: { ignored: ['**/output/**', '**/.env*'] } },
+    preview: { headers: mode === 'web' ? webHeaders : headers, cors: false },
+    build: {
+      outDir: mode === 'web' ? 'dist-web' : 'dist',
+      rolldownOptions: {
+        output: {
+          codeSplitting: {
+            groups: [
+              // Static measurements can stay in the browser cache across UI edits.
+              {
+                name: 'library',
+                test: /src\/(?:bank\/(?:catalogue|profiles|score-data)|music\/measurements)\.ts$/,
+              },
+              { name: 'score-reader', test: /node_modules\/acorn\// },
+              { name: 'strudel', test: /node_modules\/(?:@strudel|fraction\.js)/ },
+              { name: 'validation', test: /node_modules\/zod\// },
+              { name: 'icons', test: /node_modules\/@phosphor-icons\// },
+              { name: 'react', test: /node_modules\/(?:react|react-dom|scheduler)\// },
+            ],
+          },
         },
       },
     },
-  },
-}))
+  })

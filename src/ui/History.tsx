@@ -1,4 +1,3 @@
-import { browserEdition } from '../platform.ts'
 import { useState, useEffect, useRef, Fragment } from 'react'
 import type { ReactNode } from 'react'
 import {
@@ -404,15 +403,10 @@ export function History({
         <>
           {onlyStars && (
             <p className="starInfo">
-              {browserEdition
-                ? t(
-                    'Astraman borrows timing and sound ideas from these patterns.',
-                    'Astraman poimii näistä kuvioista rytmejä ja sointivärejä.',
-                  )
-                : t(
-                    'Astraman borrows timing and sound ideas from these patterns. GPT gets a short summary of up to three examples.',
-                    'Astraman poimii näistä rytmejä ja sointivärejä. GPT saa yhteenvedon enintään kolmesta esikuvasta.',
-                  )}
+              {t(
+                'Astraman borrows timing and sound ideas from these patterns. GPT gets a short summary of up to three examples.',
+                'Astraman poimii näistä rytmejä ja sointivärejä. GPT saa yhteenvedon enintään kolmesta esikuvasta.',
+              )}
             </p>
           )}
           {plan && (

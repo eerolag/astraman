@@ -14,8 +14,12 @@
     "format": "prettier --write src server tests vite.config.ts",
     "scores": "node tools/index-scores.mjs",
     "check": "tsc --noEmit && npm test",
-    "build:web": "tsc --noEmit && vite build --mode web && node tools/verify-public.mjs",
-    "preview:web": "vite preview --mode web --host 127.0.0.1 --port 5190 --strictPort"
+    "build:web": "tsc --noEmit && vite build --mode web && npm run build:link && node tools/verify-public.mjs",
+    "preview:web": "vite preview --mode web --host 127.0.0.1 --port 5190 --strictPort",
+    "build:link": "node tools/build-link.mjs",
+    "link": "node server/link-node.ts",
+    "deploy:link": "cf deploy --mode link",
+    "check:link": "cf deploy --mode link --dry-run && node tools/check-link.mjs"
   },
   "dependencies": {
     "@fontsource-variable/jetbrains-mono": "6.0.1",
@@ -31,14 +35,19 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "2.2.3",
     "@types/node": "24.19.5",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "@types/ws": "8.18.2",
     "@vitejs/plugin-react": "6.4.0",
     "axe-core": "4.14.1",
+    "cf": "1.4.0",
+    "fflate": "0.8.4",
+    "miniflare": "5.20261217.1",
     "openai": "7.82.1",
     "prettier": "3.10.3",
+    "rolldown": "1.6.0",
     "typescript": "7.1.2",
     "vite": "8.4.6",
     "ws": "8.23.4"

@@ -474,3 +474,90 @@ dialog:has(.settingsLayout) {
     margin-bottom: 7px;
   }
 }
+
+.linkSettings {
+  overflow-wrap: anywhere;
+}
+.linkSettings p:first-child {
+  margin-top: 0;
+}
+.linkSettings a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+.linkSettings a svg {
+  vertical-align: -2px;
+}
+.linkSettings .linkReady {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #99dfbe;
+  font-weight: 650;
+}
+.linkSettings .linkOff {
+  color: #ffb18e;
+}
+.linkSettings .linkMethods {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  background: #121218;
+  border-radius: 10px;
+  padding: 4px;
+}
+.linkMethods button {
+  flex: 1 1 124px;
+  padding: 8px 10px;
+  border-radius: 7px;
+  gap: 6px;
+  white-space: nowrap;
+  font-size: 0.867rem;
+}
+.linkMethods button[aria-pressed='true'] {
+  background: #393843;
+  color: white;
+}
+.linkSettings ol {
+  padding-left: 22px;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: #d3d1db;
+  margin: 16px 0;
+}
+.linkSettings li {
+  margin: 9px 0;
+  padding-left: 4px;
+}
+.linkSettings li::marker {
+  color: var(--accent);
+}
+.linkSettings .full {
+  margin-top: 9px;
+  min-height: 42px;
+}
+.linkSettings label {
+  display: block;
+  font-size: 0.88rem;
+  margin-bottom: 6px;
+}
+.linkSettings code {
+  font-size: 0.82rem;
+  color: #ffe0cc;
+}
+.linkSettings input {
+  width: 100%;
+  background: #131319;
+  border: 1px solid #44444e;
+  color: #fff;
+  border-radius: 7px;
+  padding: 10px 12px;
+  font-size: 0.88rem;
+}
+.linkSettings [role='alert'] {
+  color: #ffb293;
+}
+.linkSettings .detail {
+  padding-top: 10px;
+  border-top: 1px solid #34343d;
+}

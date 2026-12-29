@@ -1,4 +1,3 @@
-import { browserEdition } from '../platform.ts'
 import { hasScore } from '../bank/scores.ts'
 import { scoreTags } from '../bank/score-choice.ts'
 import { StrudelBook, StructurePreview, SourceText } from './StrudelBook.tsx'
@@ -993,15 +992,10 @@ export function BankPanel({ close, studyId }: { close: () => void; studyId?: str
                 )}
           </p>
           <p>
-            {browserEdition
-              ? t(
-                  'Auto-pick uses matching sounds and ideas in new variations. Your imports stay in this browser.',
-                  'Autovalinta käyttää sopivia ääniä ja ideoita uusissa muunnelmissa. Tuodut tiedostot pysyvät selaimessa.',
-                )
-              : t(
-                  'Auto-pick uses matching sounds and ideas in new variations. In GPT modes only musical features are shared from this library.',
-                  'Autovalinta käyttää sopivia ääniä ja ideoita uusissa muunnelmissa. GPT-tiloihin kirjastosta jaetaan vain musiikilliset piirteet.',
-                )}
+            {t(
+              'Auto-pick uses matching sounds and ideas in new variations. In GPT modes only musical features are shared from this library.',
+              'Autovalinta käyttää sopivia ääniä ja ideoita uusissa muunnelmissa. GPT-tiloihin kirjastosta jaetaan vain musiikilliset piirteet.',
+            )}
           </p>
           <p>
             {!samples && (

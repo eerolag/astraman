@@ -1,4 +1,5 @@
 import { browserEdition } from '../platform.ts'
+import { link } from './link.ts'
 import type { ClientEvent, ServerEvent } from 'openai/resources/live/live'
 import { z } from 'zod'
 import type { Engine } from '../music/engine.ts'
@@ -50,13 +51,14 @@ const stamp = (state: InstrumentState) =>
   )
 const unconfirmedClose = 'Mikrofoni on suljettu. GPT-Live ei vahvistanut puhelun päättymistä.'
 export async function post(path: 'chat' | 'live', body: unknown, signal: AbortSignal) {
-  if (browserEdition) throw Error('Unavailable in the browser edition')
-  const response = await fetch('/api/' + path, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(body),
-    signal,
-  })
+  const response = browserEdition
+    ? await link.request(path, body, signal)
+    : await fetch('/api/' + path, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(body),
+        signal,
+      })
   const data = await response.json()
   if (!response.ok) {
     if (data.error === 'proposal') throw new InvalidProposal()

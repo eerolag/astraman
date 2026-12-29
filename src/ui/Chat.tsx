@@ -170,6 +170,7 @@ function StudyLink({ id, show }: { id: string; show: (id: string) => void }) {
 export function Chat({ open, showStudy }: { open: Open; showStudy: (id: string) => void }) {
   const {
     messages,
+    available,
     live,
     gpt,
     busy,
@@ -303,7 +304,7 @@ export function Chat({ open, showStudy }: { open: Open; showStudy: (id: string) 
             </p>
           </div>
         ))}
-        {!browserEdition && (busy || (live === 'on' && liveEditing)) && (
+        {(busy || (live === 'on' && liveEditing)) && (
           <div className="thinking" role="status">
             <Waveform size={20} />
             {composerName(liveEditing ? liveComposer : chatComposer)}
@@ -348,7 +349,7 @@ export function Chat({ open, showStudy }: { open: Open; showStudy: (id: string) 
             maxLength={700}
             aria-label={t('Message Astraman', 'Viesti Astramanille')}
             placeholder={
-              browserEdition
+              browserEdition && !available
                 ? t(
                     'Try “add bass” or “32 bars of house”…',
                     'Kokeile ”lisää basso” tai ”32 tahtia housea”…',
@@ -372,11 +373,11 @@ export function Chat({ open, showStudy }: { open: Open; showStudy: (id: string) 
               <button
                 type="button"
                 className="speak"
-                aria-label={browserEdition ? t('Dictate', 'Sanele') : t('Talk', 'Puhu')}
+                aria-label={browserEdition && !available ? t('Dictate', 'Sanele') : t('Talk', 'Puhu')}
                 onClick={() => open('live')}
               >
                 <Microphone size={19} />
-                {browserEdition ? t('Dictate', 'Sanele') : t('Talk', 'Puhu')}
+                {browserEdition && !available ? t('Dictate', 'Sanele') : t('Talk', 'Puhu')}
               </button>
             )}
             <button

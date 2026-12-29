@@ -17,5 +17,5 @@
     "types": ["node","vite/client"],
     "tsBuildInfoFile": "./node_modules/.cache/astraman.tsbuildinfo"
   },
-  "include": ["src", "server", "tests", "vite.config.ts"]
+  "include": ["src", "server", "tests", "vite.config.ts", "cloudflare.config.ts"]
 }

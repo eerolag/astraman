@@ -16,6 +16,7 @@ import {
 import { session, useStudio, Modal } from './shared.tsx'
 import type { Panel } from './shared.tsx'
 import { Editor } from './Score.tsx'
+import { LinkSettings } from './LinkSettings.tsx'
 import { KeySettings } from './KeySettings.tsx'
 import { ChatMode, ComposerSelect, Narration, VoiceSelect, VoiceVolume } from './Preferences.tsx'
 import type { ChangePage } from './Preferences.tsx'
@@ -73,7 +74,7 @@ function VoiceChat({ close, open }: { close: () => void; open: ChangePage }) {
   }
   return (
     <>
-      {!browserEdition && (
+      {(!browserEdition || available) && (
         <>
           <ComposerSelect call onChange={() => setSendAudio(false)} />
           {liveComposer === 'astra' && available && (
@@ -154,7 +155,13 @@ function VoiceChat({ close, open }: { close: () => void; open: ChangePage }) {
           )}
         </>
       )}
-      {browserEdition && !Dictate && (
+      {browserEdition && !available && (
+        <button className="addKey" onClick={() => open('key')}>
+          <Key />
+          {t('Connect OpenAI for GPT-Live', 'Yhdistä OpenAI GPT-Liveä varten')}
+        </button>
+      )}
+      {browserEdition && !available && !Dictate && (
         <p>
           {t(
             'This browser does not support dictation. Type a request in the chat or use the suggestions.',
@@ -230,6 +237,13 @@ function Guide() {
           'Uusi sessio alkaa vaihtuvalla yhden tahdin rumpukompilla. Kokeile chatin alla näkyvää ehdotusta. Seuraavat vaihtoehdot mukautuvat rytmiin, säveliin ja kappaleen osaan. Kumoa vie edelliseen versioon.',
         )}
       </p>
+      <h3>{t('How Local plays', 'Miten Local soittaa')}</h3>
+      <p>
+        {t(
+          'Local recognizes Finnish and English music commands. It builds parts from rhythm and arrangement rules, matches sounds by their measured qualities and borrows ideas from your stars. Strudel times each note. Your browser plays it. Free-form GPT chat uses the same instrument.',
+          'Local tunnistaa musiikkikomentoja suomeksi ja englanniksi. Se rakentaa osuuksia rytmi- ja sovitussäännöillä, valitsee soundeja mitattujen ominaisuuksien perusteella ja poimii ideoita tähdistäsi. Strudel ajoittaa nuotit ja selain soittaa ne. Vapaa GPT-chat käyttää samaa soitinta.',
+        )}
+      </p>
       <h3>{t('Go beyond a loop', 'Rakenna pidempi sovitus')}</h3>
       <p>
         {t(
@@ -286,27 +300,17 @@ function Guide() {
         )}
       </p>
       <p>
-        {browserEdition
-          ? t(
-              'Auto-pick uses matching local sounds and musical ideas. Imported files stay in this browser.',
-              'Autovalinta poimii sopivia ääniä ja musiikillisia ideoita. Tuodut tiedostot pysyvät tässä selaimessa.',
-            )
-          : t(
-              'Auto-pick uses matching local sounds and musical ideas. In GPT modes the app sends their measured traits along with your current score. The files and paths stay in this browser.',
-              'Autovalinta poimii sopivia ääniä ja musiikillisia ideoita. GPT-tilassa valittujen äänien ja esikuvien piirteet kulkevat nykyisen koodin mukana. Kirjaston tiedostot ja polut säilyvät tässä selaimessa.',
-            )}
+        {t(
+          'Auto-pick uses matching local sounds and musical ideas. In GPT modes the app sends their measured traits along with your current score. The files and paths stay in this browser.',
+          'Autovalinta poimii sopivia ääniä ja musiikillisia ideoita. GPT-tilassa valittujen äänien ja esikuvien piirteet kulkevat nykyisen koodin mukana. Kirjaston tiedostot ja polut säilyvät tässä selaimessa.',
+        )}
       </p>
       <h3>{t('Teach Astraman your taste', 'Näytä Astramanille, mistä pidät')}</h3>
       <p>
-        {browserEdition
-          ? t(
-              'Star a pattern in History to see its musical traits. Choose “Use this idea” to try it in your jam.',
-              'Tähditä kuvio historiassa nähdäksesi sen piirteet. Kokeile niitä omassa jamissasi valitsemalla ”Käytä ideaa”.',
-            )
-          : t(
-              'Star a pattern in History to see its musical traits. Choose “Use this idea” to try one in your current jam. GPT gets summaries of up to three starred patterns. Remove a star to exclude it from future suggestions.',
-              'Tähditä kuvio historiassa, niin näet, mitä Astraman poimi siitä. Kokeile ideaa nykyiseen kappaleeseen valitsemalla ”Käytä ideaa”. GPT saa yhteenvedon enintään kolmesta tähditetystä kuviosta. Poista tähti, kun haluat jättää esikuvan pois tulevista ehdotuksista.',
-            )}
+        {t(
+          'Star a pattern in History to see its musical traits. Choose “Use this idea” to try one in your current jam. GPT gets summaries of up to three starred patterns. Remove a star to exclude it from future suggestions.',
+          'Tähditä kuvio historiassa, niin näet, mitä Astraman poimi siitä. Kokeile ideaa nykyiseen kappaleeseen valitsemalla ”Käytä ideaa”. GPT saa yhteenvedon enintään kolmesta tähditetystä kuviosta. Poista tähti, kun haluat jättää esikuvan pois tulevista ehdotuksista.',
+        )}
       </p>
       <h3>{t('Keep your jam', 'Tallenna esityksesi')}</h3>
       <p>
@@ -330,27 +334,29 @@ function Settings({
   close: () => void
   layout: LayoutOptions
 }) {
-  const { language, live } = useStudio()
+  const { language, live, available } = useStudio()
   const t = session.t
-  const [page, setPage] = useState<Page>(browserEdition && initial === 'key' ? 'general' : initial)
+  const [page, setPage] = useState<Page>(initial)
   const pages = [
     ['general', t('General', 'Yleiset'), Translate],
     ['mode', t('Chat mode', 'Keskustelutila'), Chats],
     ['voice', t('Narration and effects', 'Selostus ja tehosteet'), SpeakerHigh],
     [
       'live',
-      browserEdition ? t('Dictation', 'Sanelu') : t('GPT-Live and dictation', 'GPT-Live ja sanelu'),
+      browserEdition && !available
+        ? t('Dictation', 'Sanelu')
+        : t('GPT-Live and dictation', 'GPT-Live ja sanelu'),
       Microphone,
     ],
-    ...(browserEdition ? [] : [['key', t('OpenAI API key', 'OpenAI API -avain'), Key] as const]),
+    ['key', browserEdition ? 'OpenAI' : t('OpenAI API key', 'OpenAI API -avain'), Key],
     ['help', t('Playing guide', 'Soitto-ohjeet'), Question],
   ] as const
   const narrow: Record<Page, string> = {
     general: t('General', 'Yleiset'),
     mode: 'Chat',
     voice: t('Voice', 'Puhe'),
-    live: browserEdition ? t('Dictate', 'Sanele') : 'Live',
-    key: t('Key', 'Avain'),
+    live: browserEdition && !available ? t('Dictate', 'Sanele') : 'Live',
+    key: browserEdition ? 'OpenAI' : t('Key', 'Avain'),
     help: t('Help', 'Ohjeet'),
   }
   const title = pages.find((item) => item[0] === page)![1]
@@ -458,7 +464,12 @@ function Settings({
           {page === 'mode' && <ChatMode go={setPage} />}
           {page === 'voice' && <Narration go={setPage} details />}
           {page === 'live' && <VoiceChat close={close} open={setPage} />}
-          {!browserEdition && page === 'key' && <KeySettings close={close} />}
+          {page === 'key' &&
+            (browserEdition ? (
+              <LinkSettings go={setPage} close={close} />
+            ) : (
+              <KeySettings close={close} />
+            ))}
           {page === 'help' && <Guide />}
         </section>
       </div>

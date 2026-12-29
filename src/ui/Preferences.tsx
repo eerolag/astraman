@@ -1,4 +1,4 @@
-import { browserEdition, repository } from '../platform.ts'
+import { browserEdition } from '../platform.ts'
 import { useId } from 'react'
 import {
   Key,
@@ -23,7 +23,7 @@ export type ChangePage = (page: 'key' | 'live') => void
 export function ChatMode({ go, close }: { go: ChangePage; close?: () => void }) {
   const { live, available, gpt, speaker, voice, liveComposer } = useStudio()
   const t = session.t
-  if (browserEdition)
+  if (browserEdition && !available)
     return (
       <div className="modeOptions">
         <button className="option" aria-pressed="true" onClick={close}>
@@ -44,13 +44,16 @@ export function ChatMode({ go, close }: { go: ChangePage; close?: () => void }) 
           <span>{t('Dictate a request', 'Sanele yksi toive')}</span>
           <CaretRight />
         </button>
-        <p className="detail">
-          {t('For free-form GPT chat and voice calls, ', 'Vapaata GPT-keskustelua ja puheluja varten ')}
-          <a href={repository + '#local-setup'} target="_blank" rel="noreferrer">
-            {t('run Astraman locally', 'käynnistä Astraman omalla koneellasi')}
-          </a>
-          .
-        </p>
+        <button className="option" onClick={() => go('key')}>
+          <Key />
+          <span>
+            {t('Connect OpenAI', 'Yhdistä OpenAI')}
+            <small>
+              {t('GPT chat and GPT-Live · Your API account', 'GPT-chat ja GPT-Live · Oma API-tili')}
+            </small>
+          </span>
+          <CaretRight />
+        </button>
       </div>
     )
   const paidSpeech = available && speaker !== 'robot' && voice !== 'off'
@@ -119,7 +122,15 @@ export function ChatMode({ go, close }: { go: ChangePage; close?: () => void }) 
         </span>
         {live !== 'off' ? <Check /> : <CaretRight />}
       </button>
-      {!browserEdition && !available && <AddKey go={go} />}
+      {browserEdition ? (
+        <button className="addKey" onClick={() => go('key')}>
+          <Key />
+          {t('Manage OpenAI connection', 'Hallitse OpenAI-yhteyttä')}
+          <CaretRight />
+        </button>
+      ) : (
+        !available && <AddKey go={go} />
+      )}
       {available && <ComposerSelect />}
       <p className="detail">
         {t(
@@ -187,7 +198,9 @@ function AddKey({ go }: { go: ChangePage }) {
   return (
     <button className="addKey" onClick={() => go('key')}>
       <Key size={18} />
-      {session.t('Add OpenAI key', 'Lisää OpenAI-avain')}
+      {browserEdition
+        ? session.t('Connect OpenAI', 'Yhdistä OpenAI')
+        : session.t('Add OpenAI key', 'Lisää OpenAI-avain')}
       <CaretRight size={14} />
     </button>
   )
@@ -278,7 +291,7 @@ export function Narration({ go, details = false }: { go: ChangePage; details?: b
           Vocoder
         </button>
       </div>
-      {browserEdition ? (
+      {browserEdition && !available ? (
         <p className="detail">
           {t('Robot · Synthesized in this browser', 'Robo · Puhe tuotetaan tässä selaimessa')}
         </p>
@@ -310,7 +323,7 @@ export function Narration({ go, details = false }: { go: ChangePage; details?: b
                   'Turn up the voice to hear a preview.',
                   'Nosta puheen voimakkuutta kuullaksesi näytteen.',
                 )
-              : browserEdition
+              : browserEdition && !available
                 ? t(
                     'Audition the voice without changing the mix.',
                     'Kuuntele näyte muuttamatta miksausta.',
@@ -325,7 +338,7 @@ export function Narration({ go, details = false }: { go: ChangePage; details?: b
                       'Laitteen oma tekoääni. Ei OpenAI-kuluja.',
                     )}
           </p>
-          {!browserEdition && !available && <AddKey go={go} />}
+          {!available && <AddKey go={go} />}
         </>
       )}
       {details && (
@@ -342,7 +355,7 @@ export function Narration({ go, details = false }: { go: ChangePage; details?: b
             )}
           </p>
           <p className="detail">
-            {browserEdition
+            {browserEdition && !available
               ? t(
                   'Voice volume affects narration and recordings. Export WAV contains music only.',
                   'Puheen voimakkuus vaikuttaa selostukseen ja tallenteisiin. Vie WAV sisältää vain musiikin.',

@@ -1,4 +1,5 @@
 import { browserEdition } from './platform.ts'
+import { link } from './voice/link.ts'
 import { hasScore, type ScoreReference } from './bank/scores.ts'
 import { adaptScore, scoreHint, type Borrow } from './bank/interpret.ts'
 import {
@@ -116,6 +117,7 @@ function initial(language: Language, song: Song): State {
     automatic: false,
     voice: 'off',
     ...preferredAudio(),
+    ...(browserEdition ? { speaker: 'robot' as const } : {}),
     chatComposer: 'luna',
     liveComposer: 'luna',
     liveAudio: false,
@@ -162,12 +164,11 @@ export class Session {
   private revision = 0
   private restore?: { song: Song; bar: number }
   private currentLive?: Live
-  private readonly chosen: Partial<Record<ComposerRoute, Composer>> = browserEdition
-    ? {}
-    : {
-        chatComposer: preferredComposer('chatComposer'),
-        liveComposer: preferredComposer('liveComposer'),
-      }
+  private linkStart = 0
+  private readonly chosen: Partial<Record<ComposerRoute, Composer>> = {
+    chatComposer: preferredComposer('chatComposer'),
+    liveComposer: preferredComposer('liveComposer'),
+  }
   private liveIndicator = 0
   private liveWaitingUntil = 0
   private request?: AbortController
@@ -180,6 +181,32 @@ export class Session {
   private syncTimer = 0
 
   constructor() {
+    if (browserEdition)
+      link.subscribe(() => {
+        if (link.snapshot().status === 'linked') {
+          this.linkStart = this.msgId
+          this.update(
+            {
+              available: true,
+              gpt: false,
+              chatComposer: this.chosen.chatComposer ?? 'luna',
+              liveComposer: this.chosen.liveComposer ?? 'luna',
+            },
+            false,
+          )
+        } else if (this.state.available) {
+          this.cancelChat()
+          this.hangUp()
+          this.narrator.stop()
+          this.update({ available: false, gpt: false, speaker: 'robot', previewing: false }, false)
+          this.notify(
+            this.t(
+              'OpenAI disconnected. Local mode is on.',
+              'OpenAI-yhteys suljettiin. Paikallistila on käytössä.',
+            ),
+          )
+        }
+      })
     this.musician.remember(this.state.song)
     this.engine.setSpeechVolume(this.state.speechVolume)
     this.engine.waitingForEdit = () =>
@@ -337,7 +364,7 @@ export class Session {
     this.rememberAudio('callVoice')
   }
   composer(route: ComposerRoute, value: Composer) {
-    if (browserEdition || !isComposer(value) || !this.state.available) return
+    if (!isComposer(value) || !this.state.available) return
     if (route === 'liveComposer' ? this.state.live !== 'off' : this.state.busy) return
     this.chosen[route] = value
     this.update({ [route]: value }, false)
@@ -1143,7 +1170,7 @@ export class Session {
   useGpt(on: boolean) {
     this.hangUp()
     if (!on) this.cancelChat()
-    this.update({ gpt: !browserEdition && on && this.state.available })
+    this.update({ gpt: on && this.state.available })
   }
   cancelChat() {
     this.request?.abort()
@@ -1446,10 +1473,15 @@ export class Session {
     if (!text || this.state.busy) return
     if (/\bsk-[a-zA-Z0-9_-]{18,}/.test(text)) {
       this.notify(
-        this.t(
-          'Add a key only in Settings. Message not sent.',
-          'Lisää avain vain asetuksissa. Viestiä ei lähetetty.',
-        ),
+        browserEdition
+          ? this.t(
+              'Keep your key out of the studio. Set up Link in Settings → OpenAI. Message not sent.',
+              'Pidä avain studion ulkopuolella. Yhdistä kohdassa Asetukset → OpenAI. Viestiä ei lähetetty.',
+            )
+          : this.t(
+              'Add a key only in Settings. Message not sent.',
+              'Lisää avain vain asetuksissa. Viestiä ei lähetetty.',
+            ),
       )
       return
     }
@@ -1527,7 +1559,7 @@ export class Session {
       return
     }
     const before = this.state.song
-    if (browserEdition || !this.state.gpt || instant) {
+    if (!this.state.gpt || instant) {
       try {
         const change = isSurprise(text)
           ? this.variation(before)
@@ -1560,7 +1592,7 @@ export class Session {
           state,
           composer: this.state.chatComposer,
           messages: this.state.messages
-            .filter((m) => !m.local)
+            .filter((m) => !m.local && (!browserEdition || m.id >= this.linkStart))
             .slice(-10)
             .map(({ role, content }) => ({ role, content: content.slice(-1000) })),
         },
@@ -1632,7 +1664,7 @@ export class Session {
     }
   }
   connect(includeInputAudio = false) {
-    if (browserEdition || this.currentLive || !this.state.available) return
+    if (this.currentLive || !this.state.available) return
     this.cancelChat()
     this.spokenTurns = {}
     this.narrator.stop()

@@ -33,6 +33,8 @@ export function localError(message: string, lang: Language) {
   const prefix = message.match(/^Rivi (\d+)\. /)
   const detail = prefix ? message.slice(prefix[0].length) : message
   const messages: [RegExp, string][] = [
+    [/OpenAI-yhteys on suljettu/, 'OpenAI is disconnected. Connect from Settings.'],
+    [/Pyyntö oli liian pitkä/, 'Message too long. Try a shorter request.'],
     [
       /Musiikkimalli ei vastannut/,
       'Music model unavailable. Keep playing or switch models before the next call.',

@@ -1,4 +1,5 @@
 import { browserEdition } from '../platform.ts'
+import { link } from './link.ts'
 import { robotVoice } from './browser.ts'
 import type { VoiceMode } from '../music/jam.ts'
 import type { Language } from '../i18n.ts'
@@ -171,17 +172,20 @@ export class Narrator {
       const sample = language + '/' + choice
       const cached = onPreview && this.samples.get(sample)
       if (cached) return cached
-      if (browserEdition) {
+      if (browserEdition && choice === 'robot') {
         const decoded = await robotVoice(ctx, text, language, abort.signal)
         if (onPreview && !abort.signal.aborted) this.samples.set(sample, decoded)
         return decoded
       }
-      const result = await fetch('/api/voice', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ text: text.slice(0, 500), language, speaker: choice }),
-        signal: abort.signal,
-      })
+      const request = { text: text.slice(0, 500), language, speaker: choice }
+      const result = browserEdition
+        ? await link.request('voice', request, abort.signal)
+        : await fetch('/api/voice', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(request),
+            signal: abort.signal,
+          })
       if (!result.ok) throw Error()
       const decoded = await ctx.decodeAudioData(await result.arrayBuffer())
       if (onPreview && !abort.signal.aborted) this.samples.set(sample, decoded)
