@@ -1,5 +1,5 @@
-import OpenAI from 'openai'
-import { zodResponsesFunction } from 'openai/helpers/zod'
+import type OpenAI from 'openai'
+import type { ResponseCreateParamsNonStreaming } from 'openai/resources/responses/responses'
 import type { LiveCreateParams } from 'openai/resources/live/live'
 import { z } from 'zod'
 import {
@@ -32,13 +32,32 @@ const musicModels = {
 const composer = z.enum(composers).optional()
 const audioGuide =
   ' The caller opted in to sending recent microphone audio. For their own tapped rhythm, humming or beatboxing, use the audio alongside the request to infer timing, accents and contour. Adapt it to a playable original part at the current tempo unless asked to change tempo. Do not copy protected music. The clip is not a feed of the studio mix. If the example is unclear, ask the caller to repeat it instead of inventing what you heard.'
-const perform = zodResponsesFunction({
+// The exact same function schema travels over the server SDK and the
+// browser worker's JSON transport. Tests check it against the SDK helper.
+function scoreTool({
+  parameters,
+  description,
+  name,
+}: {
+  parameters: z.ZodType
+  description: string
+  name: 'perform'
+}) {
+  return {
+    type: 'function' as const,
+    name,
+    description,
+    strict: true,
+    parameters: z.toJSONSchema(parameters, { target: 'draft-7', io: 'input' }),
+  }
+}
+const perform = scoreTool({
   name: 'perform',
   parameters: performance,
   description:
     'Respond as Astraman and optionally edit the current score or transport. Use null for every unchanged field.',
 })
-const vary = zodResponsesFunction({
+const vary = scoreTool({
   name: 'perform',
   parameters: variation,
   description: 'Make a fresh, audible variation. Return only track changes and a short reply.',
@@ -151,10 +170,10 @@ export function liveRequest(data: z.infer<typeof liveSchema>): LiveCreateParams 
     },
   }
 }
-export async function chat(api: OpenAI, data: z.infer<typeof chatSchema>) {
+export function chatRequest(data: z.infer<typeof chatSchema>) {
   const last = data.messages.at(-1)
   const surprise = last?.role === 'user' && isSurprise(last.content)
-  const answer = await api.responses.create({
+  return {
     model: musicModels[data.composer ?? 'luna'],
     store: false,
     instructions:
@@ -172,9 +191,24 @@ export async function chat(api: OpenAI, data: z.infer<typeof chatSchema>) {
     parallel_tool_calls: false,
     reasoning: { effort: 'low' },
     max_output_tokens: 2200,
-  })
-  const call = answer.output.find((item) => item.type === 'function_call' && item.name === 'perform')
-  if (call?.type !== 'function_call') throw new InvalidProposal()
+  } satisfies ResponseCreateParamsNonStreaming
+}
+
+export function readChat(data: z.infer<typeof chatSchema>, answer: unknown) {
+  const last = data.messages.at(-1)
+  const surprise = last?.role === 'user' && isSurprise(last.content)
+  const envelope = z
+    .object({
+      output: z.array(
+        z.object({ type: z.string(), name: z.unknown().optional(), arguments: z.unknown().optional() }),
+      ),
+    })
+    .safeParse(answer)
+  if (!envelope.success) throw new InvalidProposal()
+  const call = envelope.data.output.find(
+    (item) => item.type === 'function_call' && item.name === 'perform',
+  )
+  if (typeof call?.arguments !== 'string') throw new InvalidProposal()
   try {
     const raw = JSON.parse(call.arguments)
     if (!surprise) return replySchema.parse(raw)
@@ -190,4 +224,8 @@ export async function chat(api: OpenAI, data: z.infer<typeof chatSchema>) {
   } catch {
     throw new InvalidProposal()
   }
+}
+
+export async function chat(api: OpenAI, data: z.infer<typeof chatSchema>) {
+  return readChat(data, await api.responses.create(chatRequest(data)))
 }

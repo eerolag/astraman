@@ -1,4 +1,4 @@
-// Astraman Link has no OpenAI credential or bearer token on the studio origin.
+// When using the optional Link companion, its credential and grant stay outside the studio.
 export const studioOrigin = 'https://astraman.framian.workers.dev'
 export const desktopOrigin = 'http://127.0.0.1:5188'
 export const linkVersion = 'astraman-link-v1'
@@ -21,3 +21,5 @@ export function privateOrigin(input: string): string | undefined {
 export function linkOriginAllowed(input: string) {
   return input === desktopOrigin || privateOrigin(input) === input
 }
+
+export const isProjectKey = (key: string) => /^sk-(?!admin-)[\w-]{25,480}$/.test(key)

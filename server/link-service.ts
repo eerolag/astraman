@@ -3,7 +3,13 @@ import { z } from 'zod'
 import { chat, chatSchema, liveRequest, liveSchema } from './assistant.ts'
 import { InvalidProposal } from '../src/voice/schema.ts'
 import { speechSchema, type Script } from './voice-request.ts'
-import { grantMs, linkOriginAllowed, maxPayload, desktopOrigin } from '../src/voice/link-protocol.ts'
+import {
+  grantMs,
+  linkOriginAllowed,
+  maxPayload,
+  desktopOrigin,
+  isProjectKey,
+} from '../src/voice/link-protocol.ts'
 import { permissionCss, permissionPage, permissionScript } from './link-page.ts'
 
 export type Service = {
@@ -35,7 +41,7 @@ function reply(status: number, data: unknown, extra: Record<string, string> = {}
 function asset(type: string, text: string) {
   return new Response(text, { headers: { ...baseHeaders, 'Content-Type': type + '; charset=utf-8' } })
 }
-export const isProjectKey = (key: string) => /^sk-(?!admin-)[\w-]{25,480}$/.test(key)
+export { isProjectKey }
 export const safePassword = (value: string) =>
   !/^sk-/i.test(value) && /^[!-~]{24,160}$/.test(value) && new Set(value).size >= 10
 

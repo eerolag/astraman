@@ -1475,8 +1475,8 @@ export class Session {
       this.notify(
         browserEdition
           ? this.t(
-              'Keep your key out of the studio. Set up Link in Settings → OpenAI. Message not sent.',
-              'Pidä avain studion ulkopuolella. Yhdistä kohdassa Asetukset → OpenAI. Viestiä ei lähetetty.',
+              'Enter your key in Settings → OpenAI. Message not sent.',
+              'Syötä avain kohdassa Asetukset → OpenAI. Viestiä ei lähetetty.',
             )
           : this.t(
               'Add a key only in Settings. Message not sent.',

@@ -1,6 +1,6 @@
 # Astraman source and credits
 
-Astraman is distributed under the [GNU Affero General Public License, version 3 or later](LICENSE). The release dated 29 December 2026 adds a hosted edition, browser speech, a separate local API, an optional personal connection for OpenAI and a restricted live editor around the Strudel packages. The [complete project](https://github.com/eerolag/astraman) contains the application, tests, build scripts, dependency lock and third-party notices. The source link appears in the studio header and under Settings → General. Redistributors should point it to the corresponding source of their running version.
+Astraman is distributed under the [GNU Affero General Public License, version 3 or later](LICENSE). The release dated 29 December 2026 adds a hosted edition, browser speech, a separate local API, direct browser access with optional encrypted key storage, a separate personal OpenAI companion and a restricted live editor around the Strudel packages. The [complete project](https://github.com/eerolag/astraman) contains the application, tests, build scripts, dependency lock and third-party notices. The source link appears in the studio header and under Settings → General. Redistributors should point it to the corresponding source of their running version.
 
 ## Software
 

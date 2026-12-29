@@ -64,7 +64,7 @@ export async function post(path: 'chat' | 'live', body: unknown, signal: AbortSi
     if (data.error === 'proposal') throw new InvalidProposal()
     if (data.error === 'key')
       throw Error('OpenAI-avain puuttuu palvelimelta. Paikallinen soitto toimii edelleen.')
-    if (response.status === 401) throw Error('Palvelimen OpenAI-avain ei kelvannut.')
+    if (response.status === 401) throw Error('OpenAI-avain ei kelvannut. Tarkista avain asetuksista.')
     if (response.status === 403 || response.status === 404)
       throw Error('Tämä OpenAI-projekti ei saanut yhteyttä malliin. Tarkista käyttöoikeudet.')
     if (data.code === 'quota')

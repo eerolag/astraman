@@ -43,6 +43,20 @@ const studioConfig = (mode: string) =>
     envDir: false,
     plugins: [
       react(),
+      // A file-backed module worker has its own response CSP. The studio
+      // document itself never needs a connection to the OpenAI endpoints.
+      mode === 'web' && {
+        name: 'astraman-page-network',
+        transformIndexHtml() {
+          return [
+            {
+              tag: 'meta',
+              attrs: { 'http-equiv': 'Content-Security-Policy', content: "connect-src 'self'" },
+              injectTo: 'head-prepend' as const,
+            },
+          ]
+        },
+      },
       mode !== 'web' && {
         name: 'astraman-local',
         configureServer(server) {

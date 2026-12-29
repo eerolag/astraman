@@ -17,7 +17,7 @@ async function askKey() {
     console.log(
       'Astraman Link · ' +
         studioOrigin +
-        '\nNever paste a key into the studio. / Älä liitä avainta julkiseen studioon.',
+        '\nUse this terminal for the Link key. / Syötä Linkin avain tähän päätteeseen.',
     )
     stdout.write(
       'OpenAI project key (hidden, memory only) / OpenAI-avain (piilotettu, vain muistissa)\n> ',
@@ -135,7 +135,7 @@ async function start() {
     process.exit(1)
   })
   server.listen(5188, '127.0.0.1', () => {
-    console.log('Open Settings → OpenAI in the studio. / Avaa studiossa Asetukset → OpenAI.')
+    console.log('Open Settings → OpenAI → Astraman Link. / Avaa Asetukset → OpenAI → Astraman Link.')
     console.log('One-time code / Kertakoodi  ' + password)
     console.log(
       'Enter it only at ' +

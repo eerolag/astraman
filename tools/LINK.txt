@@ -8,7 +8,7 @@ ENGLISH
    Start.command on macOS and Start.cmd on Windows are optional launchers.
 3. Enter your own restricted OpenAI project key at the hidden terminal prompt.
    It stays in this process only. Neither the studio nor the project owner receives it.
-4. Open https://astraman.framian.workers.dev/ and choose Settings → OpenAI → This computer.
+4. Open https://astraman.framian.workers.dev/ and choose Settings → OpenAI → Astraman Link → This computer.
    Connect. Enter the one-time code only in the window at http://127.0.0.1:5188.
 5. Approve only the tab you opened. Charges apply to GPT chat, OpenAI voices and GPT-Live.
    Keep the terminal and permission window open. The grant lasts 30 minutes at most.
@@ -16,7 +16,7 @@ ENGLISH
 
 Use a separate project key. Review project limits, usage and model permissions at
 https://platform.openai.com/. Revoke a suspected exposed key immediately.
-Never paste an API key in Astraman chat, the public website or the code prompt.
+With Link, enter your API key only in the terminal. Use only the one-time code in the approval window.
 
 SUOMI
 
@@ -25,7 +25,7 @@ SUOMI
    Vaihtoehtoiset käynnistimet ovat Macin Start.command ja Windowsin Start.cmd.
 3. Syötä oma rajattu OpenAI-projektiavaimesi päätteen piilotettuun kyselyyn.
    Avain säilyy vain ohjelman muistissa. Studio ja sen ylläpitäjä eivät saa avainta.
-4. Avaa https://astraman.framian.workers.dev/ ja valitse Asetukset → OpenAI → Tämä kone.
+4. Avaa https://astraman.framian.workers.dev/ ja valitse Asetukset → OpenAI → Astraman Link → Tämä kone.
    Yhdistä. Syötä päätteen kertakoodi vain osoitteen http://127.0.0.1:5188 ikkunaan.
 5. Hyväksy vain itse avaamasi välilehti. GPT-chat, OpenAI-puhe ja GPT-Live ovat maksullisia.
    Jätä pääte ja lupaikkuna auki. Yhteys kestää enintään 30 minuuttia.
@@ -33,4 +33,4 @@ SUOMI
 
 Käytä erillistä projektiavainta. Tarkista käyttö, rajat ja oikeudet osoitteessa
 https://platform.openai.com/. Mitätöi vuotanut avain heti.
-Älä liitä avainta Astramanin chattiin, julkiselle sivulle tai kertakoodikenttään.
+Linkin kanssa avain syötetään vain päätteeseen. Kirjoita hyväksyntäikkunaan pelkkä kertakoodi.

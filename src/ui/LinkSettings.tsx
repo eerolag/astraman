@@ -1,3 +1,4 @@
+import { BrowserKey, ForgetKey } from './BrowserKey.tsx'
 import { useState, useSyncExternalStore } from 'react'
 import {
   ArrowSquareOut,
@@ -13,10 +14,17 @@ import { desktopOrigin, privateOrigin } from '../voice/link-protocol.ts'
 import { link } from '../voice/link.ts'
 import { session, useStudio } from './shared.tsx'
 
-export function LinkSettings({ go, close }: { go: (page: 'live' | 'mode') => void; close: () => void }) {
+export function LinkSettings({
+  go,
+  close,
+}: {
+  go: (page: 'live' | 'mode' | 'voice') => void
+  close: () => void
+}) {
   const t = session.t
   const { language, live, gpt } = useStudio()
-  const { status, origin, until, reason } = useSyncExternalStore(link.subscribe, link.snapshot)
+  const { status, origin, until, reason, browser } = useSyncExternalStore(link.subscribe, link.snapshot)
+  const [alternative, setAlternative] = useState(false)
   const [cloud, setCloud] = useState(false)
   const [host, setHost] = useState('')
   const [bad, setBad] = useState(false)
@@ -58,20 +66,41 @@ export function LinkSettings({ go, close }: { go: (page: 'live' | 'mode') => voi
           <Check weight="bold" />
           {t('Connected for this tab', 'Yhdistetty tähän välilehteen')}
         </p>
-        <p>
-          {origin === desktopOrigin ? t('This computer', 'Tämä kone') : origin} ·{' '}
-          {t('Until ', 'Voimassa klo ')}
-          {new Date(until!).toLocaleTimeString(language === 'fi' ? 'fi-FI' : 'en-GB', {
-            hour: '2-digit',
-            minute: '2-digit',
-          })}
-        </p>
-        <p>
-          {t(
-            'Keep your approval window open. API usage is billed to your OpenAI project.',
-            'Jätä hyväksyntäikkuna auki. API-käyttö veloitetaan OpenAI-projektiltasi.',
-          )}
-        </p>
+        {browser ? (
+          <p>
+            {browser === 'memory'
+              ? t(
+                  'Your key is in this tab only. Reload or disconnect to clear it.',
+                  'Avain on vain tässä välilehdessä. Uudelleenlataus tai yhteyden katkaisu poistaa sen.',
+                )
+              : t(
+                  'An encrypted copy is saved here. Reloading locks it.',
+                  'Salattu kopio on tallessa tässä selaimessa. Uudelleenlataus lukitsee avaimen.',
+                )}{' '}
+            {t(
+              'OpenAI checks your key and bills your project when you use a paid feature.',
+              'OpenAI tarkistaa avaimen ja laskuttaa projektiasi, kun käytät maksullista toimintoa.',
+            )}
+          </p>
+        ) : (
+          <>
+            {' '}
+            <p>
+              {origin === desktopOrigin ? t('This computer', 'Tämä kone') : origin} ·{' '}
+              {t('Until ', 'Voimassa klo ')}
+              {new Date(until!).toLocaleTimeString(language === 'fi' ? 'fi-FI' : 'en-GB', {
+                hour: '2-digit',
+                minute: '2-digit',
+              })}
+            </p>
+            <p>
+              {t(
+                'Keep your approval window open. API usage is billed to your OpenAI project.',
+                'Jätä hyväksyntäikkuna auki. API-käyttö veloitetaan OpenAI-projektiltasi.',
+              )}
+            </p>
+          </>
+        )}
         {live === 'off' && (
           <>
             <button
@@ -88,6 +117,9 @@ export function LinkSettings({ go, close }: { go: (page: 'live' | 'mode') => voi
             <button className="secondary full" onClick={() => go('live')}>
               {t('GPT-Live settings', 'GPT-Liven asetukset')}
             </button>
+            <button className="secondary full" onClick={() => go('voice')}>
+              {t('Narration and voices', 'Selostus ja puheäänet')}
+            </button>
             <button className="secondary full" onClick={() => go('mode')}>
               {t('Choose chat music model', 'Valitse chatin musiikkimalli')}
             </button>
@@ -96,9 +128,12 @@ export function LinkSettings({ go, close }: { go: (page: 'live' | 'mode') => voi
         <button className="secondary full linkOff" onClick={() => link.disconnect()}>
           <Plugs size={18} />
           {live === 'off'
-            ? t('Disconnect OpenAI', 'Katkaise OpenAI-yhteys')
+            ? browser === 'encrypted'
+              ? t('Lock key', 'Lukitse avain')
+              : t('Disconnect OpenAI', 'Katkaise OpenAI-yhteys')
             : t('End call and disconnect', 'Päätä puhelu ja katkaise yhteys')}
         </button>
+        {browser === 'encrypted' && <ForgetKey />}
       </div>
     )
   if (status === 'pairing')
@@ -132,8 +167,18 @@ export function LinkSettings({ go, close }: { go: (page: 'live' | 'mode') => voi
         </button>
       </div>
     )
+  if (!alternative)
+    return (
+      <>
+        <BrowserKey alternative={() => setAlternative(true)} />
+        {detail && <p role="status">{detail}</p>}
+      </>
+    )
   return (
     <div className="linkSettings">
+      <button className="backToKey" onClick={() => setAlternative(false)}>
+        {t('← Enter a key in this browser', '← Syötä avain tässä selaimessa')}
+      </button>
       <p>
         {t(
           'Use GPT chat, GPT-Live and OpenAI voices with your own paid project. Astraman Link keeps your key on a device or account you control.',

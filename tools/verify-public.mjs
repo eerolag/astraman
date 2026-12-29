@@ -18,7 +18,7 @@ const credentials = [
 const privatePath =
   /(^|\/)(?:\.env[^/]*|\.dev\.vars[^/]*|\.npmrc|\.git|\.cloudflare|\.wrangler|\.DS_Store|node_modules|output|[^/]*\.(?:pem|p12|pfx|key|local|log|sqlite3?))($|\/)/i
 const serverOnly =
-  /\/api\/(?:status|chat|live|voice|key)|api\.openai\.com|OPENAI_API_KEY|ASTRAMAN_OPENAI_KEY|ASTRAMAN_LINK_PASSWORD|\/@vite\/client|127\.0\.0\.1:5187/
+  /\/api\/(?:status|chat|live|voice|key)|OPENAI_API_KEY|ASTRAMAN_OPENAI_KEY|ASTRAMAN_LINK_PASSWORD|\/@vite\/client|127\.0\.0\.1:5187/
 function inspect(name, bytes, web) {
   assert(!privatePath.test(name), 'Private path in the release')
   const contents = bytes.toString('latin1')
@@ -35,6 +35,12 @@ function inspect(name, bytes, web) {
     )
     assert(!/(?:^|\/)_worker\.js$/.test(name), 'Unexpected server script')
     assert(!serverOnly.test(contents), 'Local API or development code in ' + name)
+    if (contents.includes('api.openai.com')) {
+      assert(
+        name === '_headers' || /^assets\/openai\.worker-[a-zA-Z0-9_-]+\.js$/.test(name),
+        'Unexpected API transport in ' + name,
+      )
+    }
     assert(bytes.length < 25 * 1024 * 1024, 'Oversize asset ' + name)
   }
 }
@@ -84,15 +90,37 @@ function inspectWeb() {
     assert(files.has(need), 'Missing asset ' + need)
   const headers = read('_headers').toString()
   assert(
-    headers.includes("connect-src 'self';") && !headers.includes("'unsafe-eval'"),
+    headers.includes(
+      "connect-src 'self' https://api.openai.com/v1/responses https://api.openai.com/v1/live/sessions https://api.openai.com/v1/realtime/client_secrets wss://api.openai.com/v1/realtime;",
+    ) && !headers.includes("'unsafe-eval'"),
     'Review network policy',
   )
   assert(read('index.html').includes('https://github.com/eerolag/astraman'), 'Missing source link')
   assert(
+    read('index.html')
+      .toString()
+      .replaceAll('&#39;', "'")
+      .includes(`http-equiv="Content-Security-Policy" content="connect-src 'self'"`),
+    'Missing studio network policy',
+  )
+  const browserWorkers = [...files].filter(
+    (file) => file.startsWith('assets/openai.worker-') && file.endsWith('.js'),
+  )
+  assert.equal(browserWorkers.length, 1)
+  const worker = read(browserWorkers[0]).toString()
+  for (const endpoint of [
+    'https://api.openai.com/v1/responses',
+    'https://api.openai.com/v1/live/sessions',
+    'https://api.openai.com/v1/realtime/client_secrets',
+    'wss://api.openai.com/v1/realtime',
+  ]) {
+    assert(worker.includes(endpoint), 'Missing direct API operation')
+  }
+  assert(
     [...files].some((file) => /^assets\/robot-.*\.wasm$/.test(file)),
     'Missing browser voice',
   )
-  // Only the separate desktop download may include server-side code.
+  // Inspect the separate desktop download, including all files inside the archive.
   const link = read('astraman-link.zip')
   const digest = createHash('sha256').update(link).digest('hex')
   assert.equal(read('astraman-link.sha256.txt').toString(), digest + '  astraman-link.zip\n')

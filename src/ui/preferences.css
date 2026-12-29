@@ -561,3 +561,151 @@ dialog:has(.settingsLayout) {
   padding-top: 10px;
   border-top: 1px solid #34343d;
 }
+
+.browserKey fieldset {
+  min-inline-size: 0;
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+.browserKey .keyLabel {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 0 0 7px;
+}
+.browserKey .keyLabel a {
+  font-size: 0.8rem;
+}
+.browserKey .keyLabel label {
+  margin: 0;
+  font-weight: 600;
+}
+.browserKey input[type='password'] {
+  height: 43px;
+  letter-spacing: 0.045em;
+}
+.browserKey input[type='password']::placeholder {
+  letter-spacing: normal;
+  color: #a6a4b2;
+}
+.browserKey .keyRemember {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 15px 0 0;
+  font-size: 0.848rem;
+  cursor: pointer;
+  line-height: 1.45;
+}
+.browserKey .keyRemember input {
+  flex: 0 0 auto;
+  accent-color: var(--accent);
+  width: 16px;
+  height: 16px;
+  margin: 0 2px 0 0;
+  padding: 0;
+}
+.keyRemember svg,
+.lockedKey svg {
+  flex-shrink: 0;
+  color: var(--accent);
+}
+.browserKey .keyHint,
+.browserKey .keyPrivacy {
+  font-size: 0.808rem;
+  color: #bdbcc9;
+  margin: 8px 0 6px;
+  line-height: 1.5;
+}
+.browserKey .keyPrivacy {
+  margin: 14px 0 17px;
+}
+.browserKey .lockedKey {
+  color: #ffd3b8;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-weight: 550;
+}
+.browserKey .passwordPair {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr));
+  gap: 12px;
+}
+.secretField label {
+  font-size: 0.83rem;
+}
+.browserKey .keyAlternative {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  color: #e7e5ee;
+  border-top: 1px solid #3b3b44;
+  padding: 14px 0 0;
+  text-align: left;
+  font-size: 0.895rem;
+}
+.keyAlternative small {
+  display: block;
+  color: #bdbcc9;
+  font-size: 0.81rem;
+  margin-top: 3px;
+  line-height: 1.4;
+}
+.linkSettings .forgetKey,
+.linkSettings .backToKey {
+  font-size: 0.844rem;
+  color: #ffb390;
+  margin: 14px auto 0;
+  min-height: 32px;
+  padding: 4px 5px;
+  gap: 6px;
+}
+.linkSettings .backToKey {
+  margin: 0 0 12px;
+  padding: 0;
+}
+.linkSettings .forgetPanel {
+  margin-top: 11px;
+  padding-top: 12px;
+  border-top: 1px solid #3a3a43;
+}
+.linkSettings .forgetPanel p {
+  font-size: 0.842rem;
+}
+.linkSettings .forgetPanel .buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.browserKey .keyAlternative:hover,
+.linkSettings .forgetKey:hover,
+.linkSettings .backToKey:hover {
+  color: #ffb791;
+  text-decoration: underline;
+}
+@media (max-width: 620px) {
+  .browserKey input[type='password'] {
+    font-size: 16px;
+  }
+  .browserKey .keyRemember svg {
+    display: none;
+  }
+}
+
+.linkSettings .keyAlternative,
+.linkSettings .forgetKey,
+.linkSettings .backToKey {
+  white-space: normal;
+  height: auto;
+  line-height: 1.45;
+  gap: 9px;
+}
+.linkSettings .keyAlternative svg {
+  flex-shrink: 0;
+}

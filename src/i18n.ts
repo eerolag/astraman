@@ -45,7 +45,7 @@ export function localError(message: string, lang: Language) {
     ],
     [/Musiikkimallin vastaus/, 'The music model stopped early. Try a shorter edit.'],
     [/OPENAI|OpenAI-avain puuttuu/, 'Add your OpenAI key in Settings or use Local mode.'],
-    [/OpenAI-avain ei kelvannut/, 'OpenAI did not accept the saved API key.'],
+    [/OpenAI-avain ei kelvannut/, 'OpenAI did not accept the key. Check it in Settings.'],
     [/OpenAI-projekti ei saanut/, 'Check whether your OpenAI project has access to this model.'],
     [/käyttöraja/, 'OpenAI quota reached. You can continue in Local mode.'],
     [/Liian monta/, 'Too many requests. Please try again in a moment.'],
