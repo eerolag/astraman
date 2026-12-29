@@ -33,6 +33,15 @@ export function localError(message: string, lang: Language) {
   const prefix = message.match(/^Rivi (\d+)\. /)
   const detail = prefix ? message.slice(prefix[0].length) : message
   const messages: [RegExp, string][] = [
+    [
+      /Musiikkimalli ei vastannut/,
+      'Music model unavailable. Keep playing or switch models before the next call.',
+    ],
+    [
+      /Soittimen tietoja ei/,
+      'GPT-Live could not sync the latest instrument changes. You can keep playing.',
+    ],
+    [/Musiikkimallin vastaus/, 'The music model stopped early. Try a shorter edit.'],
     [/OPENAI|OpenAI-avain puuttuu/, 'Add your OpenAI key in Settings or use Local mode.'],
     [/OpenAI-avain ei kelvannut/, 'OpenAI did not accept the saved API key.'],
     [/OpenAI-projekti ei saanut/, 'Check whether your OpenAI project has access to this model.'],

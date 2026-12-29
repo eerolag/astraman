@@ -14,13 +14,14 @@ import {
   Microphone,
 } from '@phosphor-icons/react'
 import { openAIVoices, voiceName } from '../voice/voices.ts'
+import { composerName, isComposer } from '../voice/composer.ts'
 import type { OpenAIVoice } from '../voice/voices.ts'
 import { session, IconButton, Range, useStudio } from './shared.tsx'
 
 export type ChangePage = (page: 'key' | 'live') => void
 
 export function ChatMode({ go, close }: { go: ChangePage; close?: () => void }) {
-  const { live, available, gpt, speaker, voice } = useStudio()
+  const { live, available, gpt, speaker, voice, liveComposer } = useStudio()
   const t = session.t
   if (browserEdition)
     return (
@@ -110,6 +111,7 @@ export function ChatMode({ go, close }: { go: ChangePage; close?: () => void }) 
         <span>
           GPT-Live
           <small>
+            {available && composerName(liveComposer) + ' · '}
             {live === 'off'
               ? t('Voice calls and dictation', 'Puhelut ja sanelu')
               : t('Call in progress', 'Puhelu käynnissä')}
@@ -118,11 +120,64 @@ export function ChatMode({ go, close }: { go: ChangePage; close?: () => void }) 
         {live !== 'off' ? <Check /> : <CaretRight />}
       </button>
       {!browserEdition && !available && <AddKey go={go} />}
+      {available && <ComposerSelect />}
       <p className="detail">
         {t(
           'GPT chat sends your score, playback state and up to ten recent messages to OpenAI.',
           'GPT-chat lähettää OpenAI:lle koodin, soittimen tilan ja enintään kymmenen uusinta viestiä.',
         )}
+      </p>
+    </div>
+  )
+}
+
+export function ComposerSelect({ call = false, onChange }: { call?: boolean; onChange?: () => void }) {
+  const { live, available, chatComposer, liveComposer, busy } = useStudio()
+  const t = session.t
+  const id = useId()
+  const selected = call ? liveComposer : chatComposer
+  const locked = call ? live !== 'off' : busy
+  return (
+    <div className="composerChoice">
+      <div className="voiceChooser">
+        <label htmlFor={id}>
+          {call
+            ? t('Live music model', 'Liven musiikkimalli')
+            : t('Chat music model', 'Chatin musiikkimalli')}
+        </label>
+        <div className="selectBox">
+          <select
+            id={id}
+            aria-describedby={id + '-terms'}
+            value={selected}
+            disabled={!available || locked}
+            onChange={(event) => {
+              const next = event.target.value
+              if (!isComposer(next)) return
+              session.composer(call ? 'liveComposer' : 'chatComposer', next)
+              onChange?.()
+            }}
+          >
+            <option value="astra">Astra 6.3</option>
+            <option value="luna">GPT-6 Luna</option>
+          </select>
+          <CaretDown size={13} weight="bold" />
+        </div>
+      </div>
+      <p className="detail" id={id + '-terms'}>
+        {call && t('GPT-Live speaks. ', 'GPT-Live puhuu. ')}
+        {selected === 'astra'
+          ? t(
+              'Astra 6.3 writes the music. Its standard text rates are 80× Luna’s.',
+              'Astra 6.3 säveltää. Sen perustason tekstihinnat ovat 80-kertaiset Lunaan verrattuna.',
+            )
+          : t('Luna writes the music at a lower cost.', 'Luna säveltää edullisemmin.')}{' '}
+        <a href="https://developers.openai.com/api/docs/pricing/" target="_blank" rel="noreferrer">
+          {t('Pricing', 'Hinnasto')}
+        </a>
+        {call &&
+          locked &&
+          t(' Change the model before your next call.', ' Voit vaihtaa mallia ennen seuraavaa puhelua.')}
       </p>
     </div>
   )

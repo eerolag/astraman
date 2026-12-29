@@ -316,6 +316,38 @@ dialog:has(.settingsLayout) {
   margin-left: auto;
   background: #301c13;
 }
+.composerChoice .voiceChooser {
+  margin: 0;
+  flex-wrap: wrap;
+}
+.composerChoice .selectBox {
+  min-width: 128px;
+}
+.modeOptions .composerChoice {
+  margin-top: 12px;
+  padding: 14px 0 6px;
+  border-top: 1px solid #3b3b44;
+}
+.settingsContent .composerChoice p.detail,
+.quickMenu .composerChoice p.detail,
+.settingsContent .listenChoice p.detail {
+  margin: 7px 0 0;
+  padding: 0;
+  border: none;
+}
+.listenChoice .settingsToggle {
+  margin-top: 14px;
+  padding-top: 14px;
+  white-space: normal;
+  text-align: left;
+}
+.listenChoice .settingsToggle span {
+  flex: none;
+}
+.listenChoice {
+  padding-bottom: 14px;
+  border-bottom: 1px solid #35353d;
+}
 @media (max-width: 760px) {
   .settingsLayout {
     grid-template-columns: 195px minmax(0, 1fr);

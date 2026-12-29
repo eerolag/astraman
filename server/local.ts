@@ -1,4 +1,4 @@
-import { localKey as key, storeKey } from './key.ts'
+import { localKey as key, localComposer, storeKey } from './key.ts'
 import { mkdtemp, readFile, rm } from 'node:fs/promises'
 import { join } from 'node:path'
 import { tmpdir } from 'node:os'
@@ -75,7 +75,12 @@ export function localApi() {
     )
       return reply(403, { error: 'local' })
     if (path === '/api/status' && req.method === 'GET')
-      return reply(200, { gpt: !!key(), speech: canSay, managed: !!process.env.OPENAI_API_KEY?.trim() })
+      return reply(200, {
+        gpt: !!key(),
+        speech: canSay,
+        managed: !!process.env.OPENAI_API_KEY?.trim(),
+        composer: localComposer(),
+      })
     if (
       req.method !== 'POST' ||
       req.headers.origin !== 'http://' + host ||

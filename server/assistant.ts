@@ -11,6 +11,7 @@ import {
   variationReply,
 } from '../src/voice/schema.ts'
 import { openAIVoices } from '../src/voice/voices.ts'
+import { composers, type Composer } from '../src/voice/composer.ts'
 import { soundGuide } from '../src/music/instruments.ts'
 import {
   traits,
@@ -22,7 +23,15 @@ import {
 } from '../src/music/traits.ts'
 import { tracks } from '../src/music/score.ts'
 
-const model = 'gpt-6-luna'
+// Keep the conversational audio model independent of the score writer.
+// Old clients omit the choice. Never upgrade their billing tier silently.
+const musicModels = {
+  luna: 'gpt-6-luna',
+  astra: 'gpt-6.3-astra',
+} as const satisfies Record<Composer, string>
+const composer = z.enum(composers).optional()
+const audioGuide =
+  ' The caller opted in to sending recent microphone audio. For their own tapped rhythm, humming or beatboxing, use the audio alongside the request to infer timing, accents and contour. Adapt it to a playable original part at the current tempo unless asked to change tempo. Do not copy protected music. The clip is not a feed of the studio mix. If the example is unclear, ask the caller to repeat it instead of inventing what you heard.'
 const perform = zodResponsesFunction({
   name: 'perform',
   parameters: performance,
@@ -71,18 +80,24 @@ export const stateSchema = z.object({
 })
 export const chatSchema = z.object({
   state: stateSchema,
+  composer,
   messages: z
     .array(z.object({ role: z.enum(['user', 'assistant']), content: z.string().min(1).max(1000) }))
     .min(1)
     .max(12),
 })
-export const liveSchema = z.object({
-  state: stateSchema,
-  voice: z.enum(openAIVoices).optional(),
-  sdp: z.string().min(10).max(48000).startsWith('v=0'),
-})
+export const liveSchema = z
+  .object({
+    state: stateSchema,
+    composer,
+    includeInputAudio: z.boolean().optional(),
+    voice: z.enum(openAIVoices).optional(),
+    sdp: z.string().min(10).max(48000).startsWith('v=0'),
+  })
+  .refine((data) => !data.includeInputAudio || data.composer === 'astra')
 
 export function liveRequest(data: z.infer<typeof liveSchema>): LiveCreateParams {
+  const withAudio = data.composer === 'astra' && data.includeInputAudio === true
   return {
     transport: { type: 'webrtc', sdp: data.sdp },
     session: {
@@ -92,6 +107,9 @@ export function liveRequest(data: z.infer<typeof liveSchema>): LiveCreateParams 
       speech_eagerness: 'low',
       instructions:
         `You are Astraman, an AI live musician named after GPT Astra. Speak briefly and calmly. Give the beat room. Only discuss music. Do not sing or imitate songs or lyrics. Always delegate changes and questions about the instrument, including arrangements, narration and vocoder, to the backend musician. Do not announce success until the tool confirms a result. Describe the audible change in one sentence. Never read code or tool calls aloud. You cannot hear the music. You receive its current state from the app. A short hello is enough at first.` +
+        (withAudio
+          ? ' If the caller wants to demonstrate an original rhythm or hum a phrase, wait for the full example and then delegate it with their request. The backend can use the end of the latest microphone turn. It does not get the instrument output.'
+          : '') +
         language(data.state),
       input: [
         {
@@ -116,10 +134,12 @@ export function liveRequest(data: z.infer<typeof liveSchema>): LiveCreateParams 
         type: 'responses',
         acknowledgement_delay_ms: 700,
         responses: {
-          model,
+          model: musicModels[data.composer ?? 'luna'],
+          include_input_audio: withAudio,
           instructions:
             musician +
             language(data.state) +
+            (withAudio ? audioGuide : '') +
             ' When a perform result is available, tell the speaker what was confirmed and do not call it again for the same request.',
           tools: [perform],
           tool_choice: 'auto',
@@ -135,7 +155,7 @@ export async function chat(api: OpenAI, data: z.infer<typeof chatSchema>) {
   const last = data.messages.at(-1)
   const surprise = last?.role === 'user' && isSurprise(last.content)
   const answer = await api.responses.create({
-    model,
+    model: musicModels[data.composer ?? 'luna'],
     store: false,
     instructions:
       musician +

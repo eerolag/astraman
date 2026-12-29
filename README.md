@@ -8,7 +8,7 @@ Start with one bar, ask for a bass line and build a whole arrangement. Astraman 
 
 The **web studio** runs the built-in musician and robot voice in your browser. Try “add bass”, “32 bars of deep house” and “more texture”. No account or API key is needed. Imported audio, edits, history and recordings stay in browser storage for this site. Optional dictation may use your browser provider’s speech service. The browser requests the app and its instruments from Cloudflare.
 
-The **local app** adds optional GPT chat, voice calls and paid narration with your own OpenAI account. The name is a nod to GPT Astra. The model used for musical edits in GPT mode is configured in [server/assistant.ts](server/assistant.ts).
+The **local app** adds optional GPT chat, voice calls and paid narration with your own OpenAI account. The name is a nod to GPT Astra. Choose Astra 6.3 or GPT-6 Luna for the music independently in [chat and calls](#choose-the-music-model).
 
 ## Listen
 
@@ -62,6 +62,8 @@ Avaa **Settings → General → Suomi**. Kokeile ”vaihda soundeja”, ”lisä
 - **Vie WAV** tekee koko sovituksesta tai kahdeksan tahdin loopista erillisen musiikkitiedoston ilman puhetta.
 - **Selostus** avaa puheäänen, tehosteet, esikuuntelun ja oman voimakkuussäätimen suoraan chatissa. **Puhe** kytkee selostuksen päälle. **Kaiku** toistaa puhetta tahdissa ja **Vocoder** seuraa tavuja syntikalla. Kokeile ”laula yö vaihtuu valoon”. Paikallinen roboääni toimii ilman API-kuluja. OpenAI-äänillä näytteen ja selostuksen teksti lähetetään maksulliseen APIin myös paikallistilassa. Saman äänen näyte samalla kielellä säilyy välilehden muistissa sivun lataamiseen asti.
 - **Omalla koneella** valinta **Asetukset → OpenAI API -avain** näyttää avaimen tilan ja antaa lisätä tai vaihtaa oman OpenAI-avaimen. Valitse Astramanin nimen alta **Paikallinen → GPT-chat** vapaata keskustelua varten. **Yllätä minut** pyytää uutta muunnelmaa. Voit pyytää pidempää sovitusta erikseen. **Puhu** avaa GPT-Liven asetukset. Valitse puheluääni ennen yhteyden avaamista. Sekä GPT-chat että GPT-Live käyttävät maksullista APIa.
+- **Asetukset → Keskustelutila → Chatin musiikkimalli** vaihtaa tekstichatin säveltäjän. **Asetukset → GPT-Live ja sanelu → Liven musiikkimalli** valitsee puhelun säveltäjän ennen soittoa. Valittavissa ovat Astra 6.3 ja edullisempi GPT-6 Luna. Puheäänellä ja säveltäjällä on omat valintansa. Myös puhelun aikana kirjoitetut vapaat toiveet menevät Livelle.
+- **Hyräily ja taputus tähän puheluun** on Astran erillinen lisävalinta. Kun otat sen käyttöön, Astra saa sille ohjatun pyynnön mukana enintään 15 sekuntia viimeisimmän puheenvuorosi lopusta. Kokeile esimerkiksi ”Tee tästä bassorytmi” ja taputa oma rytmi saman puheenvuoron aikana. Asetus palautuu pois päältä puhelun jälkeen. Ääni ja mallin käyttö maksavat erikseen.
 
 ## Arrange a piece
 
@@ -192,7 +194,25 @@ OpenAI narration is optional and billable even in Local mode. The server sends o
 
 **Settings → OpenAI API key** accepts only an OpenAI key. This saves to the local server's ignored `.env.local` file with owner-only permissions. Existing keys are never sent back to the browser. Replacing a key requires an explicit checkbox and save. The settings form checks syntax. The service checks account access on use. You can also configure `OPENAI_API_KEY` in the server environment, in which case that value takes precedence and editing is disabled. The API server is designed for local personal use. Keep it bound to loopback. Never put a secret in chat, the live score or a client environment variable.
 
-**Local → GPT chat** sends the current score, player state and up to ten recent messages to OpenAI using `gpt-6-luna`. The model can propose track, instrument, sample, effect, tempo and arrangement changes. Astraman validates them before they play. If a proposal fails, supported requests and **Surprise me** can fall back to a local edit without a second paid chat call. Ambiguous changes leave the current music intact. Use a longer request to ask for a complete arrangement. Choose the [GPT-Live voice](https://developers.openai.com/api/reference/resources/live/methods/create/) separately before each call. The default is Cedar. **Talk → Start GPT-Live** requests microphone permission and establishes a WebRTC call with `gpt-live-1.2`. During a call OpenAI receives mic audio, typed requests and instrument state. The music output is not routed to the model. Wear headphones to reduce spill. Select **End** to hang up. Choosing a text mode also hangs up. Stopping music alone does not close the mic. Calls are capped locally at five minutes. Voice usage and the delegated model are billed separately. Review [pricing](https://developers.openai.com/api/docs/pricing) and [WebRTC initialization](https://developers.openai.com/api/docs/guides/voice-webrtc).
+### Choose the music model
+
+| In Settings | What it controls |
+| --- | --- |
+| Chat mode → Chat music model | The model that handles free-form GPT chat outside calls. |
+| GPT-Live and dictation → Live music model | The model that handles musical tasks during your next call. |
+| GPT-Live and dictation → GPT-Live voice | The voice you hear. Changing the music model leaves this alone. |
+
+Choose [Astra 6.3](https://developers.openai.com/api/docs/models/gpt-6.3-astra) or [GPT-6 Luna](https://developers.openai.com/api/docs/models/gpt-6-luna). The browser remembers each choice separately. A fresh install uses Luna. To make Astra the initial choice for both modes on your own computer, put `ASTRAMAN_COMPOSER=astra` in the ignored file `.env.music.local` at the project root and reload. Saved dropdown choices take priority. The key stays in the separate local key file.
+
+The [local server](server/assistant.ts) accepts only the aliases `astra` and `luna` and maps them to `gpt-6.3-astra` and `gpt-6-luna`. Both use low reasoning effort and the same validated score tool. Astra has higher token costs. Check [current rates](https://developers.openai.com/api/docs/pricing/) before switching. Local shortcuts, mixer controls and transport actions keep working locally.
+
+**Local → GPT chat** sends the current score, player state and up to ten recent messages to the selected model. The model can propose track, instrument, sample, effect, tempo and arrangement changes. Astraman validates them before they play. If a proposal fails, supported requests and **Surprise me** can fall back to a local edit without a second paid chat call. Ambiguous changes leave the current music intact. Use a longer request to ask for a complete arrangement.
+
+**Voice calls** use [GPT-Live delegation](https://developers.openai.com/api/docs/guides/live-delegation). GPT-Live handles conversation and sends musical requests to the selected Live music model. The same call handles typed messages during a conversation. A progress indicator follows delegation events. Change the Live music model between calls.
+
+With Astra, **Humming and taps for this call** optionally adds up to 15 seconds of the latest microphone turn to each delegated request, including requests unrelated to humming. This may incur extra audio charges. This option starts off for each call. If you enable it, try saying “Turn this into a bass rhythm” and tap your own example in the same turn. The app does not stream the music bus to Astra.
+
+Choose the [GPT-Live voice](https://developers.openai.com/api/reference/resources/live/methods/create/) separately before each call. The default is Cedar. **Talk → Start GPT-Live** requests microphone permission and establishes a WebRTC call with `gpt-live-1.2`. During a call OpenAI receives mic audio, typed requests and instrument state. The music output is not routed to the model. Wear headphones to reduce spill. Select **End** to hang up. Choosing a text mode also hangs up. Stopping music alone does not close the mic. Calls are capped locally at five minutes. Voice usage and the delegated model are billed separately. Review [pricing](https://developers.openai.com/api/docs/pricing) and [WebRTC initialization](https://developers.openai.com/api/docs/guides/voice-webrtc).
 
 ## Live code
 

@@ -17,7 +17,7 @@ import { session, useStudio, Modal } from './shared.tsx'
 import type { Panel } from './shared.tsx'
 import { Editor } from './Score.tsx'
 import { KeySettings } from './KeySettings.tsx'
-import { ChatMode, Narration, VoiceSelect, VoiceVolume } from './Preferences.tsx'
+import { ChatMode, ComposerSelect, Narration, VoiceSelect, VoiceVolume } from './Preferences.tsx'
 import type { ChangePage } from './Preferences.tsx'
 
 type Recognizer = {
@@ -33,7 +33,8 @@ type Dictation = new () => Recognizer
 
 function VoiceChat({ close, open }: { close: () => void; open: ChangePage }) {
   const t = session.t
-  const { live, available } = useStudio()
+  const { live, available, liveComposer, liveAudio } = useStudio()
+  const [sendAudio, setSendAudio] = useState(false)
   const scope = window as unknown as {
     SpeechRecognition?: Dictation
     webkitSpeechRecognition?: Dictation
@@ -74,6 +75,28 @@ function VoiceChat({ close, open }: { close: () => void; open: ChangePage }) {
     <>
       {!browserEdition && (
         <>
+          <ComposerSelect call onChange={() => setSendAudio(false)} />
+          {liveComposer === 'astra' && available && (
+            <div className="listenChoice">
+              <button
+                className="settingsToggle"
+                role="switch"
+                aria-checked={live === 'off' ? sendAudio : liveAudio}
+                aria-describedby="micExample"
+                disabled={live !== 'off'}
+                onClick={() => setSendAudio(!sendAudio)}
+              >
+                {t('Humming and taps for this call', 'Hyräily ja taputus tähän puheluun')}
+                <span />
+              </button>
+              <p className="detail" id="micExample">
+                {t(
+                  'With each delegated request, Astra also gets up to 15 seconds of your latest mic audio. Audio fees apply. The studio mix stays here.',
+                  'Astra saa kunkin sille ohjatun pyynnön mukana myös enintään 15 sekuntia viimeisimmän puheenvuorosi äänestä. Äänestä veloitetaan erikseen. Studion miksaus pysyy selaimessa.',
+                )}
+              </p>
+            </div>
+          )}
           <VoiceSelect call />
           <VoiceVolume />
           <p>
@@ -84,12 +107,9 @@ function VoiceChat({ close, open }: { close: () => void; open: ChangePage }) {
           </p>
           <p>
             {t(
-              'Calls last up to five minutes. Audio costs $0.05/min plus the model fee.',
-              'Puhelu kestää enintään viisi minuuttia. Ääni maksaa 0,05 USD/min ja taustamallista veloitetaan erikseen.',
-            )}{' '}
-            <a href="https://developers.openai.com/api/docs/pricing" target="_blank" rel="noreferrer">
-              {t('Pricing', 'Hinnasto')} <ArrowSquareOut />
-            </a>
+              'Calls last up to five minutes. Active audio costs $0.05/min plus the music model fee.',
+              'Puhelu kestää enintään viisi minuuttia. Aktiivinen puhelu maksaa 0,05 USD/min ja musiikkimallista veloitetaan erikseen.',
+            )}
           </p>
           {live === 'off' ? (
             <>
@@ -112,7 +132,7 @@ function VoiceChat({ close, open }: { close: () => void; open: ChangePage }) {
                 className="primary full"
                 disabled={!available || !!rec}
                 onClick={() => {
-                  session.connect()
+                  session.connect(sendAudio)
                   close()
                 }}
               >

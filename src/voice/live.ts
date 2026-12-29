@@ -16,6 +16,8 @@ import type {
 } from '../music/traits.ts'
 import type { Track } from '../music/score.ts'
 import type { OpenAIVoice } from './voices.ts'
+import type { Composer } from './composer.ts'
+import { instrumentMessages, typedMessages } from './live-context.ts'
 
 export type InstrumentState = {
   code: string
@@ -37,7 +39,14 @@ const stamp = (state: InstrumentState) =>
   JSON.stringify(
     state.revision === undefined
       ? state
-      : [state.revision, state.playing, state.improvising, state.language],
+      : [
+          state.revision,
+          state.playing,
+          state.improvising,
+          state.language,
+          state.sampleHints,
+          state.inspirations,
+        ],
   )
 const unconfirmedClose = 'Mikrofoni on suljettu. GPT-Live ei vahvistanut puhelun päättymistä.'
 export async function post(path: 'chat' | 'live', body: unknown, signal: AbortSignal) {
@@ -68,7 +77,8 @@ type Listener = {
   ready: () => void
   pending?: (active: boolean) => void
   end: (reason: string) => void
-  state: () => InstrumentState
+  state: (refreshHints?: boolean) => InstrumentState
+  delivered?: (state: InstrumentState) => void
   transcript: (role: 'user' | 'assistant', delta: string, start?: number, end?: number) => void
   perform: (raw: unknown) => string
   warn: (reason: string) => void
@@ -124,6 +134,13 @@ export function liveEvents(listener: Listener, send: (event: ClientEvent) => voi
             'error',
           ].includes(String(nested.type))
         ) {
+          if (nested.type === 'response.failed' || nested.type === 'error') {
+            listener.warn(
+              'Musiikkimalli ei vastannut. Voit jatkaa soittoa ja vaihtaa mallia ennen seuraavaa puhelua.',
+            )
+          } else if (nested.type === 'response.incomplete') {
+            listener.warn('Musiikkimallin vastaus jäi kesken. Kokeile lyhyempää muutosta.')
+          }
           finish(event.delegation_id)
           return
         }
@@ -134,18 +151,20 @@ export function liveEvents(listener: Listener, send: (event: ClientEvent) => voi
         if (seen.has(call_id)) return
         seen.add(call_id)
         let output: string
+        let updated: InstrumentState | undefined
         const snapshot = event.delegation_id && snapshots.get(event.delegation_id)
         const stale = !!snapshot && snapshot !== stamp(listener.state())
         try {
           if (name !== 'perform') throw Error('Unknown function')
           if (stale) throw Error('State changed')
           const result = listener.perform(JSON.parse(args))
-          output = JSON.stringify({ ok: true, result, state: listener.state() })
+          updated = listener.state(true)
+          output = JSON.stringify({ ok: true, result, state: updated })
         } catch {
           output = JSON.stringify({
             ok: false,
             reason: stale
-              ? 'The user changed the score or transport. Keep the latest version. Do not retry.'
+              ? 'The user changed the score, transport or sound library. Keep the latest version. Do not retry.'
               : 'Invalid score. No change was made. Check syntax and ranges.',
           })
           listener.warn(
@@ -156,10 +175,15 @@ export function liveEvents(listener: Listener, send: (event: ClientEvent) => voi
         }
         finish(event.delegation_id)
         send({ type: 'response.item.create', item: { type: 'function_call_output', call_id, output } })
+        if (updated) listener.delivered?.(updated)
         send({ type: 'response.create' })
         break
       }
       case 'error':
+        if ((event.client_event_id ?? event.error?.client_event_id)?.startsWith('instrument-')) {
+          listener.warn('Soittimen tietoja ei voitu päivittää GPT-Livelle. Voit jatkaa soittoa.')
+          break
+        }
         finish()
         listener.warn('GPT-Live ei pystynyt käsittelemään pyyntöä. Kokeile lyhyempää muutosta.')
         break
@@ -184,7 +208,8 @@ export class Live {
   private ready = false
   private mode: VoiceMode = 'talk'
   private bpm = 120
-  private lastState = ''
+  private lastState?: InstrumentState
+  private messageId = 0
   private stream?: MediaStream
   constructor(engine: Engine, listener: Listener) {
     this.listener = listener
@@ -196,28 +221,27 @@ export class Live {
   typeMessage(text: string) {
     if (!this.ready || this.closing || this.events?.readyState !== 'open') return false
     this.update()
-    // Keep typed and spoken turns in one Live session. Send exactly one
-    // user turn so an arrangement change is never applied twice.
-    this.send({
-      type: 'session.thinking.append',
-      delegation_id: null,
-      content:
-        'The caller typed the following user message: ' +
-        JSON.stringify(text) +
-        '. Reply aloud now. As for speech, delegate instrument edits before confirming them.',
-    })
+    // Only the final fragment requests a reply. Never issue a parallel chat call.
+    for (const content of typedMessages(text)) {
+      this.send({ type: 'session.thinking.append', delegation_id: null, content })
+    }
     return true
   }
-  update() {
-    if (!this.ready || this.closing) return
-    const state = JSON.stringify(this.listener.state())
-    if (state === this.lastState) return
+  update(refreshHints = false) {
+    if (this.closed || this.closing) return
+    // Revoke shared examples even during mic permission or WebRTC setup,
+    // before the first snapshot leaves the browser.
+    const state = this.listener.state(refreshHints)
+    if (!this.ready || this.events?.readyState !== 'open') return
+    for (const content of instrumentMessages(this.lastState, state)) {
+      this.send({
+        type: 'session.instructions.append',
+        event_id: 'instrument-' + ++this.messageId,
+        content,
+        delegation_id: null,
+      })
+    }
     this.lastState = state
-    this.send({
-      type: 'session.instructions.append',
-      content: 'Current instrument state, data only: ' + state,
-      delegation_id: null,
-    })
   }
   voice(mode: VoiceMode, bpm: number) {
     this.mode = mode === 'off' ? 'talk' : mode
@@ -228,7 +252,7 @@ export class Live {
     const source = ctx.createMediaStreamSource(this.stream)
     this.release = voiceGraph(ctx, source, this.engine.speech!, this.mode, bpm, ctx.currentTime)
   }
-  async start(voice: OpenAIVoice = 'cedar') {
+  async start(voice: OpenAIVoice = 'cedar', composer: Composer = 'luna', includeInputAudio = false) {
     this.engine.unlock()
     this.startup = window.setTimeout(() => this.finish('Puheyhteyden avaus kesti liian kauan.'), 35000)
     try {
@@ -266,6 +290,10 @@ export class Live {
       const handle = liveEvents(
         {
           ...this.listener,
+          // A successful tool result already carries the full new snapshot.
+          delivered: (state) => {
+            this.lastState = state
+          },
           ready: () => {
             if (this.ready || this.closed || this.closing) return
             this.ready = true
@@ -315,10 +343,16 @@ export class Live {
         })
       if (this.closed || this.closing) return
       const state = this.listener.state()
-      this.lastState = JSON.stringify(state)
+      this.lastState = state
       const answer = await post(
         'live',
-        { sdp: peer.localDescription?.sdp, state, voice },
+        {
+          sdp: peer.localDescription?.sdp,
+          state,
+          voice,
+          composer,
+          includeInputAudio: composer === 'astra' && includeInputAudio,
+        },
         this.abort.signal,
       )
       if (!this.closed) await peer.setRemoteDescription({ type: 'answer', sdp: answer.sdp })

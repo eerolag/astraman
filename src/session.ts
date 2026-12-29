@@ -44,6 +44,7 @@ import { sectionAt, namedSection } from './music/form.ts'
 import type { VoiceMode, Change } from './music/jam.ts'
 import { Narrator } from './voice/sound.ts'
 import { preferredAudio } from './voice/voices.ts'
+import { isComposer, preferredComposer, type ComposerRoute, type Composer } from './voice/composer.ts'
 import type { OpenAIVoice, Speaker } from './voice/voices.ts'
 import { Live, post } from './voice/live.ts'
 import { readProposal } from './voice/contract.ts'
@@ -81,6 +82,10 @@ type State = {
   voice: VoiceMode
   speaker: Speaker
   callVoice: OpenAIVoice
+  liveComposer: Composer
+  chatComposer: Composer
+  liveAudio: boolean
+  liveEditing: boolean
   speechVolume: number
   previewing: boolean
   gpt: boolean
@@ -111,6 +116,10 @@ function initial(language: Language, song: Song): State {
     automatic: false,
     voice: 'off',
     ...preferredAudio(),
+    chatComposer: 'luna',
+    liveComposer: 'luna',
+    liveAudio: false,
+    liveEditing: false,
     previewing: false,
     gpt: false,
     available: false,
@@ -153,6 +162,13 @@ export class Session {
   private revision = 0
   private restore?: { song: Song; bar: number }
   private currentLive?: Live
+  private readonly chosen: Partial<Record<ComposerRoute, Composer>> = browserEdition
+    ? {}
+    : {
+        chatComposer: preferredComposer('chatComposer'),
+        liveComposer: preferredComposer('liveComposer'),
+      }
+  private liveIndicator = 0
   private liveWaitingUntil = 0
   private request?: AbortController
   private clearNotice = 0
@@ -261,7 +277,14 @@ export class Session {
     if (browserEdition) return
     try {
       const data = await (await fetch('/api/status', { cache: 'no-store' })).json()
-      this.update({ available: !!data.gpt, managed: !!data.managed })
+      const base = isComposer(data.composer) ? data.composer : 'luna'
+      this.update({
+        available: !!data.gpt,
+        managed: !!data.managed,
+        chatComposer: this.state.busy ? this.state.chatComposer : (this.chosen.chatComposer ?? base),
+        liveComposer:
+          this.state.live !== 'off' ? this.state.liveComposer : (this.chosen.liveComposer ?? base),
+      })
     } catch {
       this.update({ available: false })
     }
@@ -312,6 +335,17 @@ export class Session {
     if (this.state.live !== 'off') return
     this.update({ callVoice: value }, false)
     this.rememberAudio('callVoice')
+  }
+  composer(route: ComposerRoute, value: Composer) {
+    if (browserEdition || !isComposer(value) || !this.state.available) return
+    if (route === 'liveComposer' ? this.state.live !== 'off' : this.state.busy) return
+    this.chosen[route] = value
+    this.update({ [route]: value }, false)
+    try {
+      localStorage.setItem('astraman.' + route, value)
+    } catch {
+      // The in-memory choice is kept through status refreshes and new jams.
+    }
   }
   private version(): Version {
     const { plan, title, song, style } = this.state
@@ -383,7 +417,7 @@ export class Session {
       /* Keep the in-memory versions */
     }
     this.update({ entries: this.library.entries }, false)
-    this.currentLive?.update()
+    this.currentLive?.update(true)
   }
   star(id: string, on: boolean) {
     const saved = this.library.star(id, on)
@@ -391,7 +425,7 @@ export class Session {
     this.lastFader = ''
     this.exampleTurn = 0
     this.update({ entries: this.library.entries }, false)
-    this.currentLive?.update()
+    this.currentLive?.update(true)
     if (this.library.failed)
       this.notify(this.t('Star saved in this tab only.', 'Tähtivalinta säilyy vain tällä välilehdellä.'))
   }
@@ -594,7 +628,7 @@ export class Session {
     if (this.state.playing) this.holdEditedEnd()
   }
   bankChanged() {
-    this.currentLive?.update()
+    this.currentLive?.update(true)
   }
   rename(id: string, name: string) {
     this.library.name(id, name)
@@ -611,7 +645,7 @@ export class Session {
       },
       false,
     )
-    this.currentLive?.update()
+    this.currentLive?.update(true)
   }
   recall(entry: Entry) {
     try {
@@ -669,6 +703,8 @@ export class Session {
       speechVolume,
       speaker,
       callVoice,
+      liveComposer,
+      chatComposer,
     } = this.state
     this.beat = nextBeat(this.beat)
     this.opening = starter(this.beat)
@@ -687,6 +723,8 @@ export class Session {
       speechVolume,
       speaker,
       callVoice,
+      liveComposer,
+      chatComposer,
     })
   }
   play(from?: number, loaded = false): void | Promise<void> {
@@ -1038,8 +1076,8 @@ export class Session {
       this.say(change.sections ? change.reply.split(' → ')[0].split('. ')[0] : change.reply)
     return change.reply
   }
-  private instrument = () => {
-    const { song, playing, automatic, language, plan, step, repeat } = this.state
+  private instrumentHints() {
+    const { song } = this.state
     const inspirations = relevantExamples(this.state.entries, song)
     const last = this.state.messages.at(-1)
     const prompt = last?.role === 'user' ? last.content : ''
@@ -1068,10 +1106,7 @@ export class Session {
           this.turn + this.exampleTurn + this.state.messages.length,
         ))
       : undefined
-    const safe = copy(song)
-    for (const id of tracks) delete safe.parts[id].sample
     return {
-      code: codeOf(safe, language, 'plain'),
       scoreIdeas: match ? [scoreHint(match.score)] : [],
       libraryIdeas: refs.flatMap((r) => (r.idea && !r.score ? [r.idea] : [])),
       textures: refs.flatMap((r) => {
@@ -1081,9 +1116,18 @@ export class Session {
       }),
       profiles,
       sampleHints: hints,
-      sampled: tracks.filter((id) => sampleInfo(song.parts[id].sample)),
       inspirations,
       soundHints: this.musician.hints(song, inStyle(prompt, this.state.style), inspirations),
+    }
+  }
+  private instrument(hints = this.instrumentHints()) {
+    const { song, playing, automatic, language, plan, step, repeat } = this.state
+    const safe = copy(song)
+    for (const id of tracks) delete safe.parts[id].sample
+    return {
+      code: codeOf(safe, language, 'plain'),
+      ...hints,
+      sampled: tracks.filter((id) => sampleInfo(song.parts[id].sample)),
       playing,
       improvising: automatic,
       language,
@@ -1410,6 +1454,13 @@ export class Session {
       return
     }
     this.engine.unlock()
+    const instant = /^(seis|stop|pysäytä|kumoa|undo)[.!]?$/i.test(text)
+    if (!instant && (this.state.live === 'starting' || this.state.live === 'closing')) {
+      this.notify(
+        this.t('Wait for the call to connect or end.', 'Odota, että puhelu yhdistyy tai päättyy.'),
+      )
+      return
+    }
     const score = scoreRequest(
       this.scorePool(),
       this.state.song,
@@ -1418,7 +1469,7 @@ export class Session {
       roleIn(text),
       this.priorScore(),
     )
-    this.addMessage('user', text, !!score)
+    this.addMessage('user', text, !!score || this.state.live !== 'off')
     if (score) {
       this.useScore(score.ref, score.mode, score.role, score.bars, score.focus)
       return
@@ -1465,8 +1516,16 @@ export class Session {
       this.apply(duck)
       return
     }
-    const instant = /^(seis|stop|pysäytä|kumoa|undo)[.!]?$/i.test(text)
-    if (!instant && this.state.live === 'on' && this.currentLive?.typeMessage(text)) return
+    if (!instant && this.state.live === 'on') {
+      // Text within a call belongs to the selected Live musician. A data channel
+      // closing here must never redirect it to a separately billed chat model.
+      if (!this.currentLive?.typeMessage(text)) {
+        this.notify(
+          this.t('Message not sent. Check the call.', 'Viestiä ei lähetetty. Tarkista puheyhteys.'),
+        )
+      }
+      return
+    }
     const before = this.state.song
     if (browserEdition || !this.state.gpt || instant) {
       try {
@@ -1499,6 +1558,7 @@ export class Session {
         'chat',
         {
           state,
+          composer: this.state.chatComposer,
           messages: this.state.messages
             .filter((m) => !m.local)
             .slice(-10)
@@ -1571,23 +1631,36 @@ export class Session {
       }
     }
   }
-  connect() {
+  connect(includeInputAudio = false) {
     if (browserEdition || this.currentLive || !this.state.available) return
     this.cancelChat()
     this.spokenTurns = {}
     this.narrator.stop()
-    this.update({ live: 'starting' })
+    const { liveComposer, callVoice } = this.state
+    const liveAudio = liveComposer === 'astra' && includeInputAudio === true
+    this.update({ live: 'starting', liveAudio, liveEditing: false })
+    // Keep sample slots stable while a delegation is in flight. Transport
+    // changes and partial transcripts do not require new recommendations.
+    let hints = this.instrumentHints()
     const live = (this.currentLive = new Live(this.engine, {
-      state: this.instrument,
+      state: (refreshHints) => {
+        if (refreshHints) hints = this.instrumentHints()
+        return this.instrument(hints)
+      },
       ready: () => this.update({ live: 'on' }),
       // Lost events must never leave a finite piece repeating indefinitely.
       pending: (active) => {
         this.liveWaitingUntil = active && this.state.playing ? performance.now() + 20000 : 0
+        clearTimeout(this.liveIndicator)
+        this.update({ liveEditing: active }, false)
+        if (active)
+          this.liveIndicator = window.setTimeout(() => this.update({ liveEditing: false }, false), 20000)
       },
       end: (reason) => {
         this.liveWaitingUntil = 0
+        clearTimeout(this.liveIndicator)
         this.currentLive = undefined
-        this.update({ live: 'off' })
+        this.update({ live: 'off', liveEditing: false, liveAudio: false })
         if (reason) this.notify(this.error(reason))
       },
       warn: (reason) => this.notify(this.error(reason)),
@@ -1599,11 +1672,11 @@ export class Session {
       },
     }))
     live.voice(this.state.voice, this.state.song.bpm)
-    void live.start(this.state.callVoice)
+    void live.start(callVoice, liveComposer, liveAudio)
   }
   hangUp = () => {
     if (!this.currentLive) return
-    this.update({ live: 'closing' })
+    this.update({ live: 'closing', liveEditing: false })
     this.currentLive.stop()
   }
   async download() {

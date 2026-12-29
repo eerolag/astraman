@@ -29,6 +29,17 @@ function read(path: string) {
     throw error
   }
 }
+// Machine defaults live apart from credentials. Only the two public aliases
+// can reach a client and a fresh checkout keeps the cheaper model.
+export function localComposer(directory = process.cwd()) {
+  try {
+    const config = parseEnv(read(join(directory, '.env.music.local')))
+    return config.ASTRAMAN_COMPOSER === 'astra' ? 'astra' : 'luna'
+  } catch {
+    return 'luna'
+  }
+}
+
 export function localKey() {
   if (process.env.OPENAI_API_KEY?.trim()) return process.env.OPENAI_API_KEY.trim()
   try {

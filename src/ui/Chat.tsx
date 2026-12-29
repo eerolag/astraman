@@ -1,4 +1,5 @@
 import { browserEdition } from '../platform.ts'
+import { composerName } from '../voice/composer.ts'
 import { pickScore } from '../bank/score-choice.ts'
 import { adaptScore } from '../bank/interpret.ts'
 import { hasScore } from '../bank/scores.ts'
@@ -167,7 +168,19 @@ function StudyLink({ id, show }: { id: string; show: (id: string) => void }) {
 }
 
 export function Chat({ open, showStudy }: { open: Open; showStudy: (id: string) => void }) {
-  const { messages, live, gpt, busy, voice, automatic, playing, speechVolume } = useStudio()
+  const {
+    messages,
+    live,
+    gpt,
+    busy,
+    voice,
+    automatic,
+    playing,
+    speechVolume,
+    chatComposer,
+    liveComposer,
+    liveEditing,
+  } = useStudio()
   const t = session.t
   const [text, setText] = useState('')
   const [liveTime, setLiveTime] = useState(0)
@@ -177,7 +190,7 @@ export function Chat({ open, showStudy }: { open: Open; showStudy: (id: string) 
   useEffect(() => {
     following.current = true
     if (log.current) log.current.scrollTop = log.current.scrollHeight
-  }, [messages, busy])
+  }, [messages, busy, liveEditing])
   useEffect(() => {
     const pane = log.current!
     const resize = new ResizeObserver(() => {
@@ -194,8 +207,9 @@ export function Chat({ open, showStudy }: { open: Open; showStudy: (id: string) 
     const timer = setInterval(() => setLiveTime((t) => t + 1), 1000)
     return () => clearInterval(timer)
   }, [live])
+  const connecting = live === 'starting' || live === 'closing'
   function submit() {
-    if (!text.trim() || busy) return
+    if (!text.trim() || busy || connecting) return
     void session.send(text)
     setText('')
     if (field.current) field.current.style.height = ''
@@ -289,10 +303,11 @@ export function Chat({ open, showStudy }: { open: Open; showStudy: (id: string) 
             </p>
           </div>
         ))}
-        {busy && (
-          <div className="thinking">
+        {!browserEdition && (busy || (live === 'on' && liveEditing)) && (
+          <div className="thinking" role="status">
             <Waveform size={20} />
-            {t('Working on your request…', 'Muotoilen vastausta…')}
+            {composerName(liveEditing ? liveComposer : chatComposer)}
+            {t(' is working on your request…', ' käsittelee pyyntöäsi…')}
           </div>
         )}
       </div>
@@ -306,7 +321,8 @@ export function Chat({ open, showStudy }: { open: Open; showStudy: (id: string) 
                 ? t('Connecting…', 'Yhdistetään…')
                 : live === 'closing'
                   ? t('Closing…', 'Suljetaan…')
-                  : 'GPT-Live · ' +
+                  : composerName(liveComposer) +
+                    ' · ' +
                     Math.floor(liveTime / 60) +
                     ':' +
                     String(liveTime % 60).padStart(2, '0') +
@@ -396,7 +412,7 @@ export function Chat({ open, showStudy }: { open: Open; showStudy: (id: string) 
                 className="send"
                 type="submit"
                 label={t('Send', 'Lähetä')}
-                disabled={!text.trim()}
+                disabled={!text.trim() || connecting}
               >
                 <ArrowUp weight="bold" size={20} />
               </IconButton>
